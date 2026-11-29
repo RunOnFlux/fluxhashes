@@ -6586,6 +6586,13 @@
       "branch": "feat/flux-upnpd",
       "tag": null,
       "derived": true
+    },
+    "dfd73f1cd8b9c143242a950003d41e54": {
+      "published": "2026-11-29",
+      "commit": "379fd836a775a284c5fc5ec7f65c6c7b8c76a284",
+      "branch": "lab/flux-upnpd",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -7550,7 +7557,8 @@
     "21fa2473ed578d0df6f1cb8b20929f732f2a3958": "c91d9aa416f8ad74449f402bbe23ec3f",
     "3924c33780d66803fae9a74853a6c90f7dc260a2": "754213d8953fb85810e13540f033284d",
     "65adc25ace2f76f69a35003548ca84ef1d6a2ca3": "3a3665785a65bb282a4cdbef18c5995e",
-    "fbda1030023b224c820568ba3433dadb1dd80b65": "3a3665785a65bb282a4cdbef18c5995e"
+    "fbda1030023b224c820568ba3433dadb1dd80b65": "3a3665785a65bb282a4cdbef18c5995e",
+    "379fd836a775a284c5fc5ec7f65c6c7b8c76a284": "dfd73f1cd8b9c143242a950003d41e54"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -7847,7 +7855,7 @@
     "refs/heads/increaseimagesize": "b91a5da58a656d318c8ff1f65878d7ac809cd94f",
     "refs/heads/lab/arcane-trial": "7454dea6e20db3db841eace5245f790367155fc6",
     "refs/heads/lab/benchmark-socket-notify": "5f5d460f8fc512ee7e9674ccd23f22e68bc1f118",
-    "refs/heads/lab/flux-upnpd": "9c6f9ab13453468d5abcf2356e14ef23ce280c2c",
+    "refs/heads/lab/flux-upnpd": "379fd836a775a284c5fc5ec7f65c6c7b8c76a284",
     "refs/heads/lab/labnet-profiles": "2e8df42166a417c764b2136916f8bdb5ee6d7150",
     "refs/heads/lab/labnet-profiles-822": "b19b6780e8b717f331f6fee8d5120071c4e5b9bd",
     "refs/heads/lab/runner-offer": "85fbbca8fcc8289487bd8d98644dfb5033cc8f09",
@@ -8212,7 +8220,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 528,
-    "issued_at": "2026-11-29T19:55:54.288Z"
+    "seq": 529,
+    "issued_at": "2026-11-29T20:23:34.004Z"
   }
 }
