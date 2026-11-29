@@ -6593,6 +6593,13 @@
       "branch": "lab/flux-upnpd",
       "tag": null,
       "derived": true
+    },
+    "18fe86dfae184f1ad7800d9cc8bd6728": {
+      "published": "2026-11-29",
+      "commit": "866687b40be4af6afc8f8cb2f2a07e1188d27c1d",
+      "branch": "fix/udp-failures-accumulate",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -7558,7 +7565,8 @@
     "3924c33780d66803fae9a74853a6c90f7dc260a2": "754213d8953fb85810e13540f033284d",
     "65adc25ace2f76f69a35003548ca84ef1d6a2ca3": "3a3665785a65bb282a4cdbef18c5995e",
     "fbda1030023b224c820568ba3433dadb1dd80b65": "3a3665785a65bb282a4cdbef18c5995e",
-    "379fd836a775a284c5fc5ec7f65c6c7b8c76a284": "dfd73f1cd8b9c143242a950003d41e54"
+    "379fd836a775a284c5fc5ec7f65c6c7b8c76a284": "dfd73f1cd8b9c143242a950003d41e54",
+    "866687b40be4af6afc8f8cb2f2a07e1188d27c1d": "18fe86dfae184f1ad7800d9cc8bd6728"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -7830,6 +7838,7 @@
     "refs/heads/fix/syncthing-takeover": "9af013b6345b421f4f32413a39a6585a78c93bac",
     "refs/heads/fix/terminal-crash-and-election-recovery": "1bc6cf6449e3880c970297ff6c291445456a0a09",
     "refs/heads/fix/terminal-exec-crash-and-masterslave-scheduler": "94ba16093c54a222e495f239e8fe9d9324187846",
+    "refs/heads/fix/udp-failures-accumulate": "866687b40be4af6afc8f8cb2f2a07e1188d27c1d",
     "refs/heads/fix/unpaid-message-caps": "701dc68ce7d4f5037a6ef82c07618388e2892894",
     "refs/heads/fix/upload-created-folders-inherit-owner": "9c6137c0300068e9fc1185274f1b8bd551f277a0",
     "refs/heads/fix/upnp-stale-mapping-sweep": "3e51c478a095de28e2122d0ca4a387ef98fbd3a9",
@@ -8220,7 +8229,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 529,
-    "issued_at": "2026-11-29T20:23:34.004Z"
+    "seq": 530,
+    "issued_at": "2026-11-29T21:07:53.303Z"
   }
 }
