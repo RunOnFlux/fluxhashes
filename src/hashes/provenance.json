@@ -7549,7 +7549,8 @@
     "48b54efcb5012e670b7209da1a69c5d0f06c7c41": "9d15a79397e9da421496f9442c5fad0b",
     "21fa2473ed578d0df6f1cb8b20929f732f2a3958": "c91d9aa416f8ad74449f402bbe23ec3f",
     "3924c33780d66803fae9a74853a6c90f7dc260a2": "754213d8953fb85810e13540f033284d",
-    "65adc25ace2f76f69a35003548ca84ef1d6a2ca3": "3a3665785a65bb282a4cdbef18c5995e"
+    "65adc25ace2f76f69a35003548ca84ef1d6a2ca3": "3a3665785a65bb282a4cdbef18c5995e",
+    "fbda1030023b224c820568ba3433dadb1dd80b65": "3a3665785a65bb282a4cdbef18c5995e"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -7613,7 +7614,7 @@
     "refs/heads/feat/dos-residential-non-arcane": "88079c0a74664f8e0016b1c8be08d5d9937e8318",
     "refs/heads/feat/enterprise-image-cache": "6a14eb4d5b07072feedd57d75e840d7c085a0164",
     "refs/heads/feat/eslint9-modernize": "5f17f996328c54c81fff0bc7b66cbbf999c5d558",
-    "refs/heads/feat/flux-upnpd": "65adc25ace2f76f69a35003548ca84ef1d6a2ca3",
+    "refs/heads/feat/flux-upnpd": "fbda1030023b224c820568ba3433dadb1dd80b65",
     "refs/heads/feat/fluxd-credentials": "696c09d491f802afe4e25b3bf3b177e13afd0be1",
     "refs/heads/feat/fluxd-reported-directories": "597a10cba5ccee190bd83a150947f825263bf769",
     "refs/heads/feat/fluxd-zmq-hashblockheight-topics": "c2b61ed1a18269e02efb99706d2805da1942ac4e",
