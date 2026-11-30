@@ -6621,6 +6621,13 @@
       "branch": "feat/fluxd-signs-node-messages",
       "tag": null,
       "derived": true
+    },
+    "cf00a6a6599a22298722e1d078988da1": {
+      "published": "2026-11-30",
+      "commit": "982caae83699efba02fce4856724fc480b03394e",
+      "branch": "fix/handback-holders-by-collateral",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -7593,7 +7600,8 @@
     "081d7a6e6198e6023c88c02a912c8aa23428b950": "929c4d0c5c7ba7d9d800a587ab845775",
     "b22298464a628002156f80156b8406fbeb8b7f12": "805154b163553ee8c6c6cc1865c236d6",
     "e14504de0759015ceb5350d09bb75bf4f4a85a07": "0b689535458ff893481c2fd96abe96df",
-    "60e0453cd0c8625eccf87d099d8590157d8658d2": "0b689535458ff893481c2fd96abe96df"
+    "60e0453cd0c8625eccf87d099d8590157d8658d2": "0b689535458ff893481c2fd96abe96df",
+    "982caae83699efba02fce4856724fc480b03394e": "cf00a6a6599a22298722e1d078988da1"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -7803,6 +7811,7 @@
     "refs/heads/fix/g-standby-directory-revert-loop": "92e2fed6052c74e9aeef150c927aa95b3f45c92a",
     "refs/heads/fix/geolocation-cache-is-not-the-response": "e3452ba1596ff0a91b4060078dffccf30def7371",
     "refs/heads/fix/global-command-runs-locally": "8c8e0f55ce1f0c04de9ed6566095d5343f11acda",
+    "refs/heads/fix/handback-holders-by-collateral": "982caae83699efba02fce4856724fc480b03394e",
     "refs/heads/fix/harden": "827f558f172b20203d9b3059eb374ce4a02cbd64",
     "refs/heads/fix/harness-keeper-paused-folder": "82bb8d3a988b4f505c680e3d2e36cc7df44b39ff",
     "refs/heads/fix/hash-sync-stream-stall": "96235b100eaebaeb73d69d6782136fa3703107a9",
@@ -8258,7 +8267,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 532,
-    "issued_at": "2026-11-30T08:36:50.023Z"
+    "seq": 533,
+    "issued_at": "2026-11-30T09:11:21.393Z"
   }
 }
