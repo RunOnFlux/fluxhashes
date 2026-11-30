@@ -6656,6 +6656,13 @@
       "branch": "feat/fluxd-signs-node-messages",
       "tag": null,
       "derived": true
+    },
+    "0faa03687b3cdfd7c15295499b9156ae": {
+      "published": "2026-11-30",
+      "commit": "f84193fd47cba2b192dd91da5743c7db85218b7d",
+      "branch": "feat/fluxd-signs-node-messages",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -7635,7 +7642,9 @@
     "bca0849ae017851bac0e82feb642028c20a7ab0e": "5cd6977f21cf726ce2d92fc8780898b9",
     "53b05920472c55855012bdf05f6e3ce864b4109f": "c7319139ed90b17305853931e027fa3f",
     "c3c916d4ba5c5d18a071d66773db2dc471a8435d": "c7319139ed90b17305853931e027fa3f",
-    "683dc0910a170e270c6fa17ce847a04958a48e46": "8250c9ed2988859a8407e9e9cee871a4"
+    "683dc0910a170e270c6fa17ce847a04958a48e46": "8250c9ed2988859a8407e9e9cee871a4",
+    "f84193fd47cba2b192dd91da5743c7db85218b7d": "0faa03687b3cdfd7c15295499b9156ae",
+    "489b68597b3925896d0fbaff10a64d732ee7323d": "0faa03687b3cdfd7c15295499b9156ae"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -7702,7 +7711,7 @@
     "refs/heads/feat/flux-upnpd": "370e9dfeadc03ddcf2fba8b8fae82fddce7b7bff",
     "refs/heads/feat/fluxd-credentials": "696c09d491f802afe4e25b3bf3b177e13afd0be1",
     "refs/heads/feat/fluxd-reported-directories": "081d7a6e6198e6023c88c02a912c8aa23428b950",
-    "refs/heads/feat/fluxd-signs-node-messages": "683dc0910a170e270c6fa17ce847a04958a48e46",
+    "refs/heads/feat/fluxd-signs-node-messages": "f84193fd47cba2b192dd91da5743c7db85218b7d",
     "refs/heads/feat/fluxd-zmq-hashblockheight-topics": "c2b61ed1a18269e02efb99706d2805da1942ac4e",
     "refs/heads/feat/fluxos-memory-reduction": "5b25add9d24d6e9bdbccef46dcf8bb768aed99ba",
     "refs/heads/feat/fluxos-port-file": "89154e870ead1afc80f38b2a9e2c94709d8dad0d",
@@ -7941,6 +7950,7 @@
     "refs/heads/lab/runner-offer": "85fbbca8fcc8289487bd8d98644dfb5033cc8f09",
     "refs/heads/lab/runtime-key": "60e0453cd0c8625eccf87d099d8590157d8658d2",
     "refs/heads/lab/runtime-key-2": "bca0849ae017851bac0e82feb642028c20a7ab0e",
+    "refs/heads/lab/runtime-key-3": "489b68597b3925896d0fbaff10a64d732ee7323d",
     "refs/heads/lab/seed-patch": "19b5d4f307dd3b9d5cedadba0044e671a16ba768",
     "refs/heads/lab/trial-freeze": "dc82b1ffb19d778f2f4c6d74ad53553f78a5ec76",
     "refs/heads/legacyissues": "20535840ce70e7993f6d2496ed84ab8039166682",
@@ -8302,7 +8312,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 537,
-    "issued_at": "2026-11-30T11:21:43.081Z"
+    "seq": 538,
+    "issued_at": "2026-11-30T11:37:34.079Z"
   }
 }
