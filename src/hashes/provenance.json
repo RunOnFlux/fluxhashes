@@ -7729,7 +7729,8 @@
     "6c097558261a1c6006a39001b509e27b0eb9178d": "ee83a27eca82646878b2513dc78eb175",
     "168de3de5a8d7a21625b4c38f9d147f9219bda4a": "ca630132ca23ef8014acd0dd39959144",
     "5b16c38eae6db0a8cfbdd1b0a7d92760ec47f0f6": "acceeb90e89e183bbaa48c210a18a92d",
-    "e16a0d8590be72131e895f1785276ad586f23e7c": "749ca64780c13d02b422f42ab5111021"
+    "e16a0d8590be72131e895f1785276ad586f23e7c": "749ca64780c13d02b422f42ab5111021",
+    "a19f5f5265bb44e8813612d40c83b8681d54aed3": "cf575e988fcb67c86490ebcf147902a8"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -7764,7 +7765,7 @@
     "refs/heads/bugfix/www_auth_header": "4fbd65dfe13a3e2bc79176006ca671f2717cbd80",
     "refs/heads/burst": "af8267770ab6b37434c2f2a5047c5cb3cdc4c8a4",
     "refs/heads/checkout-loading": "6d97c7e4ce55fd161db36675b74a914b11b28560",
-    "refs/heads/chore/deps-2026-11-27": "5492277a45478112c0de749bfaec3847db49fdf3",
+    "refs/heads/chore/deps-2026-11-27": "a19f5f5265bb44e8813612d40c83b8681d54aed3",
     "refs/heads/chore/eslint-cleanup": "d2a17375e339e5fa2d4382317053ed6efbb78ed3",
     "refs/heads/chore/nat-upnp-2": "d0f4261d086a430ebf3751a71c096f17b1e385cc",
     "refs/heads/chore/nat-upnp-2.0.6": "07e63358e78a871d03b2a23211e2f14c51cfe5e3",
