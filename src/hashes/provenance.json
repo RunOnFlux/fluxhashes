@@ -6761,6 +6761,13 @@
       "branch": "fix/handback-holders-by-collateral",
       "tag": null,
       "derived": true
+    },
+    "a34b7044d46c3051d47be0465a79de40": {
+      "published": "2026-12-03",
+      "commit": "769ee5646dcbaf111818264de05ceeb9ad12cc96",
+      "branch": "fix/lock-version-follows-package",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -7767,7 +7774,8 @@
     "338644db3407958cde6f40354df7690f28af888b": "4c864bc7b3e07fccd20e5183a317d0a8",
     "d0f8e5fff3cef1b120c7786a61041981b64b4916": "c36a45552a42cc819d0c2e91cfbc5b61",
     "e8d871efb282204e74edd8a2b690d5ffef4af1bb": "fd08659c39bcfb155ab29fdf62d22727",
-    "7614efec9a0eef7deb2c545aa3756c8c07c9721c": "93ec7351060ab33e02b71a16eb0fb81c"
+    "7614efec9a0eef7deb2c545aa3756c8c07c9721c": "93ec7351060ab33e02b71a16eb0fb81c",
+    "769ee5646dcbaf111818264de05ceeb9ad12cc96": "a34b7044d46c3051d47be0465a79de40"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -7993,7 +8001,7 @@
     "refs/heads/fix/isportopen-timeout-hang": "536af99508381d6268985e23e0c4a4552a480e72",
     "refs/heads/fix/labnet-inbound-cap": "817ea52bf234222c8d7b076d21482845037c47de",
     "refs/heads/fix/local-mounts-and-coldstart-scaffolding": "212a296ae1c383907b0e94d3c4b21041adeb6542",
-    "refs/heads/fix/lock-version-follows-package": "ec00f86138449390fd1cde04db1c482e3999f866",
+    "refs/heads/fix/lock-version-follows-package": "769ee5646dcbaf111818264de05ceeb9ad12cc96",
     "refs/heads/fix/masterslave-fdm-port": "9d79781476927458e4fef37ae237cb157adae1fd",
     "refs/heads/fix/monitoring-routes-and-control-endpoint-caching": "ccd4f17d445f660a5c381383b4027da0db33f4ff",
     "refs/heads/fix/move-proof-from-the-event-log": "be6645fceef17a624ff10305985a32d600c005df",
@@ -8435,7 +8443,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 545,
-    "issued_at": "2026-12-03T08:51:20.583Z"
+    "seq": 546,
+    "issued_at": "2026-12-03T11:17:46.836Z"
   }
 }
