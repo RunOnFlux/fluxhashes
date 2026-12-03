@@ -7731,7 +7731,8 @@
     "5b16c38eae6db0a8cfbdd1b0a7d92760ec47f0f6": "acceeb90e89e183bbaa48c210a18a92d",
     "e16a0d8590be72131e895f1785276ad586f23e7c": "749ca64780c13d02b422f42ab5111021",
     "a19f5f5265bb44e8813612d40c83b8681d54aed3": "cf575e988fcb67c86490ebcf147902a8",
-    "524f263c21bc275af26d0704223fdb8007a4b836": "cf575e988fcb67c86490ebcf147902a8"
+    "524f263c21bc275af26d0704223fdb8007a4b836": "cf575e988fcb67c86490ebcf147902a8",
+    "ffd653fcc2bfd24730c7012a648dfd00d9203178": "9d15a79397e9da421496f9442c5fad0b"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -7957,7 +7958,7 @@
     "refs/heads/fix/isportopen-timeout-hang": "536af99508381d6268985e23e0c4a4552a480e72",
     "refs/heads/fix/labnet-inbound-cap": "817ea52bf234222c8d7b076d21482845037c47de",
     "refs/heads/fix/local-mounts-and-coldstart-scaffolding": "212a296ae1c383907b0e94d3c4b21041adeb6542",
-    "refs/heads/fix/lock-version-follows-package": "48b54efcb5012e670b7209da1a69c5d0f06c7c41",
+    "refs/heads/fix/lock-version-follows-package": "ffd653fcc2bfd24730c7012a648dfd00d9203178",
     "refs/heads/fix/masterslave-fdm-port": "9d79781476927458e4fef37ae237cb157adae1fd",
     "refs/heads/fix/monitoring-routes-and-control-endpoint-caching": "ccd4f17d445f660a5c381383b4027da0db33f4ff",
     "refs/heads/fix/move-proof-from-the-event-log": "be6645fceef17a624ff10305985a32d600c005df",
