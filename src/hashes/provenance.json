@@ -6733,6 +6733,34 @@
       "branch": "feat/fluxd-signs-node-messages",
       "tag": null,
       "derived": true
+    },
+    "4c864bc7b3e07fccd20e5183a317d0a8": {
+      "published": "2026-12-03",
+      "commit": "338644db3407958cde6f40354df7690f28af888b",
+      "branch": "feat/flux-upnpd",
+      "tag": null,
+      "derived": true
+    },
+    "c36a45552a42cc819d0c2e91cfbc5b61": {
+      "published": "2026-12-03",
+      "commit": "d0f8e5fff3cef1b120c7786a61041981b64b4916",
+      "branch": "feat/fluxd-reported-directories",
+      "tag": null,
+      "derived": true
+    },
+    "fd08659c39bcfb155ab29fdf62d22727": {
+      "published": "2026-12-03",
+      "commit": "e8d871efb282204e74edd8a2b690d5ffef4af1bb",
+      "branch": "feat/fluxd-signs-node-messages",
+      "tag": null,
+      "derived": true
+    },
+    "93ec7351060ab33e02b71a16eb0fb81c": {
+      "published": "2026-12-03",
+      "commit": "7614efec9a0eef7deb2c545aa3756c8c07c9721c",
+      "branch": "fix/handback-holders-by-collateral",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -7735,7 +7763,11 @@
     "ffd653fcc2bfd24730c7012a648dfd00d9203178": "9d15a79397e9da421496f9442c5fad0b",
     "8b24cc5301002fbc0bfbf3b65d5dcf3a0cf854ee": "9d15a79397e9da421496f9442c5fad0b",
     "3fcaad64d055c23bc4bc205c9c1f4ab8a3a43b8d": "9d15a79397e9da421496f9442c5fad0b",
-    "ec00f86138449390fd1cde04db1c482e3999f866": "9d15a79397e9da421496f9442c5fad0b"
+    "ec00f86138449390fd1cde04db1c482e3999f866": "9d15a79397e9da421496f9442c5fad0b",
+    "338644db3407958cde6f40354df7690f28af888b": "4c864bc7b3e07fccd20e5183a317d0a8",
+    "d0f8e5fff3cef1b120c7786a61041981b64b4916": "c36a45552a42cc819d0c2e91cfbc5b61",
+    "e8d871efb282204e74edd8a2b690d5ffef4af1bb": "fd08659c39bcfb155ab29fdf62d22727",
+    "7614efec9a0eef7deb2c545aa3756c8c07c9721c": "93ec7351060ab33e02b71a16eb0fb81c"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -7799,10 +7831,10 @@
     "refs/heads/feat/dos-residential-non-arcane": "88079c0a74664f8e0016b1c8be08d5d9937e8318",
     "refs/heads/feat/enterprise-image-cache": "6a14eb4d5b07072feedd57d75e840d7c085a0164",
     "refs/heads/feat/eslint9-modernize": "5f17f996328c54c81fff0bc7b66cbbf999c5d558",
-    "refs/heads/feat/flux-upnpd": "7d26dacb4d64b0999c1a9cb098e0c70767b4d797",
+    "refs/heads/feat/flux-upnpd": "338644db3407958cde6f40354df7690f28af888b",
     "refs/heads/feat/fluxd-credentials": "696c09d491f802afe4e25b3bf3b177e13afd0be1",
-    "refs/heads/feat/fluxd-reported-directories": "c9f0e336ea793253f422182aa42698006fe28e3a",
-    "refs/heads/feat/fluxd-signs-node-messages": "5b16c38eae6db0a8cfbdd1b0a7d92760ec47f0f6",
+    "refs/heads/feat/fluxd-reported-directories": "d0f8e5fff3cef1b120c7786a61041981b64b4916",
+    "refs/heads/feat/fluxd-signs-node-messages": "e8d871efb282204e74edd8a2b690d5ffef4af1bb",
     "refs/heads/feat/fluxd-zmq-hashblockheight-topics": "c2b61ed1a18269e02efb99706d2805da1942ac4e",
     "refs/heads/feat/fluxos-memory-reduction": "5b25add9d24d6e9bdbccef46dcf8bb768aed99ba",
     "refs/heads/feat/fluxos-port-file": "89154e870ead1afc80f38b2a9e2c94709d8dad0d",
@@ -7947,7 +7979,7 @@
     "refs/heads/fix/g-standby-directory-revert-loop": "92e2fed6052c74e9aeef150c927aa95b3f45c92a",
     "refs/heads/fix/geolocation-cache-is-not-the-response": "e3452ba1596ff0a91b4060078dffccf30def7371",
     "refs/heads/fix/global-command-runs-locally": "8c8e0f55ce1f0c04de9ed6566095d5343f11acda",
-    "refs/heads/fix/handback-holders-by-collateral": "e16a0d8590be72131e895f1785276ad586f23e7c",
+    "refs/heads/fix/handback-holders-by-collateral": "7614efec9a0eef7deb2c545aa3756c8c07c9721c",
     "refs/heads/fix/harden": "827f558f172b20203d9b3059eb374ce4a02cbd64",
     "refs/heads/fix/harness-keeper-paused-folder": "82bb8d3a988b4f505c680e3d2e36cc7df44b39ff",
     "refs/heads/fix/hash-sync-stream-stall": "96235b100eaebaeb73d69d6782136fa3703107a9",
@@ -8403,7 +8435,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 544,
-    "issued_at": "2026-12-02T11:23:21.668Z"
+    "seq": 545,
+    "issued_at": "2026-12-03T08:51:20.583Z"
   }
 }
