@@ -6817,6 +6817,13 @@
       "branch": "fix/handback-holders-by-collateral",
       "tag": null,
       "derived": true
+    },
+    "f885139f0fcfc233b65cf37606560159": {
+      "published": "2026-12-03",
+      "commit": "c9b7ae400209de993260410e731b7fb77fc63a5f",
+      "branch": "fix/bound-public-daemon-routes",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -7833,7 +7840,9 @@
     "cd916556f2b851cf7233cdfbae08902300d0e228": "2c582f06e7784b8dc6f8a698125392a4",
     "b83009bdad50c831d75a92fe7eef8d2febfd98f8": "df7185b2ff3595aa69c85c9d35894020",
     "435550d68ee82e059f299d2bb5455b9c32e1a85c": "cef137eb03f39b674705b6d4c10452da",
-    "5a90edfec61d1a9f1356678ab587ac4c12b2c3b8": "c07a7b9834e47509c113d5de13a32ac5"
+    "5a90edfec61d1a9f1356678ab587ac4c12b2c3b8": "c07a7b9834e47509c113d5de13a32ac5",
+    "4a8404d6dbf8b1315d9fae4c203f6530c420678a": "cef137eb03f39b674705b6d4c10452da",
+    "c9b7ae400209de993260410e731b7fb77fc63a5f": "f885139f0fcfc233b65cf37606560159"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -7900,7 +7909,7 @@
     "refs/heads/feat/flux-upnpd": "cd916556f2b851cf7233cdfbae08902300d0e228",
     "refs/heads/feat/fluxd-credentials": "696c09d491f802afe4e25b3bf3b177e13afd0be1",
     "refs/heads/feat/fluxd-reported-directories": "b83009bdad50c831d75a92fe7eef8d2febfd98f8",
-    "refs/heads/feat/fluxd-signs-node-messages": "435550d68ee82e059f299d2bb5455b9c32e1a85c",
+    "refs/heads/feat/fluxd-signs-node-messages": "4a8404d6dbf8b1315d9fae4c203f6530c420678a",
     "refs/heads/feat/fluxd-zmq-hashblockheight-topics": "c2b61ed1a18269e02efb99706d2805da1942ac4e",
     "refs/heads/feat/fluxos-memory-reduction": "5b25add9d24d6e9bdbccef46dcf8bb768aed99ba",
     "refs/heads/feat/fluxos-port-file": "89154e870ead1afc80f38b2a9e2c94709d8dad0d",
@@ -8013,6 +8022,7 @@
     "refs/heads/fix/benchmark-debug-arcane-path": "3c148ccd1eb47191b7e2e5c803038b8ab62e579a",
     "refs/heads/fix/block-paced-work": "1eaee89d88b7e2d567d9c0965206c087aa9fd08f",
     "refs/heads/fix/blocked-apps-and-spawner-pool": "69905d6ce7287c5b7554d550f4c5eda827fceba0",
+    "refs/heads/fix/bound-public-daemon-routes": "c9b7ae400209de993260410e731b7fb77fc63a5f",
     "refs/heads/fix/bulk-reindex": "800e57f7086a4dcb176a6db5fb00dd92e2ca062f",
     "refs/heads/fix/cloudui-atomic-swap": "2a9002c41ef8a29e322056e26b869b5576defd9f",
     "refs/heads/fix/commandpricing": "fff283d2f1b52186149830dab326210c87dffe2c",
@@ -8501,7 +8511,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 548,
-    "issued_at": "2026-12-03T13:48:39.495Z"
+    "seq": 549,
+    "issued_at": "2026-12-03T14:04:12.689Z"
   }
 }
