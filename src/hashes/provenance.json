@@ -6852,6 +6852,27 @@
       "branch": "fix/handback-holders-by-collateral",
       "tag": null,
       "derived": true
+    },
+    "282dd8f4f53024ce93a25afcc35f3fc9": {
+      "published": "2026-12-04",
+      "commit": "336fc544f1eb490af4ab0f57e41eae5159dde391",
+      "branch": "feat/flux-upnpd",
+      "tag": null,
+      "derived": true
+    },
+    "f6166ba6f95af68ec2de48e7a175b207": {
+      "published": "2026-12-04",
+      "commit": "b24c23329156f3e28956b03af2253cb2b8999cb7",
+      "branch": "feat/fluxd-signs-node-messages",
+      "tag": null,
+      "derived": true
+    },
+    "0e63233dd4e19774ed52f3879308e708": {
+      "published": "2026-12-04",
+      "commit": "34b6af127b0a15f42b20b4233a433d63a225ad72",
+      "branch": "fix/handback-holders-by-collateral",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -7878,7 +7899,10 @@
     "f659f179a3e1176122b9e16f1a41363e8c5d42f9": "0102062b679e9f2f1beff6c1ab9e5a07",
     "8ef3c7f051a1269b350b870822c279baeb666601": "3564ccf4c771310386454fd91796b528",
     "a9fe4f238c451d6f294267ab8420422061da0ef3": "694c0e201f088da499033a40db904e2a",
-    "5b607014854243bc99304169ed147c830012cfdb": "9e059206f403caa1ee6f1c06f90c2050"
+    "5b607014854243bc99304169ed147c830012cfdb": "9e059206f403caa1ee6f1c06f90c2050",
+    "336fc544f1eb490af4ab0f57e41eae5159dde391": "282dd8f4f53024ce93a25afcc35f3fc9",
+    "b24c23329156f3e28956b03af2253cb2b8999cb7": "f6166ba6f95af68ec2de48e7a175b207",
+    "34b6af127b0a15f42b20b4233a433d63a225ad72": "0e63233dd4e19774ed52f3879308e708"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -7942,10 +7966,10 @@
     "refs/heads/feat/dos-residential-non-arcane": "88079c0a74664f8e0016b1c8be08d5d9937e8318",
     "refs/heads/feat/enterprise-image-cache": "6a14eb4d5b07072feedd57d75e840d7c085a0164",
     "refs/heads/feat/eslint9-modernize": "5f17f996328c54c81fff0bc7b66cbbf999c5d558",
-    "refs/heads/feat/flux-upnpd": "8ef3c7f051a1269b350b870822c279baeb666601",
+    "refs/heads/feat/flux-upnpd": "336fc544f1eb490af4ab0f57e41eae5159dde391",
     "refs/heads/feat/fluxd-credentials": "696c09d491f802afe4e25b3bf3b177e13afd0be1",
     "refs/heads/feat/fluxd-reported-directories": "44b8219be8e8756ff422446cde7071f344effd02",
-    "refs/heads/feat/fluxd-signs-node-messages": "a9fe4f238c451d6f294267ab8420422061da0ef3",
+    "refs/heads/feat/fluxd-signs-node-messages": "b24c23329156f3e28956b03af2253cb2b8999cb7",
     "refs/heads/feat/fluxd-zmq-hashblockheight-topics": "c2b61ed1a18269e02efb99706d2805da1942ac4e",
     "refs/heads/feat/fluxos-memory-reduction": "5b25add9d24d6e9bdbccef46dcf8bb768aed99ba",
     "refs/heads/feat/fluxos-port-file": "89154e870ead1afc80f38b2a9e2c94709d8dad0d",
@@ -8091,7 +8115,7 @@
     "refs/heads/fix/g-standby-directory-revert-loop": "92e2fed6052c74e9aeef150c927aa95b3f45c92a",
     "refs/heads/fix/geolocation-cache-is-not-the-response": "e3452ba1596ff0a91b4060078dffccf30def7371",
     "refs/heads/fix/global-command-runs-locally": "8c8e0f55ce1f0c04de9ed6566095d5343f11acda",
-    "refs/heads/fix/handback-holders-by-collateral": "5b607014854243bc99304169ed147c830012cfdb",
+    "refs/heads/fix/handback-holders-by-collateral": "34b6af127b0a15f42b20b4233a433d63a225ad72",
     "refs/heads/fix/harden": "827f558f172b20203d9b3059eb374ce4a02cbd64",
     "refs/heads/fix/harness-keeper-paused-folder": "82bb8d3a988b4f505c680e3d2e36cc7df44b39ff",
     "refs/heads/fix/hash-sync-stream-stall": "96235b100eaebaeb73d69d6782136fa3703107a9",
@@ -8547,7 +8571,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 550,
-    "issued_at": "2026-12-04T06:42:18.819Z"
+    "seq": 551,
+    "issued_at": "2026-12-04T11:21:45.124Z"
   }
 }
