@@ -6901,6 +6901,20 @@
       "branch": "feat/flux-upnpd",
       "tag": null,
       "derived": true
+    },
+    "520cdba5aaa7eb255d898e3fd357f316": {
+      "published": "2026-12-05",
+      "commit": "bc442742f996ec46dedd488bbdbe38e3cdfe2d19",
+      "branch": "feat/fluxd-signs-node-messages",
+      "tag": null,
+      "derived": true
+    },
+    "de62dbd062e72aa3b8f351676d0a13de": {
+      "published": "2026-12-05",
+      "commit": "6eaba8d21637f8d1ebdddd4cc9946023ec06c187",
+      "branch": "fix/handback-holders-by-collateral",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -7939,7 +7953,10 @@
     "f9cecbce8c634a260c8d1e34796e6cafa2a74e4f": "681f4afb52e6f5ffb2684241fcaf10c5",
     "d961508de9d0bd14e0bc6f3605359a9107d4fcaf": "681f4afb52e6f5ffb2684241fcaf10c5",
     "3b4358c50691b2e203f10830f2dbb573882d647b": "681f4afb52e6f5ffb2684241fcaf10c5",
-    "bbad416ae395d771fea758a78fa7a47c145d2f39": "d61c6a101d60b3d2875f87c062bb397b"
+    "bbad416ae395d771fea758a78fa7a47c145d2f39": "d61c6a101d60b3d2875f87c062bb397b",
+    "4d175d195553cd7d676ea11daf08d0c098bec996": "d61c6a101d60b3d2875f87c062bb397b",
+    "bc442742f996ec46dedd488bbdbe38e3cdfe2d19": "520cdba5aaa7eb255d898e3fd357f316",
+    "6eaba8d21637f8d1ebdddd4cc9946023ec06c187": "de62dbd062e72aa3b8f351676d0a13de"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -7985,7 +8002,7 @@
     "refs/heads/dependabot/npm_and_yarn/test-infra/runner/undici-7.30.1": "378e67dd70f9bc353d46d98fffb21c3c6740f079",
     "refs/heads/dependson": "5b4e1a94d82f3a31e8fe47badca785e034e83b3e",
     "refs/heads/dev-mongod": "b6aa3c6ad7051ee3d7b9aec1bd12fba9f8cfeeee",
-    "refs/heads/development": "f659f179a3e1176122b9e16f1a41363e8c5d42f9",
+    "refs/heads/development": "4d175d195553cd7d676ea11daf08d0c098bec996",
     "refs/heads/encryptiontest": "28b74bc5e7996e8057ffd7e289cc42b7dc98c79f",
     "refs/heads/enterprise-app-image-redaction": "1da0c097d2a1b561194aa90ca5ac717df4583cb7",
     "refs/heads/enterprise-changes": "41326b8705714e4388e85ee26a1dfd256c0bc65a",
@@ -8006,7 +8023,7 @@
     "refs/heads/feat/flux-upnpd": "bbad416ae395d771fea758a78fa7a47c145d2f39",
     "refs/heads/feat/fluxd-credentials": "696c09d491f802afe4e25b3bf3b177e13afd0be1",
     "refs/heads/feat/fluxd-reported-directories": "44b8219be8e8756ff422446cde7071f344effd02",
-    "refs/heads/feat/fluxd-signs-node-messages": "3b4358c50691b2e203f10830f2dbb573882d647b",
+    "refs/heads/feat/fluxd-signs-node-messages": "bc442742f996ec46dedd488bbdbe38e3cdfe2d19",
     "refs/heads/feat/fluxd-zmq-hashblockheight-topics": "c2b61ed1a18269e02efb99706d2805da1942ac4e",
     "refs/heads/feat/fluxos-memory-reduction": "5b25add9d24d6e9bdbccef46dcf8bb768aed99ba",
     "refs/heads/feat/fluxos-port-file": "89154e870ead1afc80f38b2a9e2c94709d8dad0d",
@@ -8152,7 +8169,7 @@
     "refs/heads/fix/g-standby-directory-revert-loop": "92e2fed6052c74e9aeef150c927aa95b3f45c92a",
     "refs/heads/fix/geolocation-cache-is-not-the-response": "e3452ba1596ff0a91b4060078dffccf30def7371",
     "refs/heads/fix/global-command-runs-locally": "8c8e0f55ce1f0c04de9ed6566095d5343f11acda",
-    "refs/heads/fix/handback-holders-by-collateral": "34b6af127b0a15f42b20b4233a433d63a225ad72",
+    "refs/heads/fix/handback-holders-by-collateral": "6eaba8d21637f8d1ebdddd4cc9946023ec06c187",
     "refs/heads/fix/harden": "827f558f172b20203d9b3059eb374ce4a02cbd64",
     "refs/heads/fix/harness-keeper-paused-folder": "82bb8d3a988b4f505c680e3d2e36cc7df44b39ff",
     "refs/heads/fix/hash-sync-stream-stall": "96235b100eaebaeb73d69d6782136fa3703107a9",
@@ -8608,7 +8625,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 555,
-    "issued_at": "2026-12-04T15:27:58.723Z"
+    "seq": 556,
+    "issued_at": "2026-12-05T09:16:28.419Z"
   }
 }

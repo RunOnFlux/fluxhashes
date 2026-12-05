@@ -986,6 +986,8 @@ function getHashes() {
     'b481f17c957cc28bf01357e9bf6f2591',
     '681f4afb52e6f5ffb2684241fcaf10c5',
     'd61c6a101d60b3d2875f87c062bb397b',
+    '520cdba5aaa7eb255d898e3fd357f316',
+    'de62dbd062e72aa3b8f351676d0a13de',
   ];
 }
 
