@@ -7991,7 +7991,8 @@
     "c52a3f31737f53af1cfbad7d6cc1446147c32bd5": "42e55dc73e1692e25f4d4241d495be18",
     "3ccd7ac05e7161115363db50e296e4abe7fb8136": "aa80c90d6c62b8aa584b86974e9a571c",
     "c03d9f7d2daac28c907813696dbfc50ed20c9679": "aa80c90d6c62b8aa584b86974e9a571c",
-    "50ef5942ae6d799cb42b411d709734f197fb7830": "dee21a966dac08be76ad1ed26be123e5"
+    "50ef5942ae6d799cb42b411d709734f197fb7830": "dee21a966dac08be76ad1ed26be123e5",
+    "a88045c4cc5b8862d40eca0d1159b309f9ef27ab": "dee21a966dac08be76ad1ed26be123e5"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8212,7 +8213,7 @@
     "refs/heads/fix/host-stall-dos": "114b9f345cc2bf0a883e3724dbddd96d76bade52",
     "refs/heads/fix/host-stall-test-release-once": "e5f5caefdc5e619969d4c044ef20a30a86c168cc",
     "refs/heads/fix/hosting-is-not-owning": "0431a6b5d40d966a382c4f620db5aa5fea49da52",
-    "refs/heads/fix/image-update-any-repodigest": "50ef5942ae6d799cb42b411d709734f197fb7830",
+    "refs/heads/fix/image-update-any-repodigest": "a88045c4cc5b8862d40eca0d1159b309f9ef27ab",
     "refs/heads/fix/input-and-path-hardening": "a3e1ee52e7baf7c36ffa2be867b670221d2263c9",
     "refs/heads/fix/installed-app-rows-at-boot": "ed5e84577cddd76eb18d7ba5844196a7a7f903e3",
     "refs/heads/fix/ip-change-hold-in-blocks": "8afd9395d15feed43f94a6db96c2004739de7c52",
