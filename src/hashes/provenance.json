@@ -6957,6 +6957,13 @@
       "branch": "fix/image-update-any-repodigest",
       "tag": null,
       "derived": true
+    },
+    "ca4e505122769272416a3d63426b1278": {
+      "published": "2026-12-06",
+      "commit": "ddab49e7e93ae168c25cece03dafa45b2bf074ee",
+      "branch": "fix/image-update-any-repodigest",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8008,7 +8015,8 @@
     "50ef5942ae6d799cb42b411d709734f197fb7830": "dee21a966dac08be76ad1ed26be123e5",
     "a88045c4cc5b8862d40eca0d1159b309f9ef27ab": "dee21a966dac08be76ad1ed26be123e5",
     "ba436da3ed53f0f78c3cd5a2702c7407e24b052c": "f11678dc2636cce023fb53a4f1de77e8",
-    "f8bd4c93b9465d1098f60c6b023f123ef8d60b0d": "5d9803d4b5eead2d3c137771c3fb230a"
+    "f8bd4c93b9465d1098f60c6b023f123ef8d60b0d": "5d9803d4b5eead2d3c137771c3fb230a",
+    "ddab49e7e93ae168c25cece03dafa45b2bf074ee": "ca4e505122769272416a3d63426b1278"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8229,7 +8237,7 @@
     "refs/heads/fix/host-stall-dos": "114b9f345cc2bf0a883e3724dbddd96d76bade52",
     "refs/heads/fix/host-stall-test-release-once": "e5f5caefdc5e619969d4c044ef20a30a86c168cc",
     "refs/heads/fix/hosting-is-not-owning": "0431a6b5d40d966a382c4f620db5aa5fea49da52",
-    "refs/heads/fix/image-update-any-repodigest": "f8bd4c93b9465d1098f60c6b023f123ef8d60b0d",
+    "refs/heads/fix/image-update-any-repodigest": "ddab49e7e93ae168c25cece03dafa45b2bf074ee",
     "refs/heads/fix/input-and-path-hardening": "a3e1ee52e7baf7c36ffa2be867b670221d2263c9",
     "refs/heads/fix/installed-app-rows-at-boot": "ed5e84577cddd76eb18d7ba5844196a7a7f903e3",
     "refs/heads/fix/ip-change-hold-in-blocks": "8afd9395d15feed43f94a6db96c2004739de7c52",
@@ -8678,7 +8686,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 561,
-    "issued_at": "2026-12-06T11:03:29.157Z"
+    "seq": 562,
+    "issued_at": "2026-12-06T14:09:09.599Z"
   }
 }
