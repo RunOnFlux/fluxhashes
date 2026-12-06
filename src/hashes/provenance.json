@@ -6964,6 +6964,13 @@
       "branch": "fix/image-update-any-repodigest",
       "tag": null,
       "derived": true
+    },
+    "745a0279d0bb8c488289699f3de582d4": {
+      "published": "2026-12-06",
+      "commit": "90358a51c56c0d06c3082dbfdeeb1d87fbd1f200",
+      "branch": "fix/legacy-syncthing-starts-on-its-port",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8016,7 +8023,8 @@
     "a88045c4cc5b8862d40eca0d1159b309f9ef27ab": "dee21a966dac08be76ad1ed26be123e5",
     "ba436da3ed53f0f78c3cd5a2702c7407e24b052c": "f11678dc2636cce023fb53a4f1de77e8",
     "f8bd4c93b9465d1098f60c6b023f123ef8d60b0d": "5d9803d4b5eead2d3c137771c3fb230a",
-    "ddab49e7e93ae168c25cece03dafa45b2bf074ee": "ca4e505122769272416a3d63426b1278"
+    "ddab49e7e93ae168c25cece03dafa45b2bf074ee": "ca4e505122769272416a3d63426b1278",
+    "90358a51c56c0d06c3082dbfdeeb1d87fbd1f200": "745a0279d0bb8c488289699f3de582d4"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8243,6 +8251,7 @@
     "refs/heads/fix/ip-change-hold-in-blocks": "8afd9395d15feed43f94a6db96c2004739de7c52",
     "refs/heads/fix/isportopen-timeout-hang": "536af99508381d6268985e23e0c4a4552a480e72",
     "refs/heads/fix/labnet-inbound-cap": "817ea52bf234222c8d7b076d21482845037c47de",
+    "refs/heads/fix/legacy-syncthing-starts-on-its-port": "90358a51c56c0d06c3082dbfdeeb1d87fbd1f200",
     "refs/heads/fix/local-mounts-and-coldstart-scaffolding": "212a296ae1c383907b0e94d3c4b21041adeb6542",
     "refs/heads/fix/lock-version-follows-package": "769ee5646dcbaf111818264de05ceeb9ad12cc96",
     "refs/heads/fix/masterslave-fdm-port": "9d79781476927458e4fef37ae237cb157adae1fd",
@@ -8686,7 +8695,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 562,
-    "issued_at": "2026-12-06T14:09:09.599Z"
+    "seq": 563,
+    "issued_at": "2026-12-06T16:01:55.245Z"
   }
 }
