@@ -6943,6 +6943,13 @@
       "branch": "fix/image-update-any-repodigest",
       "tag": null,
       "derived": true
+    },
+    "f11678dc2636cce023fb53a4f1de77e8": {
+      "published": "2026-12-06",
+      "commit": "ba436da3ed53f0f78c3cd5a2702c7407e24b052c",
+      "branch": "feat/fluxd-signs-node-messages",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -7992,7 +7999,8 @@
     "3ccd7ac05e7161115363db50e296e4abe7fb8136": "aa80c90d6c62b8aa584b86974e9a571c",
     "c03d9f7d2daac28c907813696dbfc50ed20c9679": "aa80c90d6c62b8aa584b86974e9a571c",
     "50ef5942ae6d799cb42b411d709734f197fb7830": "dee21a966dac08be76ad1ed26be123e5",
-    "a88045c4cc5b8862d40eca0d1159b309f9ef27ab": "dee21a966dac08be76ad1ed26be123e5"
+    "a88045c4cc5b8862d40eca0d1159b309f9ef27ab": "dee21a966dac08be76ad1ed26be123e5",
+    "ba436da3ed53f0f78c3cd5a2702c7407e24b052c": "f11678dc2636cce023fb53a4f1de77e8"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8059,7 +8067,7 @@
     "refs/heads/feat/flux-upnpd": "bbad416ae395d771fea758a78fa7a47c145d2f39",
     "refs/heads/feat/fluxd-credentials": "696c09d491f802afe4e25b3bf3b177e13afd0be1",
     "refs/heads/feat/fluxd-reported-directories": "44b8219be8e8756ff422446cde7071f344effd02",
-    "refs/heads/feat/fluxd-signs-node-messages": "c03d9f7d2daac28c907813696dbfc50ed20c9679",
+    "refs/heads/feat/fluxd-signs-node-messages": "ba436da3ed53f0f78c3cd5a2702c7407e24b052c",
     "refs/heads/feat/fluxd-zmq-hashblockheight-topics": "c2b61ed1a18269e02efb99706d2805da1942ac4e",
     "refs/heads/feat/fluxos-memory-reduction": "5b25add9d24d6e9bdbccef46dcf8bb768aed99ba",
     "refs/heads/feat/fluxos-port-file": "89154e870ead1afc80f38b2a9e2c94709d8dad0d",
@@ -8662,7 +8670,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 559,
-    "issued_at": "2026-12-05T20:06:09.687Z"
+    "seq": 560,
+    "issued_at": "2026-12-06T10:35:24.372Z"
   }
 }
