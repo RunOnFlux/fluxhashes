@@ -6985,6 +6985,34 @@
       "branch": "fix/image-update-any-repodigest",
       "tag": null,
       "derived": true
+    },
+    "c16209c8d6e42f335b7a9a9e9d6f8f05": {
+      "published": "2026-12-07",
+      "commit": "91b49f257307d3fb9fc8f6e90141d30d3eff9c24",
+      "branch": "feat/request-bodies",
+      "tag": null,
+      "derived": true
+    },
+    "ae820f908d20ddaa054bd2758a34dd07": {
+      "published": "2026-12-07",
+      "commit": "10a8d8dc2ee30270ba77ca85573fa64929c6d769",
+      "branch": "feat/route-table",
+      "tag": null,
+      "derived": true
+    },
+    "12754a0af63b00dc9407c99e61af0fdf": {
+      "published": "2026-12-07",
+      "commit": "3f156995816c9e325b9b08f83aa4541733422db5",
+      "branch": "feat/session-grants-fluxos",
+      "tag": null,
+      "derived": true
+    },
+    "4e04749633e91a5526c556b2578bfc25": {
+      "published": "2026-12-07",
+      "commit": "78dcbcc1869c6229406daaf390f2ac757b4abce4",
+      "branch": "fix/bound-public-daemon-routes",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8041,7 +8069,11 @@
     "90358a51c56c0d06c3082dbfdeeb1d87fbd1f200": "745a0279d0bb8c488289699f3de582d4",
     "c345feb2a938c487bac33cbae7eebaf0c4f1c62c": "373b45d40a8e01a2706dccd129fd5818",
     "313de75e08bb6d014cfe813a8d76884a02ebb7bc": "373b45d40a8e01a2706dccd129fd5818",
-    "489198de8f3c8e815a73f6102f7184c8f985c2df": "a5d306f6914711c71cf222f580addc29"
+    "489198de8f3c8e815a73f6102f7184c8f985c2df": "a5d306f6914711c71cf222f580addc29",
+    "91b49f257307d3fb9fc8f6e90141d30d3eff9c24": "c16209c8d6e42f335b7a9a9e9d6f8f05",
+    "10a8d8dc2ee30270ba77ca85573fa64929c6d769": "ae820f908d20ddaa054bd2758a34dd07",
+    "3f156995816c9e325b9b08f83aa4541733422db5": "12754a0af63b00dc9407c99e61af0fdf",
+    "78dcbcc1869c6229406daaf390f2ac757b4abce4": "4e04749633e91a5526c556b2578bfc25"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8124,9 +8156,9 @@
     "refs/heads/feat/orbit-health-check": "98eeb861237630dabd38fb02113b5806d761ea05",
     "refs/heads/feat/registry-status-route": "2f79fbb7bfe1d28461afd92391d63bc2172c86e5",
     "refs/heads/feat/release-gate": "3ee1c829bab88b2583bddba86f2574666aa3c36e",
-    "refs/heads/feat/request-bodies": "a245c01fb1af6bba15ae2ce2bf49ec14082346e3",
-    "refs/heads/feat/route-table": "47ba8a65f73e4318dbee13162345910b297cdcf1",
-    "refs/heads/feat/session-grants-fluxos": "6c097558261a1c6006a39001b509e27b0eb9178d",
+    "refs/heads/feat/request-bodies": "91b49f257307d3fb9fc8f6e90141d30d3eff9c24",
+    "refs/heads/feat/route-table": "10a8d8dc2ee30270ba77ca85573fa64929c6d769",
+    "refs/heads/feat/session-grants-fluxos": "3f156995816c9e325b9b08f83aa4541733422db5",
     "refs/heads/feat/support-team-fluxid-list": "0c9fc4b3b93ed34dd118df855ab974e67d4ca981",
     "refs/heads/feat/systemd-ready-notify": "5445902f14dc675495ead108ee23bf915073b9cc",
     "refs/heads/feat/tampering-incident-model": "58335d3f96feff0ebeb1c2a35049828e7133987b",
@@ -8221,7 +8253,7 @@
     "refs/heads/fix/benchmark-debug-arcane-path": "3c148ccd1eb47191b7e2e5c803038b8ab62e579a",
     "refs/heads/fix/block-paced-work": "1eaee89d88b7e2d567d9c0965206c087aa9fd08f",
     "refs/heads/fix/blocked-apps-and-spawner-pool": "69905d6ce7287c5b7554d550f4c5eda827fceba0",
-    "refs/heads/fix/bound-public-daemon-routes": "c9b7ae400209de993260410e731b7fb77fc63a5f",
+    "refs/heads/fix/bound-public-daemon-routes": "78dcbcc1869c6229406daaf390f2ac757b4abce4",
     "refs/heads/fix/bulk-reindex": "800e57f7086a4dcb176a6db5fb00dd92e2ca062f",
     "refs/heads/fix/cloudui-atomic-swap": "2a9002c41ef8a29e322056e26b869b5576defd9f",
     "refs/heads/fix/commandpricing": "fff283d2f1b52186149830dab326210c87dffe2c",
@@ -8713,7 +8745,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 565,
-    "issued_at": "2026-12-07T10:41:44.828Z"
+    "seq": 566,
+    "issued_at": "2026-12-07T10:47:24.422Z"
   }
 }
