@@ -7111,6 +7111,13 @@
       "branch": "fix/g-redeploy-starts-its-primary",
       "tag": null,
       "derived": true
+    },
+    "6dfe8c24ec8fc3ad8807bedda40eb95e": {
+      "published": "2026-12-08",
+      "commit": "cf1d6fca8e9c2b66a50e18aa72ea2df34fcf9e0a",
+      "branch": "feat/fluxd-block-notifications",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8188,7 +8195,8 @@
     "311349eb1293b027f07e2b637676a54a0dfd0c72": "12754a0af63b00dc9407c99e61af0fdf",
     "5a0f88308972c505ee36c484bf847fd301079225": "d54cd8afabed0473eb471306d1bca659",
     "316989c4cce3221a32822844e5286974bf45bab6": "30e6367aeedfedaa46bc43e5cf2998e4",
-    "e8c54f5ce060782312c8259e18e1ffcac6acfe33": "ef6b664d051e5a6e166249e8c0eb9099"
+    "e8c54f5ce060782312c8259e18e1ffcac6acfe33": "ef6b664d051e5a6e166249e8c0eb9099",
+    "cf1d6fca8e9c2b66a50e18aa72ea2df34fcf9e0a": "6dfe8c24ec8fc3ad8807bedda40eb95e"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8254,6 +8262,7 @@
     "refs/heads/feat/enterprise-image-cache": "6a14eb4d5b07072feedd57d75e840d7c085a0164",
     "refs/heads/feat/eslint9-modernize": "5f17f996328c54c81fff0bc7b66cbbf999c5d558",
     "refs/heads/feat/flux-upnpd": "bbad416ae395d771fea758a78fa7a47c145d2f39",
+    "refs/heads/feat/fluxd-block-notifications": "cf1d6fca8e9c2b66a50e18aa72ea2df34fcf9e0a",
     "refs/heads/feat/fluxd-credentials": "696c09d491f802afe4e25b3bf3b177e13afd0be1",
     "refs/heads/feat/fluxd-reported-directories": "44b8219be8e8756ff422446cde7071f344effd02",
     "refs/heads/feat/fluxd-signs-node-messages": "1ab6e9d42e5fd8c5cf8f373647d28a86cc4dadaf",
@@ -8864,7 +8873,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 580,
-    "issued_at": "2026-12-08T12:24:03.133Z"
+    "seq": 581,
+    "issued_at": "2026-12-08T12:49:10.072Z"
   }
 }
