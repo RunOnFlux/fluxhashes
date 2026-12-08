@@ -7132,6 +7132,13 @@
       "branch": "fix/image-update-any-repodigest",
       "tag": null,
       "derived": true
+    },
+    "b9ab27d38d7409df7e4ff1943c2086f9": {
+      "published": "2026-12-08",
+      "commit": "73d0337f1fd372e8dc39884c6a957fa9292d8a14",
+      "branch": "feat/session-grants-fluxos",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8212,7 +8219,8 @@
     "e8c54f5ce060782312c8259e18e1ffcac6acfe33": "ef6b664d051e5a6e166249e8c0eb9099",
     "cf1d6fca8e9c2b66a50e18aa72ea2df34fcf9e0a": "6dfe8c24ec8fc3ad8807bedda40eb95e",
     "45e9eaecbc70f7afd1ff8702f70553a67f016c6b": "27f463ef16600cbd0e538b155fc470d9",
-    "85f466aeb2f0a3c811ad5dc76c07ade579d8ae96": "10eb3908437a2618fe24308adcf4bfbd"
+    "85f466aeb2f0a3c811ad5dc76c07ade579d8ae96": "10eb3908437a2618fe24308adcf4bfbd",
+    "73d0337f1fd372e8dc39884c6a957fa9292d8a14": "b9ab27d38d7409df7e4ff1943c2086f9"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8299,7 +8307,7 @@
     "refs/heads/feat/release-gate": "3ee1c829bab88b2583bddba86f2574666aa3c36e",
     "refs/heads/feat/request-bodies": "91b49f257307d3fb9fc8f6e90141d30d3eff9c24",
     "refs/heads/feat/route-table": "10a8d8dc2ee30270ba77ca85573fa64929c6d769",
-    "refs/heads/feat/session-grants-fluxos": "316989c4cce3221a32822844e5286974bf45bab6",
+    "refs/heads/feat/session-grants-fluxos": "73d0337f1fd372e8dc39884c6a957fa9292d8a14",
     "refs/heads/feat/support-team-fluxid-list": "0c9fc4b3b93ed34dd118df855ab974e67d4ca981",
     "refs/heads/feat/systemd-ready-notify": "5445902f14dc675495ead108ee23bf915073b9cc",
     "refs/heads/feat/tampering-incident-model": "58335d3f96feff0ebeb1c2a35049828e7133987b",
@@ -8889,7 +8897,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 583,
-    "issued_at": "2026-12-08T13:18:23.770Z"
+    "seq": 584,
+    "issued_at": "2026-12-08T15:17:31.756Z"
   }
 }
