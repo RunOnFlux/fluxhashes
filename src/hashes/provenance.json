@@ -7265,6 +7265,13 @@
       "branch": "fix/image-update-any-repodigest",
       "tag": null,
       "derived": true
+    },
+    "30627e0797744c72f06dd4daa1a530e8": {
+      "published": "2026-12-09",
+      "commit": "60158ffe5065b6a7231a1b4ee87bac13882f69d2",
+      "branch": "fix/g-redeploy-starts-its-primary",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8368,7 +8375,9 @@
     "027ab74baba9e735e48a98e7a74019ffe8e26f5d": "9dbd5952629d03cee6e10d333b773219",
     "e05af3fc3b812488ec7e57395d0d6a806acad346": "6b550c5eb20947a052696edfc9c467f5",
     "2146655c2b6c0f8e615ca3e28891c616d1073b57": "9b1dad4c3484d0bbbeb6dc7af4ae26ab",
-    "47f8deb43c706bb3527c52f9edd39b302fcdbd32": "08274fc3946c26229791d7cacd38cdd7"
+    "47f8deb43c706bb3527c52f9edd39b302fcdbd32": "08274fc3946c26229791d7cacd38cdd7",
+    "6d5aab8d9a31385e6733a2c2545efa3bede5dd91": "08274fc3946c26229791d7cacd38cdd7",
+    "60158ffe5065b6a7231a1b4ee87bac13882f69d2": "30627e0797744c72f06dd4daa1a530e8"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8414,7 +8423,7 @@
     "refs/heads/dependabot/npm_and_yarn/test-infra/runner/undici-7.30.1": "378e67dd70f9bc353d46d98fffb21c3c6740f079",
     "refs/heads/dependson": "5b4e1a94d82f3a31e8fe47badca785e034e83b3e",
     "refs/heads/dev-mongod": "b6aa3c6ad7051ee3d7b9aec1bd12fba9f8cfeeee",
-    "refs/heads/development": "21cea4e9ed2b62269a3747897cd9650749ff7988",
+    "refs/heads/development": "6d5aab8d9a31385e6733a2c2545efa3bede5dd91",
     "refs/heads/encryptiontest": "28b74bc5e7996e8057ffd7e289cc42b7dc98c79f",
     "refs/heads/enterprise-app-image-redaction": "1da0c097d2a1b561194aa90ca5ac717df4583cb7",
     "refs/heads/enterprise-changes": "41326b8705714e4388e85ee26a1dfd256c0bc65a",
@@ -8582,7 +8591,7 @@
     "refs/heads/fix/g-install-requires-peer-sync": "d5ddf5008dbf3b1ead61a0fe9c489c9587953eb7",
     "refs/heads/fix/g-paused-start": "9ca54d806e7aa1f915b084db3e71237a80f59ff1",
     "refs/heads/fix/g-primary-role": "b9527eac1b1e1c81d33627a4980c1b049863f957",
-    "refs/heads/fix/g-redeploy-starts-its-primary": "027ab74baba9e735e48a98e7a74019ffe8e26f5d",
+    "refs/heads/fix/g-redeploy-starts-its-primary": "60158ffe5065b6a7231a1b4ee87bac13882f69d2",
     "refs/heads/fix/g-standby-directory-revert-loop": "92e2fed6052c74e9aeef150c927aa95b3f45c92a",
     "refs/heads/fix/geolocation-cache-is-not-the-response": "e3452ba1596ff0a91b4060078dffccf30def7371",
     "refs/heads/fix/global-command-runs-locally": "8c8e0f55ce1f0c04de9ed6566095d5343f11acda",
@@ -9048,7 +9057,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 597,
-    "issued_at": "2026-12-09T14:19:50.512Z"
+    "seq": 598,
+    "issued_at": "2026-12-09T14:26:25.937Z"
   }
 }
