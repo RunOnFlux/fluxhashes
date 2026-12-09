@@ -7181,6 +7181,13 @@
       "branch": "fix/arcane-no-setcap-node",
       "tag": null,
       "derived": true
+    },
+    "da5f002c845ed243d5fb9c895f219d73": {
+      "published": "2026-12-09",
+      "commit": "df5dcaccfcd471601f17192c2fb85779ddc111fa",
+      "branch": "fix/backup-verifies-an-empty-folder",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8272,7 +8279,8 @@
     "abff15d2bddaee88ac7cf2270e15acdae4ff372e": "1a5eb046102e71daef34a3d036e85f3f",
     "4494ded1a120c68c4fbc88e44310af7bb2181e47": "2aa6e4e0cafedfe8e0178e3b7f5ae096",
     "00ef1dbe4ad2578f389f075daadcfab009b1d8c2": "e0cdf28fa8eae6d78779d90ec695cc7e",
-    "00c1621f9d6be7ed6dad49f9255ad300add0ea52": "ddaed4426789ca15a77929b2ce18fdec"
+    "00c1621f9d6be7ed6dad49f9255ad300add0ea52": "ddaed4426789ca15a77929b2ce18fdec",
+    "df5dcaccfcd471601f17192c2fb85779ddc111fa": "da5f002c845ed243d5fb9c895f219d73"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8451,6 +8459,7 @@
     "refs/heads/fix/availability-not-listed": "0cc6f1f8aa7690c7a8eabfec3d1f6c28787eeae0",
     "refs/heads/fix/backup-restore-run-authority": "577ab690ec6ab13fbba6f72c690e37a88cadab1e",
     "refs/heads/fix/backup-restore-running-state": "47445c0f0df23fd0d4064f0be7f5ff626aeab763",
+    "refs/heads/fix/backup-verifies-an-empty-folder": "df5dcaccfcd471601f17192c2fb85779ddc111fa",
     "refs/heads/fix/benchmark-debug-arcane-path": "3c148ccd1eb47191b7e2e5c803038b8ab62e579a",
     "refs/heads/fix/block-paced-work": "1eaee89d88b7e2d567d9c0965206c087aa9fd08f",
     "refs/heads/fix/blocked-apps-and-spawner-pool": "69905d6ce7287c5b7554d550f4c5eda827fceba0",
@@ -8950,7 +8959,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 589,
-    "issued_at": "2026-12-09T10:04:51.574Z"
+    "seq": 590,
+    "issued_at": "2026-12-09T11:26:03.941Z"
   }
 }
