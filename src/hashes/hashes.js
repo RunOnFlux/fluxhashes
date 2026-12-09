@@ -1029,6 +1029,10 @@ function getHashes() {
     'da5f002c845ed243d5fb9c895f219d73',
     'b32979d65ea1aabbf58283904e4805de',
     'fe1515409e07e7455679812b8a511f7f',
+    '215d9420a6591dfcd8f6d961b0fff0c6',
+    '5d1b242818eb5a919f8d730825965b3f',
+    '5bd4ac7c98e977e56782eaeb536fd5e1',
+    'fc79f9c7a98a69df77a239cb41e3ffdf',
   ];
 }
 
