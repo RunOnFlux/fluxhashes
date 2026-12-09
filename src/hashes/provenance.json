@@ -7251,6 +7251,13 @@
       "branch": "fix/streamchain-chainstate-layout",
       "tag": null,
       "derived": true
+    },
+    "9b1dad4c3484d0bbbeb6dc7af4ae26ab": {
+      "published": "2026-12-09",
+      "commit": "2146655c2b6c0f8e615ca3e28891c616d1073b57",
+      "branch": "fix/address-moves",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8352,7 +8359,8 @@
     "35c98839d27713b6e085e1137a01575289f5115b": "fc79f9c7a98a69df77a239cb41e3ffdf",
     "03cd132ad7f0f5f72b0f6c75905286f31e993b9a": "588892f140a3a6ad621697947eb64586",
     "027ab74baba9e735e48a98e7a74019ffe8e26f5d": "9dbd5952629d03cee6e10d333b773219",
-    "e05af3fc3b812488ec7e57395d0d6a806acad346": "6b550c5eb20947a052696edfc9c467f5"
+    "e05af3fc3b812488ec7e57395d0d6a806acad346": "6b550c5eb20947a052696edfc9c467f5",
+    "2146655c2b6c0f8e615ca3e28891c616d1073b57": "9b1dad4c3484d0bbbeb6dc7af4ae26ab"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8517,6 +8525,7 @@
     "refs/heads/file_editor": "04c1775737baf421febcbb4c3a5c78490ea19b28",
     "refs/heads/fix-restore-delete": "d1bc30b7c362892c4fd1987d297a7a5c1c0c2d62",
     "refs/heads/fix/8.19-follow-ups": "01f4df5b8e42b8e6f28b10a68fd000fbb7a9c619",
+    "refs/heads/fix/address-moves": "2146655c2b6c0f8e615ca3e28891c616d1073b57",
     "refs/heads/fix/announced-apps": "29087999daedec4dc06412b1d903b4e9cee29d60",
     "refs/heads/fix/api-refinements": "21953b40de27edb3e8b9431a9542bb0e5134e478",
     "refs/heads/fix/app-input-validation": "04ddc7e2ed289b950bb3dfc8f842173cadce1455",
@@ -9031,7 +9040,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 595,
-    "issued_at": "2026-12-09T13:03:38.340Z"
+    "seq": 596,
+    "issued_at": "2026-12-09T13:58:01.316Z"
   }
 }
