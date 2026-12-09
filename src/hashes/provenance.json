@@ -7230,6 +7230,20 @@
       "branch": "fix/bound-public-daemon-routes",
       "tag": null,
       "derived": true
+    },
+    "588892f140a3a6ad621697947eb64586": {
+      "published": "2026-12-09",
+      "commit": "03cd132ad7f0f5f72b0f6c75905286f31e993b9a",
+      "branch": "fix/backup-verifies-an-empty-folder",
+      "tag": null,
+      "derived": true
+    },
+    "9dbd5952629d03cee6e10d333b773219": {
+      "published": "2026-12-09",
+      "commit": "027ab74baba9e735e48a98e7a74019ffe8e26f5d",
+      "branch": "fix/g-redeploy-starts-its-primary",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8328,7 +8342,9 @@
     "0ad50502e433da9a8dc36de75edf1b2b6ea5a16b": "215d9420a6591dfcd8f6d961b0fff0c6",
     "3c101f4a38488ea1c58ebe029037fd2342e6b0db": "5d1b242818eb5a919f8d730825965b3f",
     "caaa550da384c4547e32ffbe82a3bb13291ff2a0": "5bd4ac7c98e977e56782eaeb536fd5e1",
-    "35c98839d27713b6e085e1137a01575289f5115b": "fc79f9c7a98a69df77a239cb41e3ffdf"
+    "35c98839d27713b6e085e1137a01575289f5115b": "fc79f9c7a98a69df77a239cb41e3ffdf",
+    "03cd132ad7f0f5f72b0f6c75905286f31e993b9a": "588892f140a3a6ad621697947eb64586",
+    "027ab74baba9e735e48a98e7a74019ffe8e26f5d": "9dbd5952629d03cee6e10d333b773219"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8507,7 +8523,7 @@
     "refs/heads/fix/availability-not-listed": "0cc6f1f8aa7690c7a8eabfec3d1f6c28787eeae0",
     "refs/heads/fix/backup-restore-run-authority": "577ab690ec6ab13fbba6f72c690e37a88cadab1e",
     "refs/heads/fix/backup-restore-running-state": "47445c0f0df23fd0d4064f0be7f5ff626aeab763",
-    "refs/heads/fix/backup-verifies-an-empty-folder": "df5dcaccfcd471601f17192c2fb85779ddc111fa",
+    "refs/heads/fix/backup-verifies-an-empty-folder": "03cd132ad7f0f5f72b0f6c75905286f31e993b9a",
     "refs/heads/fix/benchmark-debug-arcane-path": "3c148ccd1eb47191b7e2e5c803038b8ab62e579a",
     "refs/heads/fix/block-paced-work": "1eaee89d88b7e2d567d9c0965206c087aa9fd08f",
     "refs/heads/fix/blocked-apps-and-spawner-pool": "69905d6ce7287c5b7554d550f4c5eda827fceba0",
@@ -8541,7 +8557,7 @@
     "refs/heads/fix/g-install-requires-peer-sync": "d5ddf5008dbf3b1ead61a0fe9c489c9587953eb7",
     "refs/heads/fix/g-paused-start": "9ca54d806e7aa1f915b084db3e71237a80f59ff1",
     "refs/heads/fix/g-primary-role": "b9527eac1b1e1c81d33627a4980c1b049863f957",
-    "refs/heads/fix/g-redeploy-starts-its-primary": "4494ded1a120c68c4fbc88e44310af7bb2181e47",
+    "refs/heads/fix/g-redeploy-starts-its-primary": "027ab74baba9e735e48a98e7a74019ffe8e26f5d",
     "refs/heads/fix/g-standby-directory-revert-loop": "92e2fed6052c74e9aeef150c927aa95b3f45c92a",
     "refs/heads/fix/geolocation-cache-is-not-the-response": "e3452ba1596ff0a91b4060078dffccf30def7371",
     "refs/heads/fix/global-command-runs-locally": "8c8e0f55ce1f0c04de9ed6566095d5343f11acda",
@@ -9007,7 +9023,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 593,
-    "issued_at": "2026-12-09T12:55:23.857Z"
+    "seq": 594,
+    "issued_at": "2026-12-09T13:02:57.347Z"
   }
 }
