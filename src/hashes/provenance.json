@@ -7293,6 +7293,20 @@
       "branch": "fix/orphan-app-containers",
       "tag": null,
       "derived": true
+    },
+    "7504f234c77bbad49ee82bbaa273c7df": {
+      "published": "2026-12-10",
+      "commit": "b96dbebc2e56cc04566a7b7ae6581b4546c48f8f",
+      "branch": "feat/fluxd-block-notifications",
+      "tag": null,
+      "derived": true
+    },
+    "f74bc0fb12b189b6eb3e35e83cb2dbe1": {
+      "published": "2026-12-10",
+      "commit": "bf3b38290803cadf4f4ac4f0b9fffe709761f2a3",
+      "branch": "fix/boot-deadline-moved-node",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8413,7 +8427,10 @@
     "33b575b3f83e2d4463de28b6ffd591ac540df32d": "08274fc3946c26229791d7cacd38cdd7",
     "d143e29ad9e247a72e82c9187c4fb8d8091dc5d8": "08274fc3946c26229791d7cacd38cdd7",
     "be5cfe5f7703dccb5b5c006ff706d3add7bd234d": "492ce8ea76a11f1f1dacbd636caa536b",
-    "10336cf9f506dc07ed25135a58f9ddf2b3806d43": "6f3de2c3055ac081db3b53005319912f"
+    "10336cf9f506dc07ed25135a58f9ddf2b3806d43": "6f3de2c3055ac081db3b53005319912f",
+    "b96dbebc2e56cc04566a7b7ae6581b4546c48f8f": "7504f234c77bbad49ee82bbaa273c7df",
+    "c2da90aa13e97a2d8f7c67bc94ddcee56a4b504b": "64e908dff51c6d60a4d399b1eeabc568",
+    "bf3b38290803cadf4f4ac4f0b9fffe709761f2a3": "f74bc0fb12b189b6eb3e35e83cb2dbe1"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8489,7 +8506,7 @@
     "refs/heads/feat/enterprise-image-cache": "6a14eb4d5b07072feedd57d75e840d7c085a0164",
     "refs/heads/feat/eslint9-modernize": "5f17f996328c54c81fff0bc7b66cbbf999c5d558",
     "refs/heads/feat/flux-upnpd": "bbad416ae395d771fea758a78fa7a47c145d2f39",
-    "refs/heads/feat/fluxd-block-notifications": "9482dc894b4f0fa1db739d620236b21933ef69f3",
+    "refs/heads/feat/fluxd-block-notifications": "b96dbebc2e56cc04566a7b7ae6581b4546c48f8f",
     "refs/heads/feat/fluxd-credentials": "696c09d491f802afe4e25b3bf3b177e13afd0be1",
     "refs/heads/feat/fluxd-reported-directories": "44b8219be8e8756ff422446cde7071f344effd02",
     "refs/heads/feat/fluxd-signs-node-messages": "22df14f3ed805a06e7efbf679a639990e7d57a2b",
@@ -8588,7 +8605,7 @@
     "refs/heads/file_editor": "04c1775737baf421febcbb4c3a5c78490ea19b28",
     "refs/heads/fix-restore-delete": "d1bc30b7c362892c4fd1987d297a7a5c1c0c2d62",
     "refs/heads/fix/8.19-follow-ups": "01f4df5b8e42b8e6f28b10a68fd000fbb7a9c619",
-    "refs/heads/fix/address-moves": "2146655c2b6c0f8e615ca3e28891c616d1073b57",
+    "refs/heads/fix/address-moves": "c2da90aa13e97a2d8f7c67bc94ddcee56a4b504b",
     "refs/heads/fix/announced-apps": "29087999daedec4dc06412b1d903b4e9cee29d60",
     "refs/heads/fix/api-refinements": "21953b40de27edb3e8b9431a9542bb0e5134e478",
     "refs/heads/fix/app-input-validation": "04ddc7e2ed289b950bb3dfc8f842173cadce1455",
@@ -8607,6 +8624,7 @@
     "refs/heads/fix/benchmark-debug-arcane-path": "3c148ccd1eb47191b7e2e5c803038b8ab62e579a",
     "refs/heads/fix/block-paced-work": "1eaee89d88b7e2d567d9c0965206c087aa9fd08f",
     "refs/heads/fix/blocked-apps-and-spawner-pool": "69905d6ce7287c5b7554d550f4c5eda827fceba0",
+    "refs/heads/fix/boot-deadline-moved-node": "bf3b38290803cadf4f4ac4f0b9fffe709761f2a3",
     "refs/heads/fix/bound-public-daemon-routes": "35c98839d27713b6e085e1137a01575289f5115b",
     "refs/heads/fix/bulk-reindex": "800e57f7086a4dcb176a6db5fb00dd92e2ca062f",
     "refs/heads/fix/cloudui-atomic-swap": "2a9002c41ef8a29e322056e26b869b5576defd9f",
@@ -9106,7 +9124,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 601,
-    "issued_at": "2026-12-10T14:19:59.975Z"
+    "seq": 602,
+    "issued_at": "2026-12-10T16:27:22.366Z"
   }
 }
