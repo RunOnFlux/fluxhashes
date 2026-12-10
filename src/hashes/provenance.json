@@ -7279,6 +7279,13 @@
       "branch": "lab/address-moves",
       "tag": null,
       "derived": true
+    },
+    "492ce8ea76a11f1f1dacbd636caa536b": {
+      "published": "2026-12-10",
+      "commit": "be5cfe5f7703dccb5b5c006ff706d3add7bd234d",
+      "branch": "fix/orphan-app-containers",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8387,7 +8394,18 @@
     "60158ffe5065b6a7231a1b4ee87bac13882f69d2": "30627e0797744c72f06dd4daa1a530e8",
     "e7037d65a27215479639bb679aa85cf0b740108d": "64e908dff51c6d60a4d399b1eeabc568",
     "b7740d82fcb7721c8d19c55918fbd12974f4b0d8": "08274fc3946c26229791d7cacd38cdd7",
-    "3cd269d7fb0326e7cd3bc288f063c691c33c6a0c": "08274fc3946c26229791d7cacd38cdd7"
+    "3cd269d7fb0326e7cd3bc288f063c691c33c6a0c": "08274fc3946c26229791d7cacd38cdd7",
+    "eb6b053fb95fc418df94e2e26169621c3b16db6a": "08274fc3946c26229791d7cacd38cdd7",
+    "c14b65ce31c4b7d15754e39c3be0be0b14155ab8": "08274fc3946c26229791d7cacd38cdd7",
+    "66b539a92e27b1ebc106f6118866f4174340b1bc": "08274fc3946c26229791d7cacd38cdd7",
+    "d0fdb2bf22dbccac3b0aba516293ce4d4dc4d327": "08274fc3946c26229791d7cacd38cdd7",
+    "53d63c555601a48f757ca0f20df6115609149877": "08274fc3946c26229791d7cacd38cdd7",
+    "70d0645f07f318f896cea4686125bdf77422e22c": "08274fc3946c26229791d7cacd38cdd7",
+    "0ea6be1722fffe9b9111edf106fe915e8b6785b5": "08274fc3946c26229791d7cacd38cdd7",
+    "5ddd80f82d3e35417da67b42761bd882ba5a2898": "08274fc3946c26229791d7cacd38cdd7",
+    "33b575b3f83e2d4463de28b6ffd591ac540df32d": "08274fc3946c26229791d7cacd38cdd7",
+    "d143e29ad9e247a72e82c9187c4fb8d8091dc5d8": "08274fc3946c26229791d7cacd38cdd7",
+    "be5cfe5f7703dccb5b5c006ff706d3add7bd234d": "492ce8ea76a11f1f1dacbd636caa536b"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8429,7 +8447,17 @@
     "refs/heads/copilot/docker-restart-policy": "719bfd8ea5f526888cca51d3646a1fa40a54253f",
     "refs/heads/decrypt-previous-fix": "5a922ee30a640d4ae8a2929ed59a35fe8a941038",
     "refs/heads/dependabot/npm_and_yarn/babel/core-7.29.13": "3dafc02f38f3d5823b410316aac03bfd14b7eaf9",
+    "refs/heads/dependabot/npm_and_yarn/development/chai-as-promised-8.0.2": "eb6b053fb95fc418df94e2e26169621c3b16db6a",
+    "refs/heads/dependabot/npm_and_yarn/development/dockerode-5.0.1": "c14b65ce31c4b7d15754e39c3be0be0b14155ab8",
+    "refs/heads/dependabot/npm_and_yarn/development/js-yaml-5.5.1": "66b539a92e27b1ebc106f6118866f4174340b1bc",
+    "refs/heads/dependabot/npm_and_yarn/development/minor-and-patch-7ba7499a08": "d0fdb2bf22dbccac3b0aba516293ce4d4dc4d327",
+    "refs/heads/dependabot/npm_and_yarn/development/uuid-14.0.3": "53d63c555601a48f757ca0f20df6115609149877",
     "refs/heads/dependabot/npm_and_yarn/js-yaml-4.3.2": "af9f54bd4c372f2ae4f9f323ab80648640f86945",
+    "refs/heads/dependabot/npm_and_yarn/test-infra/runner/development/eventsource-5.1.7": "70d0645f07f318f896cea4686125bdf77422e22c",
+    "refs/heads/dependabot/npm_and_yarn/test-infra/runner/development/noble/hashes-2.5.0": "0ea6be1722fffe9b9111edf106fe915e8b6785b5",
+    "refs/heads/dependabot/npm_and_yarn/test-infra/runner/development/noble/secp256k1-3.2.0": "5ddd80f82d3e35417da67b42761bd882ba5a2898",
+    "refs/heads/dependabot/npm_and_yarn/test-infra/runner/development/testcontainers-12.2.2": "33b575b3f83e2d4463de28b6ffd591ac540df32d",
+    "refs/heads/dependabot/npm_and_yarn/test-infra/runner/development/undici-8.14.1": "d143e29ad9e247a72e82c9187c4fb8d8091dc5d8",
     "refs/heads/dependabot/npm_and_yarn/test-infra/runner/undici-7.30.1": "378e67dd70f9bc353d46d98fffb21c3c6740f079",
     "refs/heads/dependson": "5b4e1a94d82f3a31e8fe47badca785e034e83b3e",
     "refs/heads/dev-mongod": "b6aa3c6ad7051ee3d7b9aec1bd12fba9f8cfeeee",
@@ -8630,6 +8658,7 @@
     "refs/heads/fix/node-firewall": "a6566cb03ba292cdb2872e4c630eadd59bd21748",
     "refs/heads/fix/nodetier-unavailable-while-daemon-warms": "ff03cfd216cf70ad2879fc7976cd5ad5aa2c5ba9",
     "refs/heads/fix/one-operation-per-app": "38017e3ad8a6688f968262236919605b9da1c056",
+    "refs/heads/fix/orphan-app-containers": "be5cfe5f7703dccb5b5c006ff706d3add7bd234d",
     "refs/heads/fix/own-address-after-move": "0753d33e5737680abd566350126fe8de2394c6a9",
     "refs/heads/fix/peer-gated-readiness": "2856ed9f1a6bc09ece902a2d1d85ea133ddb78ba",
     "refs/heads/fix/peer-liveness-credits-any-traffic": "71e8e4db6073449bbf1d62e625ce415d0b90b56f",
@@ -9069,7 +9098,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 599,
-    "issued_at": "2026-12-09T19:52:35.354Z"
+    "seq": 600,
+    "issued_at": "2026-12-10T14:10:28.189Z"
   }
 }
