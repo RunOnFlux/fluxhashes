@@ -7263,7 +7263,7 @@
       "published": "2026-12-09",
       "commit": "47f8deb43c706bb3527c52f9edd39b302fcdbd32",
       "branch": "fix/image-update-any-repodigest",
-      "tag": null,
+      "tag": "v8.26.0",
       "derived": true
     },
     "30627e0797744c72f06dd4daa1a530e8": {
@@ -8386,7 +8386,8 @@
     "6d5aab8d9a31385e6733a2c2545efa3bede5dd91": "08274fc3946c26229791d7cacd38cdd7",
     "60158ffe5065b6a7231a1b4ee87bac13882f69d2": "30627e0797744c72f06dd4daa1a530e8",
     "e7037d65a27215479639bb679aa85cf0b740108d": "64e908dff51c6d60a4d399b1eeabc568",
-    "b7740d82fcb7721c8d19c55918fbd12974f4b0d8": "08274fc3946c26229791d7cacd38cdd7"
+    "b7740d82fcb7721c8d19c55918fbd12974f4b0d8": "08274fc3946c26229791d7cacd38cdd7",
+    "3cd269d7fb0326e7cd3bc288f063c691c33c6a0c": "08274fc3946c26229791d7cacd38cdd7"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8711,7 +8712,7 @@
     "refs/heads/legacyissues": "20535840ce70e7993f6d2496ed84ab8039166682",
     "refs/heads/loading": "647b87987769b94609b4ebc6c1cd896d325d1347",
     "refs/heads/localhost": "4a07e7313e7d6934f16e0c193be6356bf83a6823",
-    "refs/heads/master": "6a2a30e5142c8b659a55e6a94fd536e7b48103be",
+    "refs/heads/master": "3cd269d7fb0326e7cd3bc288f063c691c33c6a0c",
     "refs/heads/masterB": "2fd11101e8dc66274fbd698dd9a4aecd8b0491d8",
     "refs/heads/masterDev": "3b9325dc8af3db04a2fe342244e29b9d9a34d78c",
     "refs/heads/mongod-gpg": "9e60c845e87193e2a9bc7d6178c96c4ab820e9e1",
@@ -9051,6 +9052,7 @@
     "refs/tags/v8.23.1": "69955f19870ca1767b75302e2d8210fa418289a9",
     "refs/tags/v8.24.0": "cd7b9835666a7975a084926bfa0e2e3d7b086772",
     "refs/tags/v8.25.0": "6a2a30e5142c8b659a55e6a94fd536e7b48103be",
+    "refs/tags/v8.26.0": "3cd269d7fb0326e7cd3bc288f063c691c33c6a0c",
     "refs/tags/v8.3.0": "aa7c19aa686d24f9bee5d6302d46dad945f1926b",
     "refs/tags/v8.3.1": "96ccd537335d02e8d823dc83d95edeb7005852b3",
     "refs/tags/v8.4.0": "dc8da715684b30cf62577febec59ff5f883107b2",
