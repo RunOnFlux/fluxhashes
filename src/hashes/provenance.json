@@ -8440,7 +8440,8 @@
     "6b938e9acfb1a61f2b9d6ef22876081b2e031488": "08274fc3946c26229791d7cacd38cdd7",
     "63408446ad462c9cdf2aaeffbbd42749ffef9c44": "08274fc3946c26229791d7cacd38cdd7",
     "c9fdd386d81cd02376ea660ef6b92ffb18e2f3a7": "08274fc3946c26229791d7cacd38cdd7",
-    "f54b920fe22fdc875c285ba23a84b25d0140513b": "08274fc3946c26229791d7cacd38cdd7"
+    "f54b920fe22fdc875c285ba23a84b25d0140513b": "08274fc3946c26229791d7cacd38cdd7",
+    "7c49bbeeb77d4a4de4c590cd57455a7316ca5d14": "08274fc3946c26229791d7cacd38cdd7"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8475,6 +8476,7 @@
     "refs/heads/bugfix/www_auth_header": "4fbd65dfe13a3e2bc79176006ca671f2717cbd80",
     "refs/heads/burst": "af8267770ab6b37434c2f2a5047c5cb3cdc4c8a4",
     "refs/heads/checkout-loading": "6d97c7e4ce55fd161db36675b74a914b11b28560",
+    "refs/heads/chore/chai-6": "7c49bbeeb77d4a4de4c590cd57455a7316ca5d14",
     "refs/heads/chore/deps-2026-11-27": "a19f5f5265bb44e8813612d40c83b8681d54aed3",
     "refs/heads/chore/drop-unused-uuid": "c9fdd386d81cd02376ea660ef6b92ffb18e2f3a7",
     "refs/heads/chore/eslint-cleanup": "d2a17375e339e5fa2d4382317053ed6efbb78ed3",
