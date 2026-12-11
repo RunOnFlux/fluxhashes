@@ -8442,7 +8442,8 @@
     "c9fdd386d81cd02376ea660ef6b92ffb18e2f3a7": "08274fc3946c26229791d7cacd38cdd7",
     "f54b920fe22fdc875c285ba23a84b25d0140513b": "08274fc3946c26229791d7cacd38cdd7",
     "7c49bbeeb77d4a4de4c590cd57455a7316ca5d14": "08274fc3946c26229791d7cacd38cdd7",
-    "da42017e34646105fba4124c389f7301b664b1de": "08274fc3946c26229791d7cacd38cdd7"
+    "da42017e34646105fba4124c389f7301b664b1de": "08274fc3946c26229791d7cacd38cdd7",
+    "3922e8e933b72b312bff7dc08abe9f0a167712a7": "08274fc3946c26229791d7cacd38cdd7"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8483,6 +8484,7 @@
     "refs/heads/chore/eslint-cleanup": "d2a17375e339e5fa2d4382317053ed6efbb78ed3",
     "refs/heads/chore/nat-upnp-2": "d0f4261d086a430ebf3751a71c096f17b1e385cc",
     "refs/heads/chore/nat-upnp-2.0.6": "07e63358e78a871d03b2a23211e2f14c51cfe5e3",
+    "refs/heads/chore/runner-deps": "3922e8e933b72b312bff7dc08abe9f0a167712a7",
     "refs/heads/ci/npm-ci": "7815d3bc50753029dfdfc49ea7746bc11fa19c60",
     "refs/heads/ci/publish-skips-dependabot": "800d362ae1a46fcd7e3e20f4abf3f1ef297e80fc",
     "refs/heads/copilot/docker-restart-policy": "719bfd8ea5f526888cca51d3646a1fa40a54253f",
@@ -8494,7 +8496,6 @@
     "refs/heads/dependabot/npm_and_yarn/development/uuid-14.0.3": "6b938e9acfb1a61f2b9d6ef22876081b2e031488",
     "refs/heads/dependabot/npm_and_yarn/js-yaml-4.3.2": "af9f54bd4c372f2ae4f9f323ab80648640f86945",
     "refs/heads/dependabot/npm_and_yarn/test-infra/runner/development/eventsource-5.1.7": "70d0645f07f318f896cea4686125bdf77422e22c",
-    "refs/heads/dependabot/npm_and_yarn/test-infra/runner/development/noble/hashes-2.5.0": "0ea6be1722fffe9b9111edf106fe915e8b6785b5",
     "refs/heads/dependabot/npm_and_yarn/test-infra/runner/development/noble/secp256k1-3.2.0": "5ddd80f82d3e35417da67b42761bd882ba5a2898",
     "refs/heads/dependabot/npm_and_yarn/test-infra/runner/development/testcontainers-12.2.2": "33b575b3f83e2d4463de28b6ffd591ac540df32d",
     "refs/heads/dependabot/npm_and_yarn/test-infra/runner/development/undici-8.14.1": "d143e29ad9e247a72e82c9187c4fb8d8091dc5d8",
