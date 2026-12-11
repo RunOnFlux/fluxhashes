@@ -7342,6 +7342,13 @@
       "branch": "fix/bound-public-daemon-routes",
       "tag": null,
       "derived": true
+    },
+    "51ac111a930fd65d3b939b7a015bca99": {
+      "published": "2026-12-11",
+      "commit": "263be5fb4f9d85cc8a949159b55c5ed4d7f5184d",
+      "branch": "fix/geolocation-moves",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8485,7 +8492,8 @@
     "6473716adc72372cb3a1b3866c39b2685e5ab67b": "76113719c9d8f14eed5f4df943a8f923",
     "74deaa90ac8ce87321131560b59a30c22030aed9": "6cf222088ffd8bb9ed8f699a15723f99",
     "b2dae01baef02e6ff3badef1406d44a2ad0a5a23": "38ad86f5d3a8326aff529eee980f3d42",
-    "95910bf49a164dcccd4caca8d4659796816210f5": "08274fc3946c26229791d7cacd38cdd7"
+    "95910bf49a164dcccd4caca8d4659796816210f5": "08274fc3946c26229791d7cacd38cdd7",
+    "263be5fb4f9d85cc8a949159b55c5ed4d7f5184d": "51ac111a930fd65d3b939b7a015bca99"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8716,6 +8724,7 @@
     "refs/heads/fix/g-redeploy-starts-its-primary": "60158ffe5065b6a7231a1b4ee87bac13882f69d2",
     "refs/heads/fix/g-standby-directory-revert-loop": "92e2fed6052c74e9aeef150c927aa95b3f45c92a",
     "refs/heads/fix/geolocation-cache-is-not-the-response": "e3452ba1596ff0a91b4060078dffccf30def7371",
+    "refs/heads/fix/geolocation-moves": "263be5fb4f9d85cc8a949159b55c5ed4d7f5184d",
     "refs/heads/fix/global-command-runs-locally": "8c8e0f55ce1f0c04de9ed6566095d5343f11acda",
     "refs/heads/fix/handback-holders-by-collateral": "d68082b37c23be0610d7e6947341fdfb963dcf3d",
     "refs/heads/fix/harden": "827f558f172b20203d9b3059eb374ce4a02cbd64",
@@ -9182,7 +9191,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 603,
-    "issued_at": "2026-12-11T09:59:54.741Z"
+    "seq": 604,
+    "issued_at": "2026-12-11T13:24:52.146Z"
   }
 }
