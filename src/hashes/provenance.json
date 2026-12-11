@@ -8430,7 +8430,8 @@
     "10336cf9f506dc07ed25135a58f9ddf2b3806d43": "6f3de2c3055ac081db3b53005319912f",
     "b96dbebc2e56cc04566a7b7ae6581b4546c48f8f": "7504f234c77bbad49ee82bbaa273c7df",
     "c2da90aa13e97a2d8f7c67bc94ddcee56a4b504b": "64e908dff51c6d60a4d399b1eeabc568",
-    "bf3b38290803cadf4f4ac4f0b9fffe709761f2a3": "f74bc0fb12b189b6eb3e35e83cb2dbe1"
+    "bf3b38290803cadf4f4ac4f0b9fffe709761f2a3": "f74bc0fb12b189b6eb3e35e83cb2dbe1",
+    "7815d3bc50753029dfdfc49ea7746bc11fa19c60": "08274fc3946c26229791d7cacd38cdd7"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8469,6 +8470,7 @@
     "refs/heads/chore/eslint-cleanup": "d2a17375e339e5fa2d4382317053ed6efbb78ed3",
     "refs/heads/chore/nat-upnp-2": "d0f4261d086a430ebf3751a71c096f17b1e385cc",
     "refs/heads/chore/nat-upnp-2.0.6": "07e63358e78a871d03b2a23211e2f14c51cfe5e3",
+    "refs/heads/ci/npm-ci": "7815d3bc50753029dfdfc49ea7746bc11fa19c60",
     "refs/heads/copilot/docker-restart-policy": "719bfd8ea5f526888cca51d3646a1fa40a54253f",
     "refs/heads/decrypt-previous-fix": "5a922ee30a640d4ae8a2929ed59a35fe8a941038",
     "refs/heads/dependabot/npm_and_yarn/babel/core-7.29.13": "3dafc02f38f3d5823b410316aac03bfd14b7eaf9",
