@@ -7412,6 +7412,13 @@
       "branch": "feat/app-swap-pool",
       "tag": null,
       "derived": true
+    },
+    "900830ac622607601ceb4bb536ce9e14": {
+      "published": "2026-12-12",
+      "commit": "b97050219d894b478f7d4c8cc5828b22ecb92ceb",
+      "branch": "feat/node-operators",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8572,7 +8579,8 @@
     "4f7b894dc53ef66b38b24c165e09411ce2709cd6": "2fbe1542666d683eb3dad198286ee737",
     "6b905e83dfa9b3144807cd0d92d72a1d66a5ab5c": "6e7d544077b5b6b68d61cc096c01e369",
     "25c8b91145e3bb855c5d6134b7b51c35b31e1280": "ae8c2c376297cd11d80703bb22f4c7bd",
-    "586df2bf5ac7d98ae36ceb6c37f9c09a5e85dcc9": "29d8ccd8d056b4ffb52d8a3e27b81fbc"
+    "586df2bf5ac7d98ae36ceb6c37f9c09a5e85dcc9": "29d8ccd8d056b4ffb52d8a3e27b81fbc",
+    "b97050219d894b478f7d4c8cc5828b22ecb92ceb": "900830ac622607601ceb4bb536ce9e14"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8667,6 +8675,7 @@
     "refs/heads/feat/mongodb-version-info": "820aaca49772bc97ba8ed202a81b591980884b38",
     "refs/heads/feat/network-profile-files": "a9ec72238cddd3e3046d79d7cfb1aa735737ed83",
     "refs/heads/feat/network-profiles": "d6bc44bf161cd4b501a422b1667d47949c9cc27c",
+    "refs/heads/feat/node-operators": "b97050219d894b478f7d4c8cc5828b22ecb92ceb",
     "refs/heads/feat/orbit-health-check": "98eeb861237630dabd38fb02113b5806d761ea05",
     "refs/heads/feat/registry-status-route": "2f79fbb7bfe1d28461afd92391d63bc2172c86e5",
     "refs/heads/feat/release-gate": "3ee1c829bab88b2583bddba86f2574666aa3c36e",
@@ -9271,7 +9280,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 608,
-    "issued_at": "2026-12-12T10:52:41.738Z"
+    "seq": 609,
+    "issued_at": "2026-12-12T11:09:27.680Z"
   }
 }
