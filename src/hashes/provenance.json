@@ -8511,7 +8511,10 @@
     "3b68549b1515f4ffc7c4224988832b13e5147250": "8674fdccb105e9f50c8624489af60653",
     "bfc3d7dfc6cb663a581760db66373299451ea8f0": "8674fdccb105e9f50c8624489af60653",
     "830b4b55fafbe38816117f06ff032e652aeaf4e9": "f9e5a85d4c51f46b564362089c51a2cc",
-    "b1219358d4b3914c4f7341c4287502359c4d1f48": "51ac111a930fd65d3b939b7a015bca99"
+    "b1219358d4b3914c4f7341c4287502359c4d1f48": "51ac111a930fd65d3b939b7a015bca99",
+    "e3e4c84c9a3bb8e3075c835472093da83b457b50": "7504f234c77bbad49ee82bbaa273c7df",
+    "2540f2f46d533ed2eabac0f85f0537647f1fca6d": "64e908dff51c6d60a4d399b1eeabc568",
+    "06f5ef5dfcc64f6521ace08583b54c38101578e9": "f74bc0fb12b189b6eb3e35e83cb2dbe1"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8590,7 +8593,7 @@
     "refs/heads/feat/enterprise-image-cache": "6a14eb4d5b07072feedd57d75e840d7c085a0164",
     "refs/heads/feat/eslint9-modernize": "5f17f996328c54c81fff0bc7b66cbbf999c5d558",
     "refs/heads/feat/flux-upnpd": "bbad416ae395d771fea758a78fa7a47c145d2f39",
-    "refs/heads/feat/fluxd-block-notifications": "b96dbebc2e56cc04566a7b7ae6581b4546c48f8f",
+    "refs/heads/feat/fluxd-block-notifications": "e3e4c84c9a3bb8e3075c835472093da83b457b50",
     "refs/heads/feat/fluxd-credentials": "696c09d491f802afe4e25b3bf3b177e13afd0be1",
     "refs/heads/feat/fluxd-reported-directories": "44b8219be8e8756ff422446cde7071f344effd02",
     "refs/heads/feat/fluxd-signs-node-messages": "22df14f3ed805a06e7efbf679a639990e7d57a2b",
@@ -8689,7 +8692,7 @@
     "refs/heads/file_editor": "04c1775737baf421febcbb4c3a5c78490ea19b28",
     "refs/heads/fix-restore-delete": "d1bc30b7c362892c4fd1987d297a7a5c1c0c2d62",
     "refs/heads/fix/8.19-follow-ups": "01f4df5b8e42b8e6f28b10a68fd000fbb7a9c619",
-    "refs/heads/fix/address-moves": "c2da90aa13e97a2d8f7c67bc94ddcee56a4b504b",
+    "refs/heads/fix/address-moves": "2540f2f46d533ed2eabac0f85f0537647f1fca6d",
     "refs/heads/fix/announced-apps": "29087999daedec4dc06412b1d903b4e9cee29d60",
     "refs/heads/fix/api-refinements": "21953b40de27edb3e8b9431a9542bb0e5134e478",
     "refs/heads/fix/app-input-validation": "04ddc7e2ed289b950bb3dfc8f842173cadce1455",
@@ -8708,7 +8711,7 @@
     "refs/heads/fix/benchmark-debug-arcane-path": "3c148ccd1eb47191b7e2e5c803038b8ab62e579a",
     "refs/heads/fix/block-paced-work": "1eaee89d88b7e2d567d9c0965206c087aa9fd08f",
     "refs/heads/fix/blocked-apps-and-spawner-pool": "69905d6ce7287c5b7554d550f4c5eda827fceba0",
-    "refs/heads/fix/boot-deadline-moved-node": "bf3b38290803cadf4f4ac4f0b9fffe709761f2a3",
+    "refs/heads/fix/boot-deadline-moved-node": "06f5ef5dfcc64f6521ace08583b54c38101578e9",
     "refs/heads/fix/bound-public-daemon-routes": "b2dae01baef02e6ff3badef1406d44a2ad0a5a23",
     "refs/heads/fix/bulk-reindex": "800e57f7086a4dcb176a6db5fb00dd92e2ca062f",
     "refs/heads/fix/cloudui-atomic-swap": "2a9002c41ef8a29e322056e26b869b5576defd9f",
