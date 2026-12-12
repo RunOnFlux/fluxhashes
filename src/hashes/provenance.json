@@ -7405,6 +7405,13 @@
       "branch": "fix/geolocation-moves",
       "tag": null,
       "derived": true
+    },
+    "29d8ccd8d056b4ffb52d8a3e27b81fbc": {
+      "published": "2026-12-12",
+      "commit": "586df2bf5ac7d98ae36ceb6c37f9c09a5e85dcc9",
+      "branch": "feat/app-swap-pool",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8564,7 +8571,8 @@
     "5daebdb833ced734a0b847b8f40cad0b93078845": "906628dab445c961b4a9bf9c0c9abb18",
     "4f7b894dc53ef66b38b24c165e09411ce2709cd6": "2fbe1542666d683eb3dad198286ee737",
     "6b905e83dfa9b3144807cd0d92d72a1d66a5ab5c": "6e7d544077b5b6b68d61cc096c01e369",
-    "25c8b91145e3bb855c5d6134b7b51c35b31e1280": "ae8c2c376297cd11d80703bb22f4c7bd"
+    "25c8b91145e3bb855c5d6134b7b51c35b31e1280": "ae8c2c376297cd11d80703bb22f4c7bd",
+    "586df2bf5ac7d98ae36ceb6c37f9c09a5e85dcc9": "29d8ccd8d056b4ffb52d8a3e27b81fbc"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8628,7 +8636,7 @@
     "refs/heads/enterprise-app-image-redaction": "1da0c097d2a1b561194aa90ca5ac717df4583cb7",
     "refs/heads/enterprise-changes": "41326b8705714e4388e85ee26a1dfd256c0bc65a",
     "refs/heads/enterprisenetwork": "b832f8a62287b43a21a00454706e98621b11731f",
-    "refs/heads/feat/app-swap-pool": "cc4b5163eae41b695d3e80419290aa2528174599",
+    "refs/heads/feat/app-swap-pool": "586df2bf5ac7d98ae36ceb6c37f9c09a5e85dcc9",
     "refs/heads/feat/arcane-fluxos-image": "60b257cb74ac004aa85afba0e546c52ec064bd7d",
     "refs/heads/feat/benchmark-socket": "e560f11d2137e06e1cb8c16e8b0fb826d1e786f6",
     "refs/heads/feat/btc-message-without-bitcoinjs": "608f4d95eccbf47410c1649a7212e05041dde241",
@@ -9263,7 +9271,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 607,
-    "issued_at": "2026-12-12T10:43:06.793Z"
+    "seq": 608,
+    "issued_at": "2026-12-12T10:52:41.738Z"
   }
 }
