@@ -7447,6 +7447,13 @@
       "branch": "feat/app-swap-pool",
       "tag": null,
       "derived": true
+    },
+    "46c79f1bdef57fc21b62ef59faac09ff": {
+      "published": "2026-12-12",
+      "commit": "5b9b04b89ced76627c6e6af076faee1f3dfd3dd2",
+      "branch": "fix/cutoff-primary-fences",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8612,7 +8619,8 @@
     "a9416f1c13fa17ca8ec12cd0546a1ed1467d5248": "c58e16c6a77356d846390cd9fa3983f8",
     "580aef96596b03dc9efcf2d60ee915098c153480": "bdec3b8c497bdf5e51f7755dd5437692",
     "d733d12fe489444140e97643fc68967d8a20e3b6": "830234871ae8d2f401c20799b69052ee",
-    "48f17e85950b2a054b63049ee078a0fda1738565": "543ad2a1344f410ab3e53ea2379521ee"
+    "48f17e85950b2a054b63049ee078a0fda1738565": "543ad2a1344f410ab3e53ea2379521ee",
+    "5b9b04b89ced76627c6e6af076faee1f3dfd3dd2": "46c79f1bdef57fc21b62ef59faac09ff"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8820,7 +8828,7 @@
     "refs/heads/fix/container-not-found-crash-and-spurious-uninstall": "a4877cc5691198572c459987ec3e0e0a585ce578",
     "refs/heads/fix/cpu-burst-correctness": "5a769b0cf0dbd644c761f083586545fe1a568f42",
     "refs/heads/fix/crossing-dial": "c08ea1f78b87b01ca29d844d86340d1268b63855",
-    "refs/heads/fix/cutoff-primary-fences": "830b4b55fafbe38816117f06ff032e652aeaf4e9",
+    "refs/heads/fix/cutoff-primary-fences": "5b9b04b89ced76627c6e6af076faee1f3dfd3dd2",
     "refs/heads/fix/database-timeouts": "68c145899378d61803fd210442aa9fbb5c4eef69",
     "refs/heads/fix/dep-security-bumps": "cde3a54efb4e53179f867f1e09c3010614224e46",
     "refs/heads/fix/dns-lookup-fallback": "c41ce58640df0badbd67b7b9e053be4e2f6e32e4",
@@ -9313,7 +9321,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 613,
-    "issued_at": "2026-12-12T16:58:25.602Z"
+    "seq": 614,
+    "issued_at": "2026-12-12T18:32:13.261Z"
   }
 }
