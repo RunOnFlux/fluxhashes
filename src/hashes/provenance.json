@@ -8628,7 +8628,12 @@
     "d733d12fe489444140e97643fc68967d8a20e3b6": "830234871ae8d2f401c20799b69052ee",
     "48f17e85950b2a054b63049ee078a0fda1738565": "543ad2a1344f410ab3e53ea2379521ee",
     "5b9b04b89ced76627c6e6af076faee1f3dfd3dd2": "46c79f1bdef57fc21b62ef59faac09ff",
-    "1ee2de6bb1fa38d1be5326cec4795118a7b840ad": "1985600b60b0bb1219f09ea581ae354c"
+    "1ee2de6bb1fa38d1be5326cec4795118a7b840ad": "1985600b60b0bb1219f09ea581ae354c",
+    "33d57d640b1455833356732f7dcb8f0e1dc295d1": "8674fdccb105e9f50c8624489af60653",
+    "1f2826a7e5193ca93c4bfc5639d95d7c09f3fd09": "8674fdccb105e9f50c8624489af60653",
+    "71b667906a54a97a42d54a24c5941979e639834b": "8674fdccb105e9f50c8624489af60653",
+    "497147e8ee13ba70a73f6225dfd8d195adb2f4e1": "8674fdccb105e9f50c8624489af60653",
+    "0779fa52c46ff044c860f813a25a43ba28d78cb3": "8674fdccb105e9f50c8624489af60653"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8677,7 +8682,12 @@
     "refs/heads/dependabot/npm_and_yarn/babel/core-7.29.13": "3dafc02f38f3d5823b410316aac03bfd14b7eaf9",
     "refs/heads/dependabot/npm_and_yarn/development/chai-as-promised-8.0.2": "e1fcfcadb046b4d37a434b2dd729fa42dd11a088",
     "refs/heads/dependabot/npm_and_yarn/development/dockerode-5.0.1": "c14b65ce31c4b7d15754e39c3be0be0b14155ab8",
+    "refs/heads/dependabot/npm_and_yarn/development/eslint-10.16.0": "33d57d640b1455833356732f7dcb8f0e1dc295d1",
+    "refs/heads/dependabot/npm_and_yarn/development/google-auth-library-11.4.0": "1f2826a7e5193ca93c4bfc5639d95d7c09f3fd09",
+    "refs/heads/dependabot/npm_and_yarn/development/minor-and-patch-6105f68a83": "71b667906a54a97a42d54a24c5941979e639834b",
     "refs/heads/dependabot/npm_and_yarn/development/minor-and-patch-7ba7499a08": "d0fdb2bf22dbccac3b0aba516293ce4d4dc4d327",
+    "refs/heads/dependabot/npm_and_yarn/development/node-cmd-6.0.1": "497147e8ee13ba70a73f6225dfd8d195adb2f4e1",
+    "refs/heads/dependabot/npm_and_yarn/development/sinon-22.1.0": "0779fa52c46ff044c860f813a25a43ba28d78cb3",
     "refs/heads/dependabot/npm_and_yarn/development/uuid-14.0.3": "6b938e9acfb1a61f2b9d6ef22876081b2e031488",
     "refs/heads/dependabot/npm_and_yarn/js-yaml-4.3.2": "af9f54bd4c372f2ae4f9f323ab80648640f86945",
     "refs/heads/dependabot/npm_and_yarn/test-infra/runner/development/eventsource-5.1.7": "70d0645f07f318f896cea4686125bdf77422e22c",
