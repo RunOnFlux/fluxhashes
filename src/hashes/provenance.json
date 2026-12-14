@@ -8657,7 +8657,8 @@
     "0779fa52c46ff044c860f813a25a43ba28d78cb3": "8674fdccb105e9f50c8624489af60653",
     "fa1be4fd79fc5d38bd435d5ac6820edc3d6fa5b4": "1b2ef02eab6c2a0a9e14e9b0da824e00",
     "c1cf82c57e413a25abe60f578f069e1bebd0c080": "1a12bce412dc8a8e21106c373ef3d3bc",
-    "16e613c7c7a1f1699cde1d9cb26b40e6cce601ee": "bc820bcb6698ca6d714516a50d3461fc"
+    "16e613c7c7a1f1699cde1d9cb26b40e6cce601ee": "bc820bcb6698ca6d714516a50d3461fc",
+    "c746bd0c4024b7097f23ad9290bd42ebd66ad7c7": "5c0ebce2cf9d42b9632b1159936825bb"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8763,7 +8764,7 @@
     "refs/heads/feat/registry-status-route": "2f79fbb7bfe1d28461afd92391d63bc2172c86e5",
     "refs/heads/feat/release-gate": "3ee1c829bab88b2583bddba86f2574666aa3c36e",
     "refs/heads/feat/request-bodies": "62b43f318f15099ee7e8d3cb6520a746115285f7",
-    "refs/heads/feat/route-table": "da43eb87be8f7b95c643b757b7c5eef4f7f7e14e",
+    "refs/heads/feat/route-table": "c746bd0c4024b7097f23ad9290bd42ebd66ad7c7",
     "refs/heads/feat/session-grants-fluxos": "5daebdb833ced734a0b847b8f40cad0b93078845",
     "refs/heads/feat/support-team-fluxid-list": "0c9fc4b3b93ed34dd118df855ab974e67d4ca981",
     "refs/heads/feat/systemd-ready-notify": "5445902f14dc675495ead108ee23bf915073b9cc",
