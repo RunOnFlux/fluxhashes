@@ -7510,6 +7510,13 @@
       "branch": "fix/routers-that-cut-connections",
       "tag": null,
       "derived": true
+    },
+    "b21d2f74111b8ff5c7f68165a3c745d2": {
+      "published": "2026-12-14",
+      "commit": "0412b0d3bc1a41b6d59493b5a66e54ae45353d1c",
+      "branch": "feat/app-swap-pool",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8701,7 +8708,8 @@
     "63215415f68429b394b1d1984150464930474d79": "d5d4a7ccfb33ebc0b5829b36545a7f73",
     "89c7072e0e1f278fd809667da37dbff8a77be80b": "d5d4a7ccfb33ebc0b5829b36545a7f73",
     "f574470ccd43e21b5c6294467927606187fd120a": "23e97175fd5ff426ff139360f36239f6",
-    "abab7da99fa272e8aa81a13a41d08462fe54fec7": "8a0907f0948627bef1a9bfd466a7d295"
+    "abab7da99fa272e8aa81a13a41d08462fe54fec7": "8a0907f0948627bef1a9bfd466a7d295",
+    "0412b0d3bc1a41b6d59493b5a66e54ae45353d1c": "b21d2f74111b8ff5c7f68165a3c745d2"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8771,7 +8779,7 @@
     "refs/heads/enterprise-app-image-redaction": "1da0c097d2a1b561194aa90ca5ac717df4583cb7",
     "refs/heads/enterprise-changes": "41326b8705714e4388e85ee26a1dfd256c0bc65a",
     "refs/heads/enterprisenetwork": "b832f8a62287b43a21a00454706e98621b11731f",
-    "refs/heads/feat/app-swap-pool": "16e613c7c7a1f1699cde1d9cb26b40e6cce601ee",
+    "refs/heads/feat/app-swap-pool": "0412b0d3bc1a41b6d59493b5a66e54ae45353d1c",
     "refs/heads/feat/arcane-fluxos-image": "60b257cb74ac004aa85afba0e546c52ec064bd7d",
     "refs/heads/feat/benchmark-socket": "e560f11d2137e06e1cb8c16e8b0fb826d1e786f6",
     "refs/heads/feat/btc-message-without-bitcoinjs": "608f4d95eccbf47410c1649a7212e05041dde241",
@@ -9410,7 +9418,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 622,
-    "issued_at": "2026-12-14T15:20:36.710Z"
+    "seq": 623,
+    "issued_at": "2026-12-14T15:35:09.877Z"
   }
 }
