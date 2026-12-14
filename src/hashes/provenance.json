@@ -7517,6 +7517,20 @@
       "branch": "feat/app-swap-pool",
       "tag": null,
       "derived": true
+    },
+    "c6542f4630ab65a482ed3547f626bce2": {
+      "published": "2026-12-14",
+      "commit": "2866848c6e5d6760b608d6fc2bea61627a1551f8",
+      "branch": "fix/package-alerts",
+      "tag": null,
+      "derived": true
+    },
+    "a7dd793b6ba6181d9d39fb3acdc93b75": {
+      "published": "2026-12-14",
+      "commit": "c09f400ab08318cbaad1ad78c24f697bdeae6e7e",
+      "branch": "fix/package-alerts",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8710,7 +8724,9 @@
     "f574470ccd43e21b5c6294467927606187fd120a": "23e97175fd5ff426ff139360f36239f6",
     "abab7da99fa272e8aa81a13a41d08462fe54fec7": "8a0907f0948627bef1a9bfd466a7d295",
     "0412b0d3bc1a41b6d59493b5a66e54ae45353d1c": "b21d2f74111b8ff5c7f68165a3c745d2",
-    "4eac2b195103da8741378acb925c54c087e075b6": "b21d2f74111b8ff5c7f68165a3c745d2"
+    "4eac2b195103da8741378acb925c54c087e075b6": "b21d2f74111b8ff5c7f68165a3c745d2",
+    "2866848c6e5d6760b608d6fc2bea61627a1551f8": "c6542f4630ab65a482ed3547f626bce2",
+    "c09f400ab08318cbaad1ad78c24f697bdeae6e7e": "a7dd793b6ba6181d9d39fb3acdc93b75"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8980,6 +8996,7 @@
     "refs/heads/fix/one-operation-per-app": "38017e3ad8a6688f968262236919605b9da1c056",
     "refs/heads/fix/orphan-app-containers": "10336cf9f506dc07ed25135a58f9ddf2b3806d43",
     "refs/heads/fix/own-address-after-move": "0753d33e5737680abd566350126fe8de2394c6a9",
+    "refs/heads/fix/package-alerts": "2866848c6e5d6760b608d6fc2bea61627a1551f8",
     "refs/heads/fix/peer-gated-readiness": "2856ed9f1a6bc09ece902a2d1d85ea133ddb78ba",
     "refs/heads/fix/peer-liveness-credits-any-traffic": "71e8e4db6073449bbf1d62e625ce415d0b90b56f",
     "refs/heads/fix/post-install-broadcast-ordering": "c8d567899ffed7c328dc1bb2f5530c146a268726",
@@ -9419,7 +9436,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 623,
-    "issued_at": "2026-12-14T15:35:09.877Z"
+    "seq": 624,
+    "issued_at": "2026-12-14T16:02:39.980Z"
   }
 }
