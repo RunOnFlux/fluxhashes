@@ -7489,6 +7489,13 @@
       "branch": "chore/drop-node-cmd",
       "tag": null,
       "derived": true
+    },
+    "d5d4a7ccfb33ebc0b5829b36545a7f73": {
+      "published": "2026-12-14",
+      "commit": "63215415f68429b394b1d1984150464930474d79",
+      "branch": "chore/eslint-10",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8676,7 +8683,8 @@
     "747517982ad2bb0aba3843ff3dde51d6d6ad52f3": "ec7b01700a4a516cfb70ef2f88a79549",
     "832288a76f7012f37d946f4c90c98ae1b2e630f5": "ec7b01700a4a516cfb70ef2f88a79549",
     "a5ee4e7fe57557c4e6798a678665bef89bad314a": "ec7b01700a4a516cfb70ef2f88a79549",
-    "6dc8554981c2fba22ee17f505170e256872f3fa0": "ec7b01700a4a516cfb70ef2f88a79549"
+    "6dc8554981c2fba22ee17f505170e256872f3fa0": "ec7b01700a4a516cfb70ef2f88a79549",
+    "63215415f68429b394b1d1984150464930474d79": "d5d4a7ccfb33ebc0b5829b36545a7f73"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8715,7 +8723,7 @@
     "refs/heads/chore/deps-2026-11-27": "a19f5f5265bb44e8813612d40c83b8681d54aed3",
     "refs/heads/chore/drop-node-cmd": "66ea235f1412500ba95c7d10dd06d6f7e4aa6040",
     "refs/heads/chore/drop-unused-uuid": "c9fdd386d81cd02376ea660ef6b92ffb18e2f3a7",
-    "refs/heads/chore/eslint-10": "6dc8554981c2fba22ee17f505170e256872f3fa0",
+    "refs/heads/chore/eslint-10": "63215415f68429b394b1d1984150464930474d79",
     "refs/heads/chore/eslint-cleanup": "d2a17375e339e5fa2d4382317053ed6efbb78ed3",
     "refs/heads/chore/nat-upnp-2": "d0f4261d086a430ebf3751a71c096f17b1e385cc",
     "refs/heads/chore/nat-upnp-2.0.6": "07e63358e78a871d03b2a23211e2f14c51cfe5e3",
@@ -9384,7 +9392,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 619,
-    "issued_at": "2026-12-14T12:17:45.500Z"
+    "seq": 620,
+    "issued_at": "2026-12-14T13:22:34.192Z"
   }
 }
