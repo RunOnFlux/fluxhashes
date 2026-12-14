@@ -7468,6 +7468,13 @@
       "branch": "fix/g-redeploy-starts-its-primary",
       "tag": null,
       "derived": true
+    },
+    "1a12bce412dc8a8e21106c373ef3d3bc": {
+      "published": "2026-12-14",
+      "commit": "c1cf82c57e413a25abe60f578f069e1bebd0c080",
+      "branch": "feat/cpu-verify",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8641,7 +8648,8 @@
     "71b667906a54a97a42d54a24c5941979e639834b": "8674fdccb105e9f50c8624489af60653",
     "497147e8ee13ba70a73f6225dfd8d195adb2f4e1": "8674fdccb105e9f50c8624489af60653",
     "0779fa52c46ff044c860f813a25a43ba28d78cb3": "8674fdccb105e9f50c8624489af60653",
-    "fa1be4fd79fc5d38bd435d5ac6820edc3d6fa5b4": "1b2ef02eab6c2a0a9e14e9b0da824e00"
+    "fa1be4fd79fc5d38bd435d5ac6820edc3d6fa5b4": "1b2ef02eab6c2a0a9e14e9b0da824e00",
+    "c1cf82c57e413a25abe60f578f069e1bebd0c080": "1a12bce412dc8a8e21106c373ef3d3bc"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8719,6 +8727,7 @@
     "refs/heads/feat/compress-several-sources": "b066961f2418a63576d162f824973a935c4514a7",
     "refs/heads/feat/container-reconciler": "7d2cee9caae1b1584ef66b5cb177bb0fb43cc104",
     "refs/heads/feat/container-runtime-dos": "1d5e4b880bf7e80b103aa0b79c9eff313d658082",
+    "refs/heads/feat/cpu-verify": "c1cf82c57e413a25abe60f578f069e1bebd0c080",
     "refs/heads/feat/docker-event-crash-recovery": "bc64c97e71123448900102cb9f135f7f6f0cf57f",
     "refs/heads/feat/dos-recurrence": "889a0aedac58c35bfe740fbcff1e14bc3be7491a",
     "refs/heads/feat/dos-residential-non-arcane": "88079c0a74664f8e0016b1c8be08d5d9937e8318",
@@ -9347,7 +9356,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 616,
-    "issued_at": "2026-12-13T18:38:36.639Z"
+    "seq": 617,
+    "issued_at": "2026-12-14T07:41:48.182Z"
   }
 }
