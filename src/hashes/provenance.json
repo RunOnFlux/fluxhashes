@@ -7496,6 +7496,13 @@
       "branch": "chore/eslint-10",
       "tag": null,
       "derived": true
+    },
+    "23e97175fd5ff426ff139360f36239f6": {
+      "published": "2026-12-14",
+      "commit": "f574470ccd43e21b5c6294467927606187fd120a",
+      "branch": "feat/request-bodies",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8685,7 +8692,8 @@
     "a5ee4e7fe57557c4e6798a678665bef89bad314a": "ec7b01700a4a516cfb70ef2f88a79549",
     "6dc8554981c2fba22ee17f505170e256872f3fa0": "ec7b01700a4a516cfb70ef2f88a79549",
     "63215415f68429b394b1d1984150464930474d79": "d5d4a7ccfb33ebc0b5829b36545a7f73",
-    "89c7072e0e1f278fd809667da37dbff8a77be80b": "d5d4a7ccfb33ebc0b5829b36545a7f73"
+    "89c7072e0e1f278fd809667da37dbff8a77be80b": "d5d4a7ccfb33ebc0b5829b36545a7f73",
+    "f574470ccd43e21b5c6294467927606187fd120a": "23e97175fd5ff426ff139360f36239f6"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8791,7 +8799,7 @@
     "refs/heads/feat/orbit-health-check": "98eeb861237630dabd38fb02113b5806d761ea05",
     "refs/heads/feat/registry-status-route": "2f79fbb7bfe1d28461afd92391d63bc2172c86e5",
     "refs/heads/feat/release-gate": "3ee1c829bab88b2583bddba86f2574666aa3c36e",
-    "refs/heads/feat/request-bodies": "8f8a7c0dc807ff2a2f102e15ed8260cc7a3b6098",
+    "refs/heads/feat/request-bodies": "f574470ccd43e21b5c6294467927606187fd120a",
     "refs/heads/feat/route-table": "c746bd0c4024b7097f23ad9290bd42ebd66ad7c7",
     "refs/heads/feat/session-grants-fluxos": "5daebdb833ced734a0b847b8f40cad0b93078845",
     "refs/heads/feat/support-team-fluxid-list": "0c9fc4b3b93ed34dd118df855ab974e67d4ca981",
@@ -9393,7 +9401,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 620,
-    "issued_at": "2026-12-14T13:22:34.192Z"
+    "seq": 621,
+    "issued_at": "2026-12-14T14:55:11.104Z"
   }
 }
