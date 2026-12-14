@@ -7503,6 +7503,13 @@
       "branch": "feat/request-bodies",
       "tag": null,
       "derived": true
+    },
+    "8a0907f0948627bef1a9bfd466a7d295": {
+      "published": "2026-12-14",
+      "commit": "abab7da99fa272e8aa81a13a41d08462fe54fec7",
+      "branch": "fix/routers-that-cut-connections",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8693,7 +8700,8 @@
     "6dc8554981c2fba22ee17f505170e256872f3fa0": "ec7b01700a4a516cfb70ef2f88a79549",
     "63215415f68429b394b1d1984150464930474d79": "d5d4a7ccfb33ebc0b5829b36545a7f73",
     "89c7072e0e1f278fd809667da37dbff8a77be80b": "d5d4a7ccfb33ebc0b5829b36545a7f73",
-    "f574470ccd43e21b5c6294467927606187fd120a": "23e97175fd5ff426ff139360f36239f6"
+    "f574470ccd43e21b5c6294467927606187fd120a": "23e97175fd5ff426ff139360f36239f6",
+    "abab7da99fa272e8aa81a13a41d08462fe54fec7": "8a0907f0948627bef1a9bfd466a7d295"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8978,6 +8986,7 @@
     "refs/heads/fix/remove-zelappspecifications": "969ecd055ff82d0189bb62983da56c0dcf65d1df",
     "refs/heads/fix/restart-always-and-backoff-cap": "3daa270108de5d7e9524eaf0db2697376a92258e",
     "refs/heads/fix/restart-pacing-crash-only": "c24d09937a178c359ef00cca74ea41af7d155694",
+    "refs/heads/fix/routers-that-cut-connections": "abab7da99fa272e8aa81a13a41d08462fe54fec7",
     "refs/heads/fix/runningsince-local-truth": "541750727abe390f6817fbb0fe64f82d051969ae",
     "refs/heads/fix/same-ip-port-collision": "84eb20a286b392618da0a6ad0cd770df52ac607d",
     "refs/heads/fix/security-audit-findings": "9fc71553626eaa310ee670b7d57169b8384c4a85",
@@ -9401,7 +9410,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 621,
-    "issued_at": "2026-12-14T14:55:11.104Z"
+    "seq": 622,
+    "issued_at": "2026-12-14T15:20:36.710Z"
   }
 }
