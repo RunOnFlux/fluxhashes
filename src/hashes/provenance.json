@@ -8660,7 +8660,9 @@
     "16e613c7c7a1f1699cde1d9cb26b40e6cce601ee": "bc820bcb6698ca6d714516a50d3461fc",
     "c746bd0c4024b7097f23ad9290bd42ebd66ad7c7": "5c0ebce2cf9d42b9632b1159936825bb",
     "f669a3a9d10932225e5b0a3be10244a2e617a15f": "5c0ebce2cf9d42b9632b1159936825bb",
-    "8f8a7c0dc807ff2a2f102e15ed8260cc7a3b6098": "4e3581b1036d7a0ed44c1e1b58606ca3"
+    "8f8a7c0dc807ff2a2f102e15ed8260cc7a3b6098": "4e3581b1036d7a0ed44c1e1b58606ca3",
+    "a7fdf38650fb5d3503b7b0e87d73c529a11c392e": "5c0ebce2cf9d42b9632b1159936825bb",
+    "692efe73c5a66ae61e15c41ac1820bd3fb0f82fb": "5c0ebce2cf9d42b9632b1159936825bb"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8702,6 +8704,7 @@
     "refs/heads/chore/nat-upnp-2": "d0f4261d086a430ebf3751a71c096f17b1e385cc",
     "refs/heads/chore/nat-upnp-2.0.6": "07e63358e78a871d03b2a23211e2f14c51cfe5e3",
     "refs/heads/chore/runner-deps": "3922e8e933b72b312bff7dc08abe9f0a167712a7",
+    "refs/heads/chore/ws-8.23.2": "a7fdf38650fb5d3503b7b0e87d73c529a11c392e",
     "refs/heads/ci/npm-ci": "7815d3bc50753029dfdfc49ea7746bc11fa19c60",
     "refs/heads/ci/publish-skips-dependabot": "800d362ae1a46fcd7e3e20f4abf3f1ef297e80fc",
     "refs/heads/copilot/docker-restart-policy": "719bfd8ea5f526888cca51d3646a1fa40a54253f",
@@ -8709,7 +8712,7 @@
     "refs/heads/dependabot/npm_and_yarn/babel/core-7.29.13": "3dafc02f38f3d5823b410316aac03bfd14b7eaf9",
     "refs/heads/dependabot/npm_and_yarn/development/chai-as-promised-8.0.2": "e1fcfcadb046b4d37a434b2dd729fa42dd11a088",
     "refs/heads/dependabot/npm_and_yarn/development/dockerode-5.0.1": "c14b65ce31c4b7d15754e39c3be0be0b14155ab8",
-    "refs/heads/dependabot/npm_and_yarn/development/eslint-10.16.0": "33d57d640b1455833356732f7dcb8f0e1dc295d1",
+    "refs/heads/dependabot/npm_and_yarn/development/eslint-10.16.0": "692efe73c5a66ae61e15c41ac1820bd3fb0f82fb",
     "refs/heads/dependabot/npm_and_yarn/development/google-auth-library-11.4.0": "1f2826a7e5193ca93c4bfc5639d95d7c09f3fd09",
     "refs/heads/dependabot/npm_and_yarn/development/minor-and-patch-6105f68a83": "71b667906a54a97a42d54a24c5941979e639834b",
     "refs/heads/dependabot/npm_and_yarn/development/minor-and-patch-7ba7499a08": "d0fdb2bf22dbccac3b0aba516293ce4d4dc4d327",
