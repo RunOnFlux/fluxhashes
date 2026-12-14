@@ -7482,6 +7482,13 @@
       "branch": "feat/app-swap-pool",
       "tag": null,
       "derived": true
+    },
+    "ec7b01700a4a516cfb70ef2f88a79549": {
+      "published": "2026-12-14",
+      "commit": "66ea235f1412500ba95c7d10dd06d6f7e4aa6040",
+      "branch": "chore/drop-node-cmd",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8663,7 +8670,9 @@
     "8f8a7c0dc807ff2a2f102e15ed8260cc7a3b6098": "4e3581b1036d7a0ed44c1e1b58606ca3",
     "a7fdf38650fb5d3503b7b0e87d73c529a11c392e": "5c0ebce2cf9d42b9632b1159936825bb",
     "692efe73c5a66ae61e15c41ac1820bd3fb0f82fb": "5c0ebce2cf9d42b9632b1159936825bb",
-    "550660085f08018cd839b156d7b393962493d17b": "5c0ebce2cf9d42b9632b1159936825bb"
+    "550660085f08018cd839b156d7b393962493d17b": "5c0ebce2cf9d42b9632b1159936825bb",
+    "66ea235f1412500ba95c7d10dd06d6f7e4aa6040": "ec7b01700a4a516cfb70ef2f88a79549",
+    "594ad6ae8d228c6dbcc96f830e6ad7c363a164ec": "5c0ebce2cf9d42b9632b1159936825bb"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8700,6 +8709,7 @@
     "refs/heads/checkout-loading": "6d97c7e4ce55fd161db36675b74a914b11b28560",
     "refs/heads/chore/chai-6": "7c49bbeeb77d4a4de4c590cd57455a7316ca5d14",
     "refs/heads/chore/deps-2026-11-27": "a19f5f5265bb44e8813612d40c83b8681d54aed3",
+    "refs/heads/chore/drop-node-cmd": "66ea235f1412500ba95c7d10dd06d6f7e4aa6040",
     "refs/heads/chore/drop-unused-uuid": "c9fdd386d81cd02376ea660ef6b92ffb18e2f3a7",
     "refs/heads/chore/eslint-cleanup": "d2a17375e339e5fa2d4382317053ed6efbb78ed3",
     "refs/heads/chore/nat-upnp-2": "d0f4261d086a430ebf3751a71c096f17b1e385cc",
@@ -8714,7 +8724,7 @@
     "refs/heads/dependabot/npm_and_yarn/development/chai-as-promised-8.0.2": "e1fcfcadb046b4d37a434b2dd729fa42dd11a088",
     "refs/heads/dependabot/npm_and_yarn/development/dockerode-5.0.1": "c14b65ce31c4b7d15754e39c3be0be0b14155ab8",
     "refs/heads/dependabot/npm_and_yarn/development/eslint-10.16.0": "692efe73c5a66ae61e15c41ac1820bd3fb0f82fb",
-    "refs/heads/dependabot/npm_and_yarn/development/google-auth-library-11.4.0": "1f2826a7e5193ca93c4bfc5639d95d7c09f3fd09",
+    "refs/heads/dependabot/npm_and_yarn/development/google-auth-library-11.4.0": "594ad6ae8d228c6dbcc96f830e6ad7c363a164ec",
     "refs/heads/dependabot/npm_and_yarn/development/minor-and-patch-6105f68a83": "71b667906a54a97a42d54a24c5941979e639834b",
     "refs/heads/dependabot/npm_and_yarn/development/minor-and-patch-7ba7499a08": "d0fdb2bf22dbccac3b0aba516293ce4d4dc4d327",
     "refs/heads/dependabot/npm_and_yarn/development/node-cmd-6.0.1": "497147e8ee13ba70a73f6225dfd8d195adb2f4e1",
@@ -9371,7 +9381,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 618,
-    "issued_at": "2026-12-14T09:49:01.592Z"
+    "seq": 619,
+    "issued_at": "2026-12-14T12:17:45.500Z"
   }
 }
