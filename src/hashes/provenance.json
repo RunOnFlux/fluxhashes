@@ -7559,6 +7559,13 @@
       "branch": "fix/package-alerts",
       "tag": null,
       "derived": true
+    },
+    "16198bf53a6f53e5ca1375b1ab3e8979": {
+      "published": "2026-12-15",
+      "commit": "dcc33e9209a07a98a349a3ddf2a2729e9bfdd364",
+      "branch": "fix/package-alerts",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8760,7 +8767,8 @@
     "35dc4c2b6ce958533e7ae528a1a6ee8e30be26f7": "6fd7da8853ee48cc26e9668f665ad59b",
     "99988a3ce479376dc13b7cc9f6c0a95deab79bf9": "5f033a3dccc7ca92c80b5bd5de223dcf",
     "34389da69f9c26b7063fc46a02a2efb863a73a33": "5f033a3dccc7ca92c80b5bd5de223dcf",
-    "fa998e114ca869aec14805e1733dfbc2f80d6b55": "9b0436fce668705c13f76833b63a4a07"
+    "fa998e114ca869aec14805e1733dfbc2f80d6b55": "9b0436fce668705c13f76833b63a4a07",
+    "dcc33e9209a07a98a349a3ddf2a2729e9bfdd364": "16198bf53a6f53e5ca1375b1ab3e8979"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9030,7 +9038,7 @@
     "refs/heads/fix/one-operation-per-app": "38017e3ad8a6688f968262236919605b9da1c056",
     "refs/heads/fix/orphan-app-containers": "10336cf9f506dc07ed25135a58f9ddf2b3806d43",
     "refs/heads/fix/own-address-after-move": "0753d33e5737680abd566350126fe8de2394c6a9",
-    "refs/heads/fix/package-alerts": "fa998e114ca869aec14805e1733dfbc2f80d6b55",
+    "refs/heads/fix/package-alerts": "dcc33e9209a07a98a349a3ddf2a2729e9bfdd364",
     "refs/heads/fix/peer-gated-readiness": "2856ed9f1a6bc09ece902a2d1d85ea133ddb78ba",
     "refs/heads/fix/peer-liveness-credits-any-traffic": "71e8e4db6073449bbf1d62e625ce415d0b90b56f",
     "refs/heads/fix/peer-set-dos-clears-on-expiry": "f4c73a82b53e4fc25c3e7754e6a7dd7d329baeb0",
@@ -9471,7 +9479,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 628,
-    "issued_at": "2026-12-15T11:22:39.878Z"
+    "seq": 629,
+    "issued_at": "2026-12-15T11:31:42.115Z"
   }
 }
