@@ -7566,6 +7566,41 @@
       "branch": "fix/package-alerts",
       "tag": null,
       "derived": true
+    },
+    "048938784a827c927e374f88925e5b90": {
+      "published": "2026-12-15",
+      "commit": "faf249b670e7cb1f9248c4f3f6e4dd1a0d318114",
+      "branch": "feat/fluxd-block-notifications",
+      "tag": null,
+      "derived": true
+    },
+    "6204193105223638f43f9898dd79b51c": {
+      "published": "2026-12-15",
+      "commit": "b215299487f2e37418bc45c10e7458fac509baa4",
+      "branch": "fix/address-moves",
+      "tag": null,
+      "derived": true
+    },
+    "d84c39b89e220f5daf3c7c25c426b3c5": {
+      "published": "2026-12-15",
+      "commit": "0c07eeea14566cb4def8a3d313d8f06ed3d60580",
+      "branch": "fix/boot-deadline-moved-node",
+      "tag": null,
+      "derived": true
+    },
+    "1fcb517ead9d7d69d7edf59700d61f6f": {
+      "published": "2026-12-15",
+      "commit": "1f963bf0a398d0a9584efce6f2e9add5c113b111",
+      "branch": "fix/late-block-payments",
+      "tag": null,
+      "derived": true
+    },
+    "b614162fb7301c8339ee8369998bdea9": {
+      "published": "2026-12-15",
+      "commit": "40acce9da5f14df99e64474e18b9826239efe02f",
+      "branch": "fix/late-block-payments",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8770,7 +8805,12 @@
     "fa998e114ca869aec14805e1733dfbc2f80d6b55": "9b0436fce668705c13f76833b63a4a07",
     "dcc33e9209a07a98a349a3ddf2a2729e9bfdd364": "16198bf53a6f53e5ca1375b1ab3e8979",
     "612e17a5846ee0b77bf79ba34a74e08580625605": "16198bf53a6f53e5ca1375b1ab3e8979",
-    "f1c6a947f20ad190de8727629ed8e29e407adfd1": "16198bf53a6f53e5ca1375b1ab3e8979"
+    "f1c6a947f20ad190de8727629ed8e29e407adfd1": "16198bf53a6f53e5ca1375b1ab3e8979",
+    "faf249b670e7cb1f9248c4f3f6e4dd1a0d318114": "048938784a827c927e374f88925e5b90",
+    "b215299487f2e37418bc45c10e7458fac509baa4": "6204193105223638f43f9898dd79b51c",
+    "0c07eeea14566cb4def8a3d313d8f06ed3d60580": "d84c39b89e220f5daf3c7c25c426b3c5",
+    "1f963bf0a398d0a9584efce6f2e9add5c113b111": "1fcb517ead9d7d69d7edf59700d61f6f",
+    "40acce9da5f14df99e64474e18b9826239efe02f": "b614162fb7301c8339ee8369998bdea9"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8856,7 +8896,7 @@
     "refs/heads/feat/enterprise-image-cache": "6a14eb4d5b07072feedd57d75e840d7c085a0164",
     "refs/heads/feat/eslint9-modernize": "5f17f996328c54c81fff0bc7b66cbbf999c5d558",
     "refs/heads/feat/flux-upnpd": "bbad416ae395d771fea758a78fa7a47c145d2f39",
-    "refs/heads/feat/fluxd-block-notifications": "e3e4c84c9a3bb8e3075c835472093da83b457b50",
+    "refs/heads/feat/fluxd-block-notifications": "faf249b670e7cb1f9248c4f3f6e4dd1a0d318114",
     "refs/heads/feat/fluxd-credentials": "696c09d491f802afe4e25b3bf3b177e13afd0be1",
     "refs/heads/feat/fluxd-reported-directories": "44b8219be8e8756ff422446cde7071f344effd02",
     "refs/heads/feat/fluxd-signs-node-messages": "22df14f3ed805a06e7efbf679a639990e7d57a2b",
@@ -8956,7 +8996,7 @@
     "refs/heads/file_editor": "04c1775737baf421febcbb4c3a5c78490ea19b28",
     "refs/heads/fix-restore-delete": "d1bc30b7c362892c4fd1987d297a7a5c1c0c2d62",
     "refs/heads/fix/8.19-follow-ups": "01f4df5b8e42b8e6f28b10a68fd000fbb7a9c619",
-    "refs/heads/fix/address-moves": "2540f2f46d533ed2eabac0f85f0537647f1fca6d",
+    "refs/heads/fix/address-moves": "b215299487f2e37418bc45c10e7458fac509baa4",
     "refs/heads/fix/announced-apps": "29087999daedec4dc06412b1d903b4e9cee29d60",
     "refs/heads/fix/api-refinements": "21953b40de27edb3e8b9431a9542bb0e5134e478",
     "refs/heads/fix/app-input-validation": "04ddc7e2ed289b950bb3dfc8f842173cadce1455",
@@ -8975,7 +9015,7 @@
     "refs/heads/fix/benchmark-debug-arcane-path": "3c148ccd1eb47191b7e2e5c803038b8ab62e579a",
     "refs/heads/fix/block-paced-work": "1eaee89d88b7e2d567d9c0965206c087aa9fd08f",
     "refs/heads/fix/blocked-apps-and-spawner-pool": "69905d6ce7287c5b7554d550f4c5eda827fceba0",
-    "refs/heads/fix/boot-deadline-moved-node": "a9416f1c13fa17ca8ec12cd0546a1ed1467d5248",
+    "refs/heads/fix/boot-deadline-moved-node": "0c07eeea14566cb4def8a3d313d8f06ed3d60580",
     "refs/heads/fix/bound-public-daemon-routes": "6b905e83dfa9b3144807cd0d92d72a1d66a5ab5c",
     "refs/heads/fix/bulk-reindex": "800e57f7086a4dcb176a6db5fb00dd92e2ca062f",
     "refs/heads/fix/cloudui-atomic-swap": "2a9002c41ef8a29e322056e26b869b5576defd9f",
@@ -9026,7 +9066,7 @@
     "refs/heads/fix/ip-change-hold-in-blocks": "8afd9395d15feed43f94a6db96c2004739de7c52",
     "refs/heads/fix/isportopen-timeout-hang": "536af99508381d6268985e23e0c4a4552a480e72",
     "refs/heads/fix/labnet-inbound-cap": "817ea52bf234222c8d7b076d21482845037c47de",
-    "refs/heads/fix/late-block-payments": "580aef96596b03dc9efcf2d60ee915098c153480",
+    "refs/heads/fix/late-block-payments": "1f963bf0a398d0a9584efce6f2e9add5c113b111",
     "refs/heads/fix/legacy-syncthing-starts-on-its-port": "90358a51c56c0d06c3082dbfdeeb1d87fbd1f200",
     "refs/heads/fix/local-mounts-and-coldstart-scaffolding": "212a296ae1c383907b0e94d3c4b21041adeb6542",
     "refs/heads/fix/lock-version-follows-package": "769ee5646dcbaf111818264de05ceeb9ad12cc96",
@@ -9481,7 +9521,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 629,
-    "issued_at": "2026-12-15T11:31:42.115Z"
+    "seq": 630,
+    "issued_at": "2026-12-15T14:57:00.671Z"
   }
 }
