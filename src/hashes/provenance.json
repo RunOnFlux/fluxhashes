@@ -7615,6 +7615,13 @@
       "branch": "fix/address-moves",
       "tag": null,
       "derived": true
+    },
+    "9dcf00635216f309666b7b21135bc0a5": {
+      "published": "2026-12-16",
+      "commit": "0f8fa1837e5691a7ed6d2262bfbc2d8fa0d6d26d",
+      "branch": "fix/boot-deadline-moved-node",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8829,7 +8836,8 @@
     "e1fc68850ec533663de92cf87782a9bc5eaf7964": "a6d6bc14753724d4da4e49afa2749a7b",
     "234b50beca3c5b2020a66553de88d9f1c15efa3a": "a6d6bc14753724d4da4e49afa2749a7b",
     "5770bed8df618365ce531bbcad994780834194c0": "a6d6bc14753724d4da4e49afa2749a7b",
-    "ec21681717c697b74eb4207c46e3b08e84dedca1": "71e967538bd54b2eb6913859ca3d2266"
+    "ec21681717c697b74eb4207c46e3b08e84dedca1": "71e967538bd54b2eb6913859ca3d2266",
+    "0f8fa1837e5691a7ed6d2262bfbc2d8fa0d6d26d": "9dcf00635216f309666b7b21135bc0a5"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9034,7 +9042,7 @@
     "refs/heads/fix/benchmark-debug-arcane-path": "3c148ccd1eb47191b7e2e5c803038b8ab62e579a",
     "refs/heads/fix/block-paced-work": "1eaee89d88b7e2d567d9c0965206c087aa9fd08f",
     "refs/heads/fix/blocked-apps-and-spawner-pool": "69905d6ce7287c5b7554d550f4c5eda827fceba0",
-    "refs/heads/fix/boot-deadline-moved-node": "0c07eeea14566cb4def8a3d313d8f06ed3d60580",
+    "refs/heads/fix/boot-deadline-moved-node": "0f8fa1837e5691a7ed6d2262bfbc2d8fa0d6d26d",
     "refs/heads/fix/bound-public-daemon-routes": "6b905e83dfa9b3144807cd0d92d72a1d66a5ab5c",
     "refs/heads/fix/bulk-reindex": "800e57f7086a4dcb176a6db5fb00dd92e2ca062f",
     "refs/heads/fix/cloudui-atomic-swap": "2a9002c41ef8a29e322056e26b869b5576defd9f",
@@ -9540,7 +9548,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 632,
-    "issued_at": "2026-12-16T11:49:27.142Z"
+    "seq": 633,
+    "issued_at": "2026-12-16T13:28:53.415Z"
   }
 }
