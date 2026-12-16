@@ -8818,7 +8818,8 @@
     "0c07eeea14566cb4def8a3d313d8f06ed3d60580": "d84c39b89e220f5daf3c7c25c426b3c5",
     "1f963bf0a398d0a9584efce6f2e9add5c113b111": "1fcb517ead9d7d69d7edf59700d61f6f",
     "40acce9da5f14df99e64474e18b9826239efe02f": "b614162fb7301c8339ee8369998bdea9",
-    "c968b9db99298ee8a0b2c3045a3260964d14dd77": "a6d6bc14753724d4da4e49afa2749a7b"
+    "c968b9db99298ee8a0b2c3045a3260964d14dd77": "a6d6bc14753724d4da4e49afa2749a7b",
+    "e1fc68850ec533663de92cf87782a9bc5eaf7964": "a6d6bc14753724d4da4e49afa2749a7b"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8904,7 +8905,7 @@
     "refs/heads/feat/enterprise-image-cache": "6a14eb4d5b07072feedd57d75e840d7c085a0164",
     "refs/heads/feat/eslint9-modernize": "5f17f996328c54c81fff0bc7b66cbbf999c5d558",
     "refs/heads/feat/flux-upnpd": "bbad416ae395d771fea758a78fa7a47c145d2f39",
-    "refs/heads/feat/fluxd-block-notifications": "c968b9db99298ee8a0b2c3045a3260964d14dd77",
+    "refs/heads/feat/fluxd-block-notifications": "e1fc68850ec533663de92cf87782a9bc5eaf7964",
     "refs/heads/feat/fluxd-credentials": "696c09d491f802afe4e25b3bf3b177e13afd0be1",
     "refs/heads/feat/fluxd-reported-directories": "44b8219be8e8756ff422446cde7071f344effd02",
     "refs/heads/feat/fluxd-signs-node-messages": "22df14f3ed805a06e7efbf679a639990e7d57a2b",
