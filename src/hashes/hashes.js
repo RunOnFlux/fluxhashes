@@ -1115,6 +1115,8 @@ function getHashes() {
     '0de6e7ffbd9041b4a9b89db97bbbed81',
     '6857c371ad8120c1d317eba1a921169a',
     '951f4844d3de61a014ac5d7cc5bc36b9',
+    'ad5cc4e5cf4af85b046d9b179b8db280',
+    '40a3783f081d9899fea525cdf16d7985',
   ];
 }
 
