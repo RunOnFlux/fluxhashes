@@ -7629,6 +7629,34 @@
       "branch": "fix/late-block-payments",
       "tag": null,
       "derived": true
+    },
+    "3d24c7594ef45ca00e328e7afc7ad53e": {
+      "published": "2026-12-17",
+      "commit": "8c9333bdc14f709971a11b37253336f9868ab17a",
+      "branch": "fix/address-moves",
+      "tag": null,
+      "derived": true
+    },
+    "18213bb8ec4cece4e2fe6ff214df63bd": {
+      "published": "2026-12-17",
+      "commit": "0984b4b4e1c2aaa61ea9a49b6d121322a7a035c6",
+      "branch": "fix/boot-deadline-moved-node",
+      "tag": null,
+      "derived": true
+    },
+    "244babb3b5f85c940757f12ff97a5cad": {
+      "published": "2026-12-17",
+      "commit": "c75b9c8ea934ee5a6fcd66f0493d7208397da898",
+      "branch": "fix/late-block-payments",
+      "tag": null,
+      "derived": true
+    },
+    "a14f7bfda2b3bc5a585ab1e62f503b63": {
+      "published": "2026-12-17",
+      "commit": "7b221ff7c7e7d308bb32c37885bc174940803353",
+      "branch": "fix/peer-set-dos-clears-on-expiry",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8845,7 +8873,11 @@
     "5770bed8df618365ce531bbcad994780834194c0": "a6d6bc14753724d4da4e49afa2749a7b",
     "ec21681717c697b74eb4207c46e3b08e84dedca1": "71e967538bd54b2eb6913859ca3d2266",
     "0f8fa1837e5691a7ed6d2262bfbc2d8fa0d6d26d": "9dcf00635216f309666b7b21135bc0a5",
-    "e7e3bbc00dbc7da02c8603725726e3b18536e9ba": "7986f2c7596361471535ce5f514317b4"
+    "e7e3bbc00dbc7da02c8603725726e3b18536e9ba": "7986f2c7596361471535ce5f514317b4",
+    "8c9333bdc14f709971a11b37253336f9868ab17a": "3d24c7594ef45ca00e328e7afc7ad53e",
+    "0984b4b4e1c2aaa61ea9a49b6d121322a7a035c6": "18213bb8ec4cece4e2fe6ff214df63bd",
+    "c75b9c8ea934ee5a6fcd66f0493d7208397da898": "244babb3b5f85c940757f12ff97a5cad",
+    "7b221ff7c7e7d308bb32c37885bc174940803353": "a14f7bfda2b3bc5a585ab1e62f503b63"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9031,7 +9063,7 @@
     "refs/heads/file_editor": "04c1775737baf421febcbb4c3a5c78490ea19b28",
     "refs/heads/fix-restore-delete": "d1bc30b7c362892c4fd1987d297a7a5c1c0c2d62",
     "refs/heads/fix/8.19-follow-ups": "01f4df5b8e42b8e6f28b10a68fd000fbb7a9c619",
-    "refs/heads/fix/address-moves": "ec21681717c697b74eb4207c46e3b08e84dedca1",
+    "refs/heads/fix/address-moves": "8c9333bdc14f709971a11b37253336f9868ab17a",
     "refs/heads/fix/announced-apps": "29087999daedec4dc06412b1d903b4e9cee29d60",
     "refs/heads/fix/api-refinements": "21953b40de27edb3e8b9431a9542bb0e5134e478",
     "refs/heads/fix/app-input-validation": "04ddc7e2ed289b950bb3dfc8f842173cadce1455",
@@ -9050,7 +9082,7 @@
     "refs/heads/fix/benchmark-debug-arcane-path": "3c148ccd1eb47191b7e2e5c803038b8ab62e579a",
     "refs/heads/fix/block-paced-work": "1eaee89d88b7e2d567d9c0965206c087aa9fd08f",
     "refs/heads/fix/blocked-apps-and-spawner-pool": "69905d6ce7287c5b7554d550f4c5eda827fceba0",
-    "refs/heads/fix/boot-deadline-moved-node": "0f8fa1837e5691a7ed6d2262bfbc2d8fa0d6d26d",
+    "refs/heads/fix/boot-deadline-moved-node": "0984b4b4e1c2aaa61ea9a49b6d121322a7a035c6",
     "refs/heads/fix/bound-public-daemon-routes": "6b905e83dfa9b3144807cd0d92d72a1d66a5ab5c",
     "refs/heads/fix/bulk-reindex": "800e57f7086a4dcb176a6db5fb00dd92e2ca062f",
     "refs/heads/fix/cloudui-atomic-swap": "2a9002c41ef8a29e322056e26b869b5576defd9f",
@@ -9101,7 +9133,7 @@
     "refs/heads/fix/ip-change-hold-in-blocks": "8afd9395d15feed43f94a6db96c2004739de7c52",
     "refs/heads/fix/isportopen-timeout-hang": "536af99508381d6268985e23e0c4a4552a480e72",
     "refs/heads/fix/labnet-inbound-cap": "817ea52bf234222c8d7b076d21482845037c47de",
-    "refs/heads/fix/late-block-payments": "e7e3bbc00dbc7da02c8603725726e3b18536e9ba",
+    "refs/heads/fix/late-block-payments": "c75b9c8ea934ee5a6fcd66f0493d7208397da898",
     "refs/heads/fix/legacy-syncthing-starts-on-its-port": "90358a51c56c0d06c3082dbfdeeb1d87fbd1f200",
     "refs/heads/fix/local-mounts-and-coldstart-scaffolding": "212a296ae1c383907b0e94d3c4b21041adeb6542",
     "refs/heads/fix/lock-version-follows-package": "769ee5646dcbaf111818264de05ceeb9ad12cc96",
@@ -9118,7 +9150,7 @@
     "refs/heads/fix/package-alerts": "612e17a5846ee0b77bf79ba34a74e08580625605",
     "refs/heads/fix/peer-gated-readiness": "2856ed9f1a6bc09ece902a2d1d85ea133ddb78ba",
     "refs/heads/fix/peer-liveness-credits-any-traffic": "71e8e4db6073449bbf1d62e625ce415d0b90b56f",
-    "refs/heads/fix/peer-set-dos-clears-on-expiry": "f4c73a82b53e4fc25c3e7754e6a7dd7d329baeb0",
+    "refs/heads/fix/peer-set-dos-clears-on-expiry": "7b221ff7c7e7d308bb32c37885bc174940803353",
     "refs/heads/fix/post-install-broadcast-ordering": "c8d567899ffed7c328dc1bb2f5530c146a268726",
     "refs/heads/fix/preserve-hash-in-enterprise-apps": "fcf39a03b4b5ed01aa3f6820a1e8109bfca07d68",
     "refs/heads/fix/process_apps": "4c308f31a54d9d86a341e97c6edd90a1e98251bd",
@@ -9556,7 +9588,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 634,
-    "issued_at": "2026-12-17T08:08:04.218Z"
+    "seq": 635,
+    "issued_at": "2026-12-17T12:05:45.142Z"
   }
 }
