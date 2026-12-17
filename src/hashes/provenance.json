@@ -7657,6 +7657,55 @@
       "branch": "fix/peer-set-dos-clears-on-expiry",
       "tag": null,
       "derived": true
+    },
+    "0a9007998e4d625dbd88afa6913faccc": {
+      "published": "2026-12-17",
+      "commit": "d28d73ebe960f7c32c9ac2c206d8a5611998cfab",
+      "branch": "feat/cpu-verify",
+      "tag": null,
+      "derived": true
+    },
+    "91d66c3016d0ce0c2d1c5b80975b68ec": {
+      "published": "2026-12-17",
+      "commit": "8ed9744023b3d9b84f9736305b229c164e105481",
+      "branch": "feat/node-operators",
+      "tag": null,
+      "derived": true
+    },
+    "3c6156c55f9e2d480b169339fb869589": {
+      "published": "2026-12-17",
+      "commit": "0b0a9d91c20624bdb0c6e980d68e5e6e9150b58d",
+      "branch": "feat/session-grants-fluxos",
+      "tag": null,
+      "derived": true
+    },
+    "08c10adcd104bc778057eae0ef96b636": {
+      "published": "2026-12-17",
+      "commit": "60adc6fe45a4f16df7c0f52009d1b8e60de3a3a1",
+      "branch": "fix/backup-verifies-an-empty-folder",
+      "tag": null,
+      "derived": true
+    },
+    "0a4af6e5384dd48e43f49a91cfe90121": {
+      "published": "2026-12-17",
+      "commit": "371d2fe40674f714cf385c93c1a42edfe492934f",
+      "branch": "fix/bound-public-daemon-routes",
+      "tag": null,
+      "derived": true
+    },
+    "aaf75023e8b73c26e713d6d751fe823d": {
+      "published": "2026-12-17",
+      "commit": "8fe396814130bf680a037fed94e6199f725174c5",
+      "branch": "fix/cutoff-primary-fences",
+      "tag": null,
+      "derived": true
+    },
+    "5bbcb527f0036449461283878549d348": {
+      "published": "2026-12-17",
+      "commit": "b036c6bcca77bea74dbc9d8c706dbe19e0b5b747",
+      "branch": "fix/geolocation-moves",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -8877,7 +8926,14 @@
     "8c9333bdc14f709971a11b37253336f9868ab17a": "3d24c7594ef45ca00e328e7afc7ad53e",
     "0984b4b4e1c2aaa61ea9a49b6d121322a7a035c6": "18213bb8ec4cece4e2fe6ff214df63bd",
     "c75b9c8ea934ee5a6fcd66f0493d7208397da898": "244babb3b5f85c940757f12ff97a5cad",
-    "7b221ff7c7e7d308bb32c37885bc174940803353": "a14f7bfda2b3bc5a585ab1e62f503b63"
+    "7b221ff7c7e7d308bb32c37885bc174940803353": "a14f7bfda2b3bc5a585ab1e62f503b63",
+    "d28d73ebe960f7c32c9ac2c206d8a5611998cfab": "0a9007998e4d625dbd88afa6913faccc",
+    "8ed9744023b3d9b84f9736305b229c164e105481": "91d66c3016d0ce0c2d1c5b80975b68ec",
+    "0b0a9d91c20624bdb0c6e980d68e5e6e9150b58d": "3c6156c55f9e2d480b169339fb869589",
+    "60adc6fe45a4f16df7c0f52009d1b8e60de3a3a1": "08c10adcd104bc778057eae0ef96b636",
+    "371d2fe40674f714cf385c93c1a42edfe492934f": "0a4af6e5384dd48e43f49a91cfe90121",
+    "8fe396814130bf680a037fed94e6199f725174c5": "aaf75023e8b73c26e713d6d751fe823d",
+    "b036c6bcca77bea74dbc9d8c706dbe19e0b5b747": "5bbcb527f0036449461283878549d348"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -8956,7 +9012,7 @@
     "refs/heads/feat/compress-several-sources": "b066961f2418a63576d162f824973a935c4514a7",
     "refs/heads/feat/container-reconciler": "7d2cee9caae1b1584ef66b5cb177bb0fb43cc104",
     "refs/heads/feat/container-runtime-dos": "1d5e4b880bf7e80b103aa0b79c9eff313d658082",
-    "refs/heads/feat/cpu-verify": "c1cf82c57e413a25abe60f578f069e1bebd0c080",
+    "refs/heads/feat/cpu-verify": "d28d73ebe960f7c32c9ac2c206d8a5611998cfab",
     "refs/heads/feat/docker-event-crash-recovery": "bc64c97e71123448900102cb9f135f7f6f0cf57f",
     "refs/heads/feat/dos-recurrence": "889a0aedac58c35bfe740fbcff1e14bc3be7491a",
     "refs/heads/feat/dos-residential-non-arcane": "88079c0a74664f8e0016b1c8be08d5d9937e8318",
@@ -8979,13 +9035,13 @@
     "refs/heads/feat/mongodb-version-info": "820aaca49772bc97ba8ed202a81b591980884b38",
     "refs/heads/feat/network-profile-files": "a9ec72238cddd3e3046d79d7cfb1aa735737ed83",
     "refs/heads/feat/network-profiles": "d6bc44bf161cd4b501a422b1667d47949c9cc27c",
-    "refs/heads/feat/node-operators": "b97050219d894b478f7d4c8cc5828b22ecb92ceb",
+    "refs/heads/feat/node-operators": "8ed9744023b3d9b84f9736305b229c164e105481",
     "refs/heads/feat/orbit-health-check": "98eeb861237630dabd38fb02113b5806d761ea05",
     "refs/heads/feat/registry-status-route": "2f79fbb7bfe1d28461afd92391d63bc2172c86e5",
     "refs/heads/feat/release-gate": "3ee1c829bab88b2583bddba86f2574666aa3c36e",
     "refs/heads/feat/request-bodies": "80b3bd4f63a72bb7c0ae929987e9f01c1f9707f3",
     "refs/heads/feat/route-table": "c746bd0c4024b7097f23ad9290bd42ebd66ad7c7",
-    "refs/heads/feat/session-grants-fluxos": "5daebdb833ced734a0b847b8f40cad0b93078845",
+    "refs/heads/feat/session-grants-fluxos": "0b0a9d91c20624bdb0c6e980d68e5e6e9150b58d",
     "refs/heads/feat/support-team-fluxid-list": "0c9fc4b3b93ed34dd118df855ab974e67d4ca981",
     "refs/heads/feat/systemd-ready-notify": "5445902f14dc675495ead108ee23bf915073b9cc",
     "refs/heads/feat/tampering-incident-model": "58335d3f96feff0ebeb1c2a35049828e7133987b",
@@ -9078,12 +9134,12 @@
     "refs/heads/fix/availability-not-listed": "0cc6f1f8aa7690c7a8eabfec3d1f6c28787eeae0",
     "refs/heads/fix/backup-restore-run-authority": "577ab690ec6ab13fbba6f72c690e37a88cadab1e",
     "refs/heads/fix/backup-restore-running-state": "47445c0f0df23fd0d4064f0be7f5ff626aeab763",
-    "refs/heads/fix/backup-verifies-an-empty-folder": "4f7b894dc53ef66b38b24c165e09411ce2709cd6",
+    "refs/heads/fix/backup-verifies-an-empty-folder": "60adc6fe45a4f16df7c0f52009d1b8e60de3a3a1",
     "refs/heads/fix/benchmark-debug-arcane-path": "3c148ccd1eb47191b7e2e5c803038b8ab62e579a",
     "refs/heads/fix/block-paced-work": "1eaee89d88b7e2d567d9c0965206c087aa9fd08f",
     "refs/heads/fix/blocked-apps-and-spawner-pool": "69905d6ce7287c5b7554d550f4c5eda827fceba0",
     "refs/heads/fix/boot-deadline-moved-node": "0984b4b4e1c2aaa61ea9a49b6d121322a7a035c6",
-    "refs/heads/fix/bound-public-daemon-routes": "6b905e83dfa9b3144807cd0d92d72a1d66a5ab5c",
+    "refs/heads/fix/bound-public-daemon-routes": "371d2fe40674f714cf385c93c1a42edfe492934f",
     "refs/heads/fix/bulk-reindex": "800e57f7086a4dcb176a6db5fb00dd92e2ca062f",
     "refs/heads/fix/cloudui-atomic-swap": "2a9002c41ef8a29e322056e26b869b5576defd9f",
     "refs/heads/fix/commandpricing": "fff283d2f1b52186149830dab326210c87dffe2c",
@@ -9092,7 +9148,7 @@
     "refs/heads/fix/container-not-found-crash-and-spurious-uninstall": "a4877cc5691198572c459987ec3e0e0a585ce578",
     "refs/heads/fix/cpu-burst-correctness": "5a769b0cf0dbd644c761f083586545fe1a568f42",
     "refs/heads/fix/crossing-dial": "c08ea1f78b87b01ca29d844d86340d1268b63855",
-    "refs/heads/fix/cutoff-primary-fences": "1ee2de6bb1fa38d1be5326cec4795118a7b840ad",
+    "refs/heads/fix/cutoff-primary-fences": "8fe396814130bf680a037fed94e6199f725174c5",
     "refs/heads/fix/database-timeouts": "68c145899378d61803fd210442aa9fbb5c4eef69",
     "refs/heads/fix/dep-security-bumps": "cde3a54efb4e53179f867f1e09c3010614224e46",
     "refs/heads/fix/dns-lookup-fallback": "c41ce58640df0badbd67b7b9e053be4e2f6e32e4",
@@ -9117,7 +9173,7 @@
     "refs/heads/fix/g-redeploy-starts-its-primary": "fa1be4fd79fc5d38bd435d5ac6820edc3d6fa5b4",
     "refs/heads/fix/g-standby-directory-revert-loop": "92e2fed6052c74e9aeef150c927aa95b3f45c92a",
     "refs/heads/fix/geolocation-cache-is-not-the-response": "e3452ba1596ff0a91b4060078dffccf30def7371",
-    "refs/heads/fix/geolocation-moves": "25c8b91145e3bb855c5d6134b7b51c35b31e1280",
+    "refs/heads/fix/geolocation-moves": "b036c6bcca77bea74dbc9d8c706dbe19e0b5b747",
     "refs/heads/fix/global-command-runs-locally": "8c8e0f55ce1f0c04de9ed6566095d5343f11acda",
     "refs/heads/fix/handback-holders-by-collateral": "d68082b37c23be0610d7e6947341fdfb963dcf3d",
     "refs/heads/fix/harden": "827f558f172b20203d9b3059eb374ce4a02cbd64",
@@ -9588,7 +9644,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 635,
-    "issued_at": "2026-12-17T12:05:45.142Z"
+    "seq": 636,
+    "issued_at": "2026-12-17T12:19:42.149Z"
   }
 }
