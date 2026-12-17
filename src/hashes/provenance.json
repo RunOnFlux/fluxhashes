@@ -7783,6 +7783,27 @@
       "branch": "fix/late-block-payments",
       "tag": null,
       "derived": true
+    },
+    "0de6e7ffbd9041b4a9b89db97bbbed81": {
+      "published": "2026-12-17",
+      "commit": "24a9fea711aaf945667e20532e06b575b2852182",
+      "branch": "fix/address-moves",
+      "tag": null,
+      "derived": true
+    },
+    "6857c371ad8120c1d317eba1a921169a": {
+      "published": "2026-12-17",
+      "commit": "08ee4c4e0842928322109712d3aa8c8060f8ce73",
+      "branch": "fix/boot-deadline-moved-node",
+      "tag": null,
+      "derived": true
+    },
+    "951f4844d3de61a014ac5d7cc5bc36b9": {
+      "published": "2026-12-17",
+      "commit": "4dbe9f3d0f6c6ec6cf3f8bfab7f263856d3f839d",
+      "branch": "fix/late-block-payments",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9021,7 +9042,10 @@
     "6f1c7445a0d0b6cacb7b2e2db137c251d5590f72": "a7fb3efb5e3fa166f4b110252317f627",
     "835bb48e1a845e84f8f40d3f3a2bf0622be7e74e": "30a90d29bce61ec9f8569b528cf690f2",
     "f5c1a538ef772bf5631be5aa9c4c877b01c35e7a": "6444f908adcc08cd9b79837413d3debc",
-    "5f5df9b9a469e4af49edb329e0d41c78004dfd84": "723477e3683214d62bac04391e8c0640"
+    "5f5df9b9a469e4af49edb329e0d41c78004dfd84": "723477e3683214d62bac04391e8c0640",
+    "24a9fea711aaf945667e20532e06b575b2852182": "0de6e7ffbd9041b4a9b89db97bbbed81",
+    "08ee4c4e0842928322109712d3aa8c8060f8ce73": "6857c371ad8120c1d317eba1a921169a",
+    "4dbe9f3d0f6c6ec6cf3f8bfab7f263856d3f839d": "951f4844d3de61a014ac5d7cc5bc36b9"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9207,7 +9231,7 @@
     "refs/heads/file_editor": "04c1775737baf421febcbb4c3a5c78490ea19b28",
     "refs/heads/fix-restore-delete": "d1bc30b7c362892c4fd1987d297a7a5c1c0c2d62",
     "refs/heads/fix/8.19-follow-ups": "01f4df5b8e42b8e6f28b10a68fd000fbb7a9c619",
-    "refs/heads/fix/address-moves": "7afdcc767a3a94fe5053c5ca6dbb45f9243c3d1b",
+    "refs/heads/fix/address-moves": "24a9fea711aaf945667e20532e06b575b2852182",
     "refs/heads/fix/announced-apps": "29087999daedec4dc06412b1d903b4e9cee29d60",
     "refs/heads/fix/api-refinements": "21953b40de27edb3e8b9431a9542bb0e5134e478",
     "refs/heads/fix/app-input-validation": "04ddc7e2ed289b950bb3dfc8f842173cadce1455",
@@ -9226,7 +9250,7 @@
     "refs/heads/fix/benchmark-debug-arcane-path": "3c148ccd1eb47191b7e2e5c803038b8ab62e579a",
     "refs/heads/fix/block-paced-work": "1eaee89d88b7e2d567d9c0965206c087aa9fd08f",
     "refs/heads/fix/blocked-apps-and-spawner-pool": "69905d6ce7287c5b7554d550f4c5eda827fceba0",
-    "refs/heads/fix/boot-deadline-moved-node": "8ae263e6287716d558d4780c55764656393563e2",
+    "refs/heads/fix/boot-deadline-moved-node": "08ee4c4e0842928322109712d3aa8c8060f8ce73",
     "refs/heads/fix/bound-public-daemon-routes": "6f1c7445a0d0b6cacb7b2e2db137c251d5590f72",
     "refs/heads/fix/bulk-reindex": "800e57f7086a4dcb176a6db5fb00dd92e2ca062f",
     "refs/heads/fix/cloudui-atomic-swap": "2a9002c41ef8a29e322056e26b869b5576defd9f",
@@ -9277,7 +9301,7 @@
     "refs/heads/fix/ip-change-hold-in-blocks": "8afd9395d15feed43f94a6db96c2004739de7c52",
     "refs/heads/fix/isportopen-timeout-hang": "536af99508381d6268985e23e0c4a4552a480e72",
     "refs/heads/fix/labnet-inbound-cap": "817ea52bf234222c8d7b076d21482845037c47de",
-    "refs/heads/fix/late-block-payments": "5f5df9b9a469e4af49edb329e0d41c78004dfd84",
+    "refs/heads/fix/late-block-payments": "4dbe9f3d0f6c6ec6cf3f8bfab7f263856d3f839d",
     "refs/heads/fix/legacy-syncthing-starts-on-its-port": "90358a51c56c0d06c3082dbfdeeb1d87fbd1f200",
     "refs/heads/fix/local-mounts-and-coldstart-scaffolding": "212a296ae1c383907b0e94d3c4b21041adeb6542",
     "refs/heads/fix/lock-version-follows-package": "769ee5646dcbaf111818264de05ceeb9ad12cc96",
@@ -9732,7 +9756,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 639,
-    "issued_at": "2026-12-17T13:29:11.668Z"
+    "seq": 640,
+    "issued_at": "2026-12-17T16:12:47.980Z"
   }
 }
