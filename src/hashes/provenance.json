@@ -7951,6 +7951,13 @@
       "branch": "fix/late-block-payments",
       "tag": null,
       "derived": true
+    },
+    "71d89ac2445178c4ec494e40cd121b55": {
+      "published": "2026-12-20",
+      "commit": "a49f1a2ff94d567490d854c1d73ac4817fda0b8a",
+      "branch": "fix/test-install-mounts-writable",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9221,7 +9228,8 @@
     "7bc782a795f20796c2a3160f88c4365ed7ce2b6f": "34e92dce090b0047f60b822aab141a6f",
     "47533b53d24ccf91f6a9f84e4286c3c547635b8d": "2fcfc332ca62bb950c97a288b0975d1f",
     "e1cce0162507c2f66faa676970e1207e385d7e7b": "cd0d21888b00b0916a0aefbc2f20c203",
-    "85a737ca5c9befb6bed7ffa71b9f3b6f5378ca72": "abe16f11b067cb6f32e4071943dcfa65"
+    "85a737ca5c9befb6bed7ffa71b9f3b6f5378ca72": "abe16f11b067cb6f32e4071943dcfa65",
+    "a49f1a2ff94d567490d854c1d73ac4817fda0b8a": "71d89ac2445178c4ec494e40cd121b55"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9542,6 +9550,7 @@
     "refs/heads/fix/syncthing-takeover": "9af013b6345b421f4f32413a39a6585a78c93bac",
     "refs/heads/fix/terminal-crash-and-election-recovery": "1bc6cf6449e3880c970297ff6c291445456a0a09",
     "refs/heads/fix/terminal-exec-crash-and-masterslave-scheduler": "94ba16093c54a222e495f239e8fe9d9324187846",
+    "refs/heads/fix/test-install-mounts-writable": "a49f1a2ff94d567490d854c1d73ac4817fda0b8a",
     "refs/heads/fix/udp-failures-accumulate": "866687b40be4af6afc8f8cb2f2a07e1188d27c1d",
     "refs/heads/fix/unpaid-message-caps": "701dc68ce7d4f5037a6ef82c07618388e2892894",
     "refs/heads/fix/upload-created-folders-inherit-owner": "9c6137c0300068e9fc1185274f1b8bd551f277a0",
@@ -9939,7 +9948,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 652,
-    "issued_at": "2026-12-20T13:34:33.052Z"
+    "seq": 653,
+    "issued_at": "2026-12-20T15:37:54.323Z"
   }
 }
