@@ -7909,6 +7909,13 @@
       "branch": "fix/late-block-payments",
       "tag": null,
       "derived": true
+    },
+    "29ab7cc424510eb5b145b4246823a58d": {
+      "published": "2026-12-20",
+      "commit": "2f4723c480ba5d483d3e4e24a711906434ddb6e5",
+      "branch": "fix/peer-set-dos-clears-on-expiry",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9165,7 +9172,13 @@
     "5dac7248ee34d541d34ab4484b3c7a6266cbecfa": "f1a46b048a56060304f2f2673842b539",
     "289102bffd7fac3f8b082d9b69ef0b7cc3c856c8": "80a28c1473a209006ae875a562400f8c",
     "44fec14b812a1e9c2e3934eaa8aea639fb531163": "48ce68b94095d6c7422105782a124926",
-    "29108f20c312640f4db724247ea2758546a62eb0": "28f5b0e637405d53cf79f6b512e541f1"
+    "29108f20c312640f4db724247ea2758546a62eb0": "28f5b0e637405d53cf79f6b512e541f1",
+    "729f847dc0a6f92935e06fd38b0d9a5ccf780a0f": "a6d6bc14753724d4da4e49afa2749a7b",
+    "77dbed3f7100da34451ac074072267e82df87ee3": "a6d6bc14753724d4da4e49afa2749a7b",
+    "2f3d9da92a7bc84590a10a92c4fe51e78b5c1c24": "a6d6bc14753724d4da4e49afa2749a7b",
+    "6fc140e337cc98f6c56750dc0ff4a5fbe8817dfc": "a6d6bc14753724d4da4e49afa2749a7b",
+    "e5b4832b30dcce11e27894f97a6d610712112441": "a6d6bc14753724d4da4e49afa2749a7b",
+    "2f4723c480ba5d483d3e4e24a711906434ddb6e5": "29ab7cc424510eb5b145b4246823a58d"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9218,9 +9231,14 @@
     "refs/heads/dependabot/npm_and_yarn/development/chai-as-promised-8.0.2": "e1fcfcadb046b4d37a434b2dd729fa42dd11a088",
     "refs/heads/dependabot/npm_and_yarn/development/dockerode-5.0.1": "c14b65ce31c4b7d15754e39c3be0be0b14155ab8",
     "refs/heads/dependabot/npm_and_yarn/development/eslint-10.16.0": "692efe73c5a66ae61e15c41ac1820bd3fb0f82fb",
+    "refs/heads/dependabot/npm_and_yarn/development/espree-11.2.0": "729f847dc0a6f92935e06fd38b0d9a5ccf780a0f",
+    "refs/heads/dependabot/npm_and_yarn/development/inquirer-16.0.0": "77dbed3f7100da34451ac074072267e82df87ee3",
     "refs/heads/dependabot/npm_and_yarn/development/minor-and-patch-6105f68a83": "71b667906a54a97a42d54a24c5941979e639834b",
     "refs/heads/dependabot/npm_and_yarn/development/minor-and-patch-7ba7499a08": "d0fdb2bf22dbccac3b0aba516293ce4d4dc4d327",
+    "refs/heads/dependabot/npm_and_yarn/development/minor-and-patch-d4ac9b790b": "2f3d9da92a7bc84590a10a92c4fe51e78b5c1c24",
     "refs/heads/dependabot/npm_and_yarn/development/node-cmd-6.0.1": "497147e8ee13ba70a73f6225dfd8d195adb2f4e1",
+    "refs/heads/dependabot/npm_and_yarn/development/path-to-regexp-9.0.1": "6fc140e337cc98f6c56750dc0ff4a5fbe8817dfc",
+    "refs/heads/dependabot/npm_and_yarn/development/raw-body-4.0.0": "e5b4832b30dcce11e27894f97a6d610712112441",
     "refs/heads/dependabot/npm_and_yarn/development/uuid-14.0.3": "6b938e9acfb1a61f2b9d6ef22876081b2e031488",
     "refs/heads/dependabot/npm_and_yarn/js-yaml-4.3.2": "af9f54bd4c372f2ae4f9f323ab80648640f86945",
     "refs/heads/dependabot/npm_and_yarn/test-infra/runner/development/eventsource-5.1.7": "70d0645f07f318f896cea4686125bdf77422e22c",
@@ -9439,7 +9457,7 @@
     "refs/heads/fix/package-alerts": "612e17a5846ee0b77bf79ba34a74e08580625605",
     "refs/heads/fix/peer-gated-readiness": "2856ed9f1a6bc09ece902a2d1d85ea133ddb78ba",
     "refs/heads/fix/peer-liveness-credits-any-traffic": "71e8e4db6073449bbf1d62e625ce415d0b90b56f",
-    "refs/heads/fix/peer-set-dos-clears-on-expiry": "7b221ff7c7e7d308bb32c37885bc174940803353",
+    "refs/heads/fix/peer-set-dos-clears-on-expiry": "2f4723c480ba5d483d3e4e24a711906434ddb6e5",
     "refs/heads/fix/post-install-broadcast-ordering": "c8d567899ffed7c328dc1bb2f5530c146a268726",
     "refs/heads/fix/preserve-hash-in-enterprise-apps": "fcf39a03b4b5ed01aa3f6820a1e8109bfca07d68",
     "refs/heads/fix/process_apps": "4c308f31a54d9d86a341e97c6edd90a1e98251bd",
@@ -9877,7 +9895,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 647,
-    "issued_at": "2026-12-19T18:01:17.221Z"
+    "seq": 648,
+    "issued_at": "2026-12-20T08:30:07.773Z"
   }
 }
