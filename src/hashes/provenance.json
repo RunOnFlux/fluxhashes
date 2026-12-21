@@ -9255,7 +9255,8 @@
     "6c163768b48937001438df66888210197e56ce8d": "fdb5b5bc96eda9a73ead18a86f98d358",
     "85e0e4fcdd27d3d72c4a52c7920f32141e8a07e4": "fdb5b5bc96eda9a73ead18a86f98d358",
     "34d75407884af79b18a64a5ea0322d24ba49a793": "cd0d21888b00b0916a0aefbc2f20c203",
-    "dcdd39724d8b356a8d2a8a856a10982af2f47a12": "d3dcc69046c767fbc4678976b2c1a130"
+    "dcdd39724d8b356a8d2a8a856a10982af2f47a12": "d3dcc69046c767fbc4678976b2c1a130",
+    "712b0d3a4f1cc8a3829b13efd8ec88bef6c03c7e": "34e92dce090b0047f60b822aab141a6f"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9309,7 +9310,7 @@
     "refs/heads/dependabot/npm_and_yarn/development/chai-as-promised-8.0.2": "e1fcfcadb046b4d37a434b2dd729fa42dd11a088",
     "refs/heads/dependabot/npm_and_yarn/development/dockerode-5.0.1": "c14b65ce31c4b7d15754e39c3be0be0b14155ab8",
     "refs/heads/dependabot/npm_and_yarn/development/eslint-10.16.0": "692efe73c5a66ae61e15c41ac1820bd3fb0f82fb",
-    "refs/heads/dependabot/npm_and_yarn/development/espree-11.2.0": "729f847dc0a6f92935e06fd38b0d9a5ccf780a0f",
+    "refs/heads/dependabot/npm_and_yarn/development/espree-11.2.0": "712b0d3a4f1cc8a3829b13efd8ec88bef6c03c7e",
     "refs/heads/dependabot/npm_and_yarn/development/inquirer-16.0.0": "77dbed3f7100da34451ac074072267e82df87ee3",
     "refs/heads/dependabot/npm_and_yarn/development/minor-and-patch-6105f68a83": "71b667906a54a97a42d54a24c5941979e639834b",
     "refs/heads/dependabot/npm_and_yarn/development/minor-and-patch-7ba7499a08": "d0fdb2bf22dbccac3b0aba516293ce4d4dc4d327",
