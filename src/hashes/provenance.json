@@ -9288,7 +9288,8 @@
     "0e6920f3d550d22fb46ba2c03f1a688ea28f4af1": "e3096b6b99cf435ab40a484d61f248b9",
     "e71d1a6c7f14cf36fe8a346c9409ad3170f2943b": "e3096b6b99cf435ab40a484d61f248b9",
     "0ee5fe7c03fd8e41afe09b0c96562f7bd6c0904f": "c1da62a72358c4c5165dc95ad73c1a11",
-    "3692b1eeea73bb64304fa10746223f5cfdf6de50": "edddbb01febe43ef4315a4aab9b377f0"
+    "3692b1eeea73bb64304fa10746223f5cfdf6de50": "edddbb01febe43ef4315a4aab9b377f0",
+    "f7d9b61f45361a7bf231cf76c90fae428cc6ef15": "edddbb01febe43ef4315a4aab9b377f0"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9547,7 +9548,7 @@
     "refs/heads/fix/ip-change-hold-in-blocks": "8afd9395d15feed43f94a6db96c2004739de7c52",
     "refs/heads/fix/isportopen-timeout-hang": "536af99508381d6268985e23e0c4a4552a480e72",
     "refs/heads/fix/labnet-inbound-cap": "817ea52bf234222c8d7b076d21482845037c47de",
-    "refs/heads/fix/late-block-payments": "3692b1eeea73bb64304fa10746223f5cfdf6de50",
+    "refs/heads/fix/late-block-payments": "f7d9b61f45361a7bf231cf76c90fae428cc6ef15",
     "refs/heads/fix/legacy-syncthing-starts-on-its-port": "90358a51c56c0d06c3082dbfdeeb1d87fbd1f200",
     "refs/heads/fix/local-mounts-and-coldstart-scaffolding": "212a296ae1c383907b0e94d3c4b21041adeb6542",
     "refs/heads/fix/lock-version-follows-package": "769ee5646dcbaf111818264de05ceeb9ad12cc96",
