@@ -9246,7 +9246,8 @@
     "a49f1a2ff94d567490d854c1d73ac4817fda0b8a": "71d89ac2445178c4ec494e40cd121b55",
     "f0a660ca2cb3fa96fc757338e067e6a535254a63": "39ebd10b0dc5e4f126bf9af233213e08",
     "6c163768b48937001438df66888210197e56ce8d": "fdb5b5bc96eda9a73ead18a86f98d358",
-    "85e0e4fcdd27d3d72c4a52c7920f32141e8a07e4": "fdb5b5bc96eda9a73ead18a86f98d358"
+    "85e0e4fcdd27d3d72c4a52c7920f32141e8a07e4": "fdb5b5bc96eda9a73ead18a86f98d358",
+    "34d75407884af79b18a64a5ea0322d24ba49a793": "cd0d21888b00b0916a0aefbc2f20c203"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9282,7 +9283,7 @@
     "refs/heads/burst": "af8267770ab6b37434c2f2a5047c5cb3cdc4c8a4",
     "refs/heads/checkout-loading": "6d97c7e4ce55fd161db36675b74a914b11b28560",
     "refs/heads/chore/chai-6": "7c49bbeeb77d4a4de4c590cd57455a7316ca5d14",
-    "refs/heads/chore/daemon-rpc-flux-names": "e1cce0162507c2f66faa676970e1207e385d7e7b",
+    "refs/heads/chore/daemon-rpc-flux-names": "34d75407884af79b18a64a5ea0322d24ba49a793",
     "refs/heads/chore/deps-2026-11-27": "a19f5f5265bb44e8813612d40c83b8681d54aed3",
     "refs/heads/chore/drop-node-cmd": "66ea235f1412500ba95c7d10dd06d6f7e4aa6040",
     "refs/heads/chore/drop-unused-uuid": "c9fdd386d81cd02376ea660ef6b92ffb18e2f3a7",
