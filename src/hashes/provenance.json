@@ -8021,6 +8021,13 @@
       "branch": "fix/late-block-payments",
       "tag": null,
       "derived": true
+    },
+    "3a69899b547ee4798f7ed83259ca273a": {
+      "published": "2026-12-22",
+      "commit": "5c25b00c435af8d6c33de6a461c0c167c67d80f2",
+      "branch": "development",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9315,7 +9322,8 @@
     "f69d26aca9809a33d1d1de380441d9fd228d132f": "5b4f17b25105ca0ab3c15a8b0108d85e",
     "54d5ad6f5e3c6e310eb1dbb79514b947d0933be6": "5b4f17b25105ca0ab3c15a8b0108d85e",
     "61c444cb3ab635c6b7ec6b1d3c1b4e634439a13f": "79c225dbbbe213054ef7be912e1ded8e",
-    "17fc1f860a504789cf7d4e52d778ce32591aaf2e": "79c225dbbbe213054ef7be912e1ded8e"
+    "17fc1f860a504789cf7d4e52d778ce32591aaf2e": "79c225dbbbe213054ef7be912e1ded8e",
+    "5c25b00c435af8d6c33de6a461c0c167c67d80f2": "3a69899b547ee4798f7ed83259ca273a"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9382,7 +9390,7 @@
     "refs/heads/dependabot/npm_and_yarn/test-infra/runner/undici-7.30.1": "378e67dd70f9bc353d46d98fffb21c3c6740f079",
     "refs/heads/dependson": "5b4e1a94d82f3a31e8fe47badca785e034e83b3e",
     "refs/heads/dev-mongod": "b6aa3c6ad7051ee3d7b9aec1bd12fba9f8cfeeee",
-    "refs/heads/development": "17fc1f860a504789cf7d4e52d778ce32591aaf2e",
+    "refs/heads/development": "5c25b00c435af8d6c33de6a461c0c167c67d80f2",
     "refs/heads/encryptiontest": "28b74bc5e7996e8057ffd7e289cc42b7dc98c79f",
     "refs/heads/enterprise-app-image-redaction": "1da0c097d2a1b561194aa90ca5ac717df4583cb7",
     "refs/heads/enterprise-changes": "41326b8705714e4388e85ee26a1dfd256c0bc65a",
@@ -10030,7 +10038,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 662,
-    "issued_at": "2026-12-22T11:47:11.443Z"
+    "seq": 663,
+    "issued_at": "2026-12-22T12:11:53.986Z"
   }
 }
