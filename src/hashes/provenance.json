@@ -8154,6 +8154,13 @@
       "branch": "fix/listed-address-reaches-the-node",
       "tag": null,
       "derived": true
+    },
+    "6bf000057a17b12291491b23a33ebd6d": {
+      "published": "2026-12-23",
+      "commit": "dfe3a2f0a6791a90cefe1a19d8db9483df43cf62",
+      "branch": "feat/new-app-payment-address",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9470,7 +9477,8 @@
     "f7aa70dfe7bb70c6272196e2ddb660dc1954ce5e": "83aac193d1260e6266b0172e7131af2b",
     "d65cc7f765f3e32cfdd2a82c6d16bae62cf7a79e": "06bbd0c39efcf4a736b069ffc1003f19",
     "c247d46d8196e35969f4629f30db2138b0396138": "faa2409ab9f2b221c75d3ebea4237221",
-    "a25c75cf29f9eba8a754228cbde8e4809b1cbb1f": "efe0a5df994b0c87e3f86730ec47a29d"
+    "a25c75cf29f9eba8a754228cbde8e4809b1cbb1f": "efe0a5df994b0c87e3f86730ec47a29d",
+    "dfe3a2f0a6791a90cefe1a19d8db9483df43cf62": "6bf000057a17b12291491b23a33ebd6d"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9574,6 +9582,7 @@
     "refs/heads/feat/mongodb-version-info": "820aaca49772bc97ba8ed202a81b591980884b38",
     "refs/heads/feat/network-profile-files": "a9ec72238cddd3e3046d79d7cfb1aa735737ed83",
     "refs/heads/feat/network-profiles": "d6bc44bf161cd4b501a422b1667d47949c9cc27c",
+    "refs/heads/feat/new-app-payment-address": "dfe3a2f0a6791a90cefe1a19d8db9483df43cf62",
     "refs/heads/feat/node-operators": "1f0c39af32136a65e1d0ab331427a0da83d83fe6",
     "refs/heads/feat/orbit-health-check": "98eeb861237630dabd38fb02113b5806d761ea05",
     "refs/heads/feat/registry-status-route": "2f79fbb7bfe1d28461afd92391d63bc2172c86e5",
@@ -10189,7 +10198,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 669,
-    "issued_at": "2026-12-23T11:38:26.500Z"
+    "seq": 670,
+    "issued_at": "2026-12-23T14:13:27.329Z"
   }
 }
