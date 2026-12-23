@@ -1148,6 +1148,13 @@ function getHashes() {
     '79c225dbbbe213054ef7be912e1ded8e',
     '3a69899b547ee4798f7ed83259ca273a',
     'bc18b3c73a2918a38020946f603fd904',
+    'ecbddfbff968ff96aed365969e2174e5',
+    'e0b2996fc0ce5acec4fb3c130318ece5',
+    'e76be73cdff33adb3fd74ed00338c30e',
+    '801ece376e8ca5433a52a9ab284f8417',
+    '2c5d81af9435956af626949b508ed7a6',
+    '99449c0b97605eac7258b5c6b07b9e78',
+    'b7279027df2651595bc5bb81d877d80e',
   ];
 }
 
