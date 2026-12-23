@@ -8140,6 +8140,13 @@
       "branch": "fix/boot-check-sizes-installed-spec",
       "tag": null,
       "derived": true
+    },
+    "faa2409ab9f2b221c75d3ebea4237221": {
+      "published": "2026-12-23",
+      "commit": "c247d46d8196e35969f4629f30db2138b0396138",
+      "branch": "fix/fluxd-restart-cut-short",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9454,7 +9461,8 @@
     "4457084881212b277bfbcc9fc9cbe24fd1105350": "b15922aa9d506119c7fb90a17b62515a",
     "d5e20299f50d81eee25113ef46527e4023b3681f": "b2970892835dfd21ae7037cff1250942",
     "f7aa70dfe7bb70c6272196e2ddb660dc1954ce5e": "83aac193d1260e6266b0172e7131af2b",
-    "d65cc7f765f3e32cfdd2a82c6d16bae62cf7a79e": "06bbd0c39efcf4a736b069ffc1003f19"
+    "d65cc7f765f3e32cfdd2a82c6d16bae62cf7a79e": "06bbd0c39efcf4a736b069ffc1003f19",
+    "c247d46d8196e35969f4629f30db2138b0396138": "faa2409ab9f2b221c75d3ebea4237221"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9689,6 +9697,7 @@
     "refs/heads/fix/explorer-waits-for-blocks": "13f9deca976fa91e8b7419a22de95121f7bd2128",
     "refs/heads/fix/external-endpoints-configurable": "dd0e059044cb6e304d6775102b5ed6ae425cbbaf",
     "refs/heads/fix/far-nodes-dockerhub-connect-timeout": "51dc5aac5e16c032b96a4e4d7c313f0a8f14c0c9",
+    "refs/heads/fix/fluxd-restart-cut-short": "c247d46d8196e35969f4629f30db2138b0396138",
     "refs/heads/fix/fluxhashes-publish-in-place": "4030b5df9d8717bc728d4976377127511e113ec3",
     "refs/heads/fix/fluxos-owned-volume-mounts": "60e7e4da821909fea92634d59cfe88854896b612",
     "refs/heads/fix/g-folder-ownership-sync": "7cb9320c731f0430f1aa79e2fd2a762866d1c31b",
@@ -10171,7 +10180,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 667,
-    "issued_at": "2026-12-23T09:19:32.269Z"
+    "seq": 668,
+    "issued_at": "2026-12-23T10:02:18.611Z"
   }
 }
