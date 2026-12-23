@@ -8147,6 +8147,13 @@
       "branch": "fix/fluxd-restart-cut-short",
       "tag": null,
       "derived": true
+    },
+    "efe0a5df994b0c87e3f86730ec47a29d": {
+      "published": "2026-12-23",
+      "commit": "a25c75cf29f9eba8a754228cbde8e4809b1cbb1f",
+      "branch": "fix/listed-address-reaches-the-node",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9462,7 +9469,8 @@
     "d5e20299f50d81eee25113ef46527e4023b3681f": "b2970892835dfd21ae7037cff1250942",
     "f7aa70dfe7bb70c6272196e2ddb660dc1954ce5e": "83aac193d1260e6266b0172e7131af2b",
     "d65cc7f765f3e32cfdd2a82c6d16bae62cf7a79e": "06bbd0c39efcf4a736b069ffc1003f19",
-    "c247d46d8196e35969f4629f30db2138b0396138": "faa2409ab9f2b221c75d3ebea4237221"
+    "c247d46d8196e35969f4629f30db2138b0396138": "faa2409ab9f2b221c75d3ebea4237221",
+    "a25c75cf29f9eba8a754228cbde8e4809b1cbb1f": "efe0a5df994b0c87e3f86730ec47a29d"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9725,6 +9733,7 @@
     "refs/heads/fix/labnet-inbound-cap": "817ea52bf234222c8d7b076d21482845037c47de",
     "refs/heads/fix/late-block-payments": "61c444cb3ab635c6b7ec6b1d3c1b4e634439a13f",
     "refs/heads/fix/legacy-syncthing-starts-on-its-port": "90358a51c56c0d06c3082dbfdeeb1d87fbd1f200",
+    "refs/heads/fix/listed-address-reaches-the-node": "a25c75cf29f9eba8a754228cbde8e4809b1cbb1f",
     "refs/heads/fix/local-mounts-and-coldstart-scaffolding": "212a296ae1c383907b0e94d3c4b21041adeb6542",
     "refs/heads/fix/lock-version-follows-package": "769ee5646dcbaf111818264de05ceeb9ad12cc96",
     "refs/heads/fix/masterslave-fdm-port": "9d79781476927458e4fef37ae237cb157adae1fd",
@@ -10180,7 +10189,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 668,
-    "issued_at": "2026-12-23T10:02:18.611Z"
+    "seq": 669,
+    "issued_at": "2026-12-23T11:38:26.500Z"
   }
 }
