@@ -8161,6 +8161,13 @@
       "branch": "feat/new-app-payment-address",
       "tag": null,
       "derived": true
+    },
+    "c3f1782b0829ef90ed841d4a1a686377": {
+      "published": "2026-12-26",
+      "commit": "ba83c227be1d95a8c0c3953ee5f8eff1c6111a9d",
+      "branch": "fix/app-volume-paths",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9480,7 +9487,8 @@
     "a25c75cf29f9eba8a754228cbde8e4809b1cbb1f": "efe0a5df994b0c87e3f86730ec47a29d",
     "dfe3a2f0a6791a90cefe1a19d8db9483df43cf62": "6bf000057a17b12291491b23a33ebd6d",
     "1b3b9b268edbb0e532dd5ca68caf05b8c7c902c1": "b4136cede599752e237413c58ccd8aa7",
-    "1b8e0a8b6e4c2cba2689698c315c0346cac3a7eb": "b4136cede599752e237413c58ccd8aa7"
+    "1b8e0a8b6e4c2cba2689698c315c0346cac3a7eb": "b4136cede599752e237413c58ccd8aa7",
+    "ba83c227be1d95a8c0c3953ee5f8eff1c6111a9d": "c3f1782b0829ef90ed841d4a1a686377"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9678,6 +9686,7 @@
     "refs/heads/fix/app-update-after-expiry": "19746fd303b2589b8405d29351a93fef43d4897f",
     "refs/heads/fix/app-update-race": "db132ddce41091e3fca20897b5f9dd9d91f36c84",
     "refs/heads/fix/app-volume-direct-io-and-redeploy": "a7287cb4bd71d35f062197521304924c25afe5e4",
+    "refs/heads/fix/app-volume-paths": "ba83c227be1d95a8c0c3953ee5f8eff1c6111a9d",
     "refs/heads/fix/app-volume-placement": "118ee7ed3cd214b45dd4a939c58eab7a38af28e7",
     "refs/heads/fix/apprunning-is-a-claim": "163aa9439ae11de1ed7616cee5d5ea0d3c2ec603",
     "refs/heads/fix/arcane-no-setcap-node": "db14cc384531e8c2a0deded34eb6d16fc78164ae",
@@ -10201,7 +10210,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 670,
-    "issued_at": "2026-12-23T14:13:27.329Z"
+    "seq": 671,
+    "issued_at": "2026-12-26T13:18:56.971Z"
   }
 }
