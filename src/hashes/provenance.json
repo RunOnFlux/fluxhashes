@@ -8182,6 +8182,13 @@
       "branch": "fix/maintenance-sshd-run-directory",
       "tag": null,
       "derived": true
+    },
+    "4149a0aacccf7607981a74435e3706e9": {
+      "published": "2026-12-27",
+      "commit": "b47901a9be055490ee3e2593a9244b917a389ae0",
+      "branch": "fix/synced-apps-on-misconfigured-nodes",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9510,7 +9517,8 @@
     "6599088c99762040b615452033b2e0ad823a1daa": "bc18b3c73a2918a38020946f603fd904",
     "20857031de3db2a99102d3e596c4c05c7b4dc0ad": "bc18b3c73a2918a38020946f603fd904",
     "a481d1184f04cb0c101d98ce67a1d189b272e95d": "ed21027db1ec88a0de47ed0bc18fff1d",
-    "75be4d44d11d5b630063d398580244d7583f976e": "402b0e271c9a3502148f053061bebecb"
+    "75be4d44d11d5b630063d398580244d7583f976e": "402b0e271c9a3502148f053061bebecb",
+    "b47901a9be055490ee3e2593a9244b917a389ae0": "4149a0aacccf7607981a74435e3706e9"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9830,7 +9838,7 @@
     "refs/heads/fix/streamchain-chainstate-layout": "e05af3fc3b812488ec7e57395d0d6a806acad346",
     "refs/heads/fix/streamchain-local-sync-check": "876e0bef89067a63beff1a1e39ed6e33b01cb591",
     "refs/heads/fix/surplus-trim-reads-enterprise-specs": "219bdc80c5066d62c3b3f82ac87691bd318c2cda",
-    "refs/heads/fix/synced-apps-on-misconfigured-nodes": "8c2e8d6012223965c45f48d03211e8f69ca276b2",
+    "refs/heads/fix/synced-apps-on-misconfigured-nodes": "b47901a9be055490ee3e2593a9244b917a389ae0",
     "refs/heads/fix/synced-restart-after-fluxos-restart": "104e97c6f504ed9583b53ac44c4f6b558ac61625",
     "refs/heads/fix/synced-share-defers-instead-of-stranding": "0c620c88c44bddf84f97ed451a4acb9dc9b8f91d",
     "refs/heads/fix/syncthing-first-run-gate": "d2a79fabeb3ef8e440a25efd2e623c1b80c412d8",
@@ -10239,7 +10247,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 673,
-    "issued_at": "2026-12-27T17:53:54.985Z"
+    "seq": 674,
+    "issued_at": "2026-12-27T19:35:47.987Z"
   }
 }
