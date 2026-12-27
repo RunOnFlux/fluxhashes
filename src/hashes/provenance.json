@@ -8189,6 +8189,13 @@
       "branch": "fix/synced-apps-on-misconfigured-nodes",
       "tag": null,
       "derived": true
+    },
+    "c336e039ad9f5f2b31797382b0667a8f": {
+      "published": "2026-12-27",
+      "commit": "afcdff7e971629d5afc86ada9b6d40d9df219f99",
+      "branch": "fix/app-volume-paths",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9518,7 +9525,8 @@
     "20857031de3db2a99102d3e596c4c05c7b4dc0ad": "bc18b3c73a2918a38020946f603fd904",
     "a481d1184f04cb0c101d98ce67a1d189b272e95d": "ed21027db1ec88a0de47ed0bc18fff1d",
     "75be4d44d11d5b630063d398580244d7583f976e": "402b0e271c9a3502148f053061bebecb",
-    "b47901a9be055490ee3e2593a9244b917a389ae0": "4149a0aacccf7607981a74435e3706e9"
+    "b47901a9be055490ee3e2593a9244b917a389ae0": "4149a0aacccf7607981a74435e3706e9",
+    "afcdff7e971629d5afc86ada9b6d40d9df219f99": "c336e039ad9f5f2b31797382b0667a8f"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9722,7 +9730,7 @@
     "refs/heads/fix/app-update-after-expiry": "19746fd303b2589b8405d29351a93fef43d4897f",
     "refs/heads/fix/app-update-race": "db132ddce41091e3fca20897b5f9dd9d91f36c84",
     "refs/heads/fix/app-volume-direct-io-and-redeploy": "a7287cb4bd71d35f062197521304924c25afe5e4",
-    "refs/heads/fix/app-volume-paths": "a481d1184f04cb0c101d98ce67a1d189b272e95d",
+    "refs/heads/fix/app-volume-paths": "afcdff7e971629d5afc86ada9b6d40d9df219f99",
     "refs/heads/fix/app-volume-placement": "118ee7ed3cd214b45dd4a939c58eab7a38af28e7",
     "refs/heads/fix/apprunning-is-a-claim": "163aa9439ae11de1ed7616cee5d5ea0d3c2ec603",
     "refs/heads/fix/arcane-no-setcap-node": "db14cc384531e8c2a0deded34eb6d16fc78164ae",
@@ -10247,7 +10255,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 674,
-    "issued_at": "2026-12-27T19:35:47.987Z"
+    "seq": 675,
+    "issued_at": "2026-12-27T20:27:26.652Z"
   }
 }
