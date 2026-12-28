@@ -8210,6 +8210,13 @@
       "branch": "fix/daemon-started-through-its-unit",
       "tag": null,
       "derived": true
+    },
+    "165143390412222d631e9c9a4300bd51": {
+      "published": "2026-12-28",
+      "commit": "320908108516d5cfbfd8d642de473786a23c560d",
+      "branch": "lab/node-sock",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9542,7 +9549,8 @@
     "b47901a9be055490ee3e2593a9244b917a389ae0": "4149a0aacccf7607981a74435e3706e9",
     "afcdff7e971629d5afc86ada9b6d40d9df219f99": "c336e039ad9f5f2b31797382b0667a8f",
     "7203379d942b505668cdcda37c44f29d6258d1c9": "a9b5d561bace63c5f3643a10f4678e57",
-    "cd015b2d0c6b10653b943bdeb8af2e0d211999f7": "50f73418b0cf263949f465215ac32834"
+    "cd015b2d0c6b10653b943bdeb8af2e0d211999f7": "50f73418b0cf263949f465215ac32834",
+    "320908108516d5cfbfd8d642de473786a23c560d": "165143390412222d631e9c9a4300bd51"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9905,6 +9913,7 @@
     "refs/heads/lab/flux-upnpd": "379fd836a775a284c5fc5ec7f65c6c7b8c76a284",
     "refs/heads/lab/labnet-profiles": "2e8df42166a417c764b2136916f8bdb5ee6d7150",
     "refs/heads/lab/labnet-profiles-822": "b19b6780e8b717f331f6fee8d5120071c4e5b9bd",
+    "refs/heads/lab/node-sock": "320908108516d5cfbfd8d642de473786a23c560d",
     "refs/heads/lab/runner-offer": "85fbbca8fcc8289487bd8d98644dfb5033cc8f09",
     "refs/heads/lab/runtime-key-3": "489b68597b3925896d0fbaff10a64d732ee7323d",
     "refs/heads/lab/runtime-key-4": "313de75e08bb6d014cfe813a8d76884a02ebb7bc",
@@ -10273,7 +10282,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 676,
-    "issued_at": "2026-12-28T07:03:32.217Z"
+    "seq": 677,
+    "issued_at": "2026-12-28T10:18:57.622Z"
   }
 }
