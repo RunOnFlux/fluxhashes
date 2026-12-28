@@ -8266,6 +8266,13 @@
       "branch": "fix/app-volume-paths",
       "tag": null,
       "derived": true
+    },
+    "d6e22dfc6ebea2c854cd439bc829052c": {
+      "published": "2026-12-28",
+      "commit": "41527bd7d3d7e9bda846e2f26be7a9f055a08772",
+      "branch": "fix/restore-clear-large-appdata",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9607,7 +9614,8 @@
     "1664d97df75922a072fb2f96d054ab15dc52f60d": "4d20c8baef25cfa5a4c262fc84113519",
     "2d80fe42b6283442f8a6560ad379740641a68e12": "4d20c8baef25cfa5a4c262fc84113519",
     "5ee655cb80b9f222209c9ca7a2aaf16d2d2b1ff2": "1d06187bd3f7924c7526e903096fa77b",
-    "b037af500acb7460dfa30422ae0f49d34af633ff": "833d83a0caa9b5ebc4bac9324b8daa10"
+    "b037af500acb7460dfa30422ae0f49d34af633ff": "833d83a0caa9b5ebc4bac9324b8daa10",
+    "41527bd7d3d7e9bda846e2f26be7a9f055a08772": "d6e22dfc6ebea2c854cd439bc829052c"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9911,6 +9919,7 @@
     "refs/heads/fix/remove-zelappspecifications": "969ecd055ff82d0189bb62983da56c0dcf65d1df",
     "refs/heads/fix/restart-always-and-backoff-cap": "3daa270108de5d7e9524eaf0db2697376a92258e",
     "refs/heads/fix/restart-pacing-crash-only": "c24d09937a178c359ef00cca74ea41af7d155694",
+    "refs/heads/fix/restore-clear-large-appdata": "41527bd7d3d7e9bda846e2f26be7a9f055a08772",
     "refs/heads/fix/routers-that-cut-connections": "abab7da99fa272e8aa81a13a41d08462fe54fec7",
     "refs/heads/fix/runningsince-local-truth": "541750727abe390f6817fbb0fe64f82d051969ae",
     "refs/heads/fix/same-ip-port-collision": "84eb20a286b392618da0a6ad0cd770df52ac607d",
@@ -10339,7 +10348,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 684,
-    "issued_at": "2026-12-28T21:30:48.697Z"
+    "seq": 685,
+    "issued_at": "2026-12-28T21:47:10.390Z"
   }
 }
