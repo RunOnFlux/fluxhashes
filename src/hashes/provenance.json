@@ -8196,6 +8196,20 @@
       "branch": "fix/app-volume-paths",
       "tag": null,
       "derived": true
+    },
+    "a9b5d561bace63c5f3643a10f4678e57": {
+      "published": "2026-12-28",
+      "commit": "7203379d942b505668cdcda37c44f29d6258d1c9",
+      "branch": "chore/fluxd-socket-names",
+      "tag": null,
+      "derived": true
+    },
+    "50f73418b0cf263949f465215ac32834": {
+      "published": "2026-12-28",
+      "commit": "cd015b2d0c6b10653b943bdeb8af2e0d211999f7",
+      "branch": "fix/daemon-started-through-its-unit",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9526,7 +9540,9 @@
     "a481d1184f04cb0c101d98ce67a1d189b272e95d": "ed21027db1ec88a0de47ed0bc18fff1d",
     "75be4d44d11d5b630063d398580244d7583f976e": "402b0e271c9a3502148f053061bebecb",
     "b47901a9be055490ee3e2593a9244b917a389ae0": "4149a0aacccf7607981a74435e3706e9",
-    "afcdff7e971629d5afc86ada9b6d40d9df219f99": "c336e039ad9f5f2b31797382b0667a8f"
+    "afcdff7e971629d5afc86ada9b6d40d9df219f99": "c336e039ad9f5f2b31797382b0667a8f",
+    "7203379d942b505668cdcda37c44f29d6258d1c9": "a9b5d561bace63c5f3643a10f4678e57",
+    "cd015b2d0c6b10653b943bdeb8af2e0d211999f7": "50f73418b0cf263949f465215ac32834"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9568,6 +9584,7 @@
     "refs/heads/chore/drop-unused-uuid": "c9fdd386d81cd02376ea660ef6b92ffb18e2f3a7",
     "refs/heads/chore/eslint-10": "63215415f68429b394b1d1984150464930474d79",
     "refs/heads/chore/eslint-cleanup": "d2a17375e339e5fa2d4382317053ed6efbb78ed3",
+    "refs/heads/chore/fluxd-socket-names": "7203379d942b505668cdcda37c44f29d6258d1c9",
     "refs/heads/chore/nat-upnp-2": "d0f4261d086a430ebf3751a71c096f17b1e385cc",
     "refs/heads/chore/nat-upnp-2.0.6": "07e63358e78a871d03b2a23211e2f14c51cfe5e3",
     "refs/heads/chore/runner-deps": "3922e8e933b72b312bff7dc08abe9f0a167712a7",
@@ -9754,6 +9771,7 @@
     "refs/heads/fix/cpu-burst-correctness": "5a769b0cf0dbd644c761f083586545fe1a568f42",
     "refs/heads/fix/crossing-dial": "c08ea1f78b87b01ca29d844d86340d1268b63855",
     "refs/heads/fix/cutoff-primary-fences": "4457084881212b277bfbcc9fc9cbe24fd1105350",
+    "refs/heads/fix/daemon-started-through-its-unit": "cd015b2d0c6b10653b943bdeb8af2e0d211999f7",
     "refs/heads/fix/database-timeouts": "68c145899378d61803fd210442aa9fbb5c4eef69",
     "refs/heads/fix/dep-security-bumps": "cde3a54efb4e53179f867f1e09c3010614224e46",
     "refs/heads/fix/dns-lookup-fallback": "c41ce58640df0badbd67b7b9e053be4e2f6e32e4",
@@ -10255,7 +10273,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 675,
-    "issued_at": "2026-12-27T20:27:26.652Z"
+    "seq": 676,
+    "issued_at": "2026-12-28T07:03:32.217Z"
   }
 }
