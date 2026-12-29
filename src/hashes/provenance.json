@@ -8364,6 +8364,13 @@
       "branch": "fix/geolocation-moves",
       "tag": null,
       "derived": true
+    },
+    "d23c1d0933bda9cbe957a98bab0048a8": {
+      "published": "2026-12-29",
+      "commit": "53b073a477d9dfbd813a8357772c2196eab6b746",
+      "branch": "fix/login-phrase-random",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9721,7 +9728,8 @@
     "fe9801cab68e35bc9dee112b1b04d04debb3e21e": "7e0e7754aa827afbcebc83c2c31080f7",
     "fadbb92b5c2064f208e1ed20d4879a3a35e32ece": "260a4629a87082cfd4a2a7a65c981027",
     "17a8c23d896706ca64b02c13feb7b7b2e1717435": "e45fad2b91a62c58ba14a7c2b6adfc9f",
-    "9aa459735841c53ce177150f7b2e41c0a0d360bd": "f2a284b33aa229812d2fe0bc0c036f2b"
+    "9aa459735841c53ce177150f7b2e41c0a0d360bd": "f2a284b33aa229812d2fe0bc0c036f2b",
+    "53b073a477d9dfbd813a8357772c2196eab6b746": "d23c1d0933bda9cbe957a98bab0048a8"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9997,6 +10005,7 @@
     "refs/heads/fix/listed-address-reaches-the-node": "a25c75cf29f9eba8a754228cbde8e4809b1cbb1f",
     "refs/heads/fix/local-mounts-and-coldstart-scaffolding": "212a296ae1c383907b0e94d3c4b21041adeb6542",
     "refs/heads/fix/lock-version-follows-package": "769ee5646dcbaf111818264de05ceeb9ad12cc96",
+    "refs/heads/fix/login-phrase-random": "53b073a477d9dfbd813a8357772c2196eab6b746",
     "refs/heads/fix/maintenance-sshd-run-directory": "75be4d44d11d5b630063d398580244d7583f976e",
     "refs/heads/fix/masterslave-fdm-port": "9d79781476927458e4fef37ae237cb157adae1fd",
     "refs/heads/fix/monitoring-routes-and-control-endpoint-caching": "ccd4f17d445f660a5c381383b4027da0db33f4ff",
@@ -10454,7 +10463,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 691,
-    "issued_at": "2026-12-29T10:43:25.655Z"
+    "seq": 692,
+    "issued_at": "2026-12-29T10:47:45.625Z"
   }
 }
