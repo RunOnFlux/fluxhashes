@@ -8308,6 +8308,13 @@
       "branch": "fix/app-volume-paths",
       "tag": null,
       "derived": true
+    },
+    "689d61faf231acec4514b2ea7882dd04": {
+      "published": "2026-12-29",
+      "commit": "c6734710d992b48260d3c0f9c0f06924bd2587a1",
+      "branch": "fix/synced-apps-on-misconfigured-nodes",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9657,7 +9664,8 @@
     "a9f06bbb63de17a975194a856524283787149592": "b4575beeed6d8b705504aabf56fc6213",
     "68788d330921534bf1fe89d763ea6df0689de001": "d39c9ba36849ce60b69b9b8a901217e6",
     "0d571b29c468cd56d44959a9d144e986c2687060": "ef1360a57e35b44ffa294d6b39bbd7bb",
-    "dd81364e3cf63d15b7c020e8a1149826bd8937b9": "a1566b5fa740c764fc46e670d7e18794"
+    "dd81364e3cf63d15b7c020e8a1149826bd8937b9": "a1566b5fa740c764fc46e670d7e18794",
+    "c6734710d992b48260d3c0f9c0f06924bd2587a1": "689d61faf231acec4514b2ea7882dd04"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9980,7 +9988,7 @@
     "refs/heads/fix/streamchain-chainstate-layout": "e05af3fc3b812488ec7e57395d0d6a806acad346",
     "refs/heads/fix/streamchain-local-sync-check": "876e0bef89067a63beff1a1e39ed6e33b01cb591",
     "refs/heads/fix/surplus-trim-reads-enterprise-specs": "219bdc80c5066d62c3b3f82ac87691bd318c2cda",
-    "refs/heads/fix/synced-apps-on-misconfigured-nodes": "0d571b29c468cd56d44959a9d144e986c2687060",
+    "refs/heads/fix/synced-apps-on-misconfigured-nodes": "c6734710d992b48260d3c0f9c0f06924bd2587a1",
     "refs/heads/fix/synced-restart-after-fluxos-restart": "104e97c6f504ed9583b53ac44c4f6b558ac61625",
     "refs/heads/fix/synced-share-defers-instead-of-stranding": "0c620c88c44bddf84f97ed451a4acb9dc9b8f91d",
     "refs/heads/fix/syncthing-first-run-gate": "d2a79fabeb3ef8e440a25efd2e623c1b80c412d8",
@@ -10390,7 +10398,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 689,
-    "issued_at": "2026-12-29T08:56:46.738Z"
+    "seq": 690,
+    "issued_at": "2026-12-29T09:07:55.386Z"
   }
 }
