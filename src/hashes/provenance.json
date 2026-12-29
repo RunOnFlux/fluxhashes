@@ -8287,6 +8287,20 @@
       "branch": "fix/synced-apps-on-misconfigured-nodes",
       "tag": null,
       "derived": true
+    },
+    "d39c9ba36849ce60b69b9b8a901217e6": {
+      "published": "2026-12-29",
+      "commit": "68788d330921534bf1fe89d763ea6df0689de001",
+      "branch": "fix/app-volume-paths",
+      "tag": null,
+      "derived": true
+    },
+    "ef1360a57e35b44ffa294d6b39bbd7bb": {
+      "published": "2026-12-29",
+      "commit": "0d571b29c468cd56d44959a9d144e986c2687060",
+      "branch": "fix/synced-apps-on-misconfigured-nodes",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9633,7 +9647,9 @@
     "8c1e3cbca560eb85b55e2554322b4ef55cedb954": "833d83a0caa9b5ebc4bac9324b8daa10",
     "50124c1c2c0ae7f653fc1c85d1be33816250e76c": "c230c53194e14115aaaf99c5b4211b3b",
     "528546818b8d0d5cda2d62b82b6e8e15f8d16620": "833d83a0caa9b5ebc4bac9324b8daa10",
-    "a9f06bbb63de17a975194a856524283787149592": "b4575beeed6d8b705504aabf56fc6213"
+    "a9f06bbb63de17a975194a856524283787149592": "b4575beeed6d8b705504aabf56fc6213",
+    "68788d330921534bf1fe89d763ea6df0689de001": "d39c9ba36849ce60b69b9b8a901217e6",
+    "0d571b29c468cd56d44959a9d144e986c2687060": "ef1360a57e35b44ffa294d6b39bbd7bb"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9838,7 +9854,7 @@
     "refs/heads/fix/app-update-after-expiry": "19746fd303b2589b8405d29351a93fef43d4897f",
     "refs/heads/fix/app-update-race": "db132ddce41091e3fca20897b5f9dd9d91f36c84",
     "refs/heads/fix/app-volume-direct-io-and-redeploy": "a7287cb4bd71d35f062197521304924c25afe5e4",
-    "refs/heads/fix/app-volume-paths": "528546818b8d0d5cda2d62b82b6e8e15f8d16620",
+    "refs/heads/fix/app-volume-paths": "68788d330921534bf1fe89d763ea6df0689de001",
     "refs/heads/fix/app-volume-placement": "118ee7ed3cd214b45dd4a939c58eab7a38af28e7",
     "refs/heads/fix/apprunning-is-a-claim": "163aa9439ae11de1ed7616cee5d5ea0d3c2ec603",
     "refs/heads/fix/arcane-no-setcap-node": "db14cc384531e8c2a0deded34eb6d16fc78164ae",
@@ -9956,7 +9972,7 @@
     "refs/heads/fix/streamchain-chainstate-layout": "e05af3fc3b812488ec7e57395d0d6a806acad346",
     "refs/heads/fix/streamchain-local-sync-check": "876e0bef89067a63beff1a1e39ed6e33b01cb591",
     "refs/heads/fix/surplus-trim-reads-enterprise-specs": "219bdc80c5066d62c3b3f82ac87691bd318c2cda",
-    "refs/heads/fix/synced-apps-on-misconfigured-nodes": "a9f06bbb63de17a975194a856524283787149592",
+    "refs/heads/fix/synced-apps-on-misconfigured-nodes": "0d571b29c468cd56d44959a9d144e986c2687060",
     "refs/heads/fix/synced-restart-after-fluxos-restart": "104e97c6f504ed9583b53ac44c4f6b558ac61625",
     "refs/heads/fix/synced-share-defers-instead-of-stranding": "0c620c88c44bddf84f97ed451a4acb9dc9b8f91d",
     "refs/heads/fix/syncthing-first-run-gate": "d2a79fabeb3ef8e440a25efd2e623c1b80c412d8",
@@ -10366,7 +10382,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 687,
-    "issued_at": "2026-12-29T07:08:03.906Z"
+    "seq": 688,
+    "issued_at": "2026-12-29T08:43:01.005Z"
   }
 }
