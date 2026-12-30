@@ -8476,6 +8476,13 @@
       "branch": "fix/app-volume-paths",
       "tag": null,
       "derived": true
+    },
+    "f1b0f2e24edaac624a0953d70886ad86": {
+      "published": "2026-12-30",
+      "commit": "e6327bf1d44090623673e47d7bc8061dd472b586",
+      "branch": "fix/synced-apps-on-misconfigured-nodes",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9851,7 +9858,8 @@
     "424d4a816f547d1d0f75566a7284a9e9040f8364": "1fdb2ec6c1823787f3b697e9d1ea0024",
     "3d555ef93d416b82280b38f209d63c257677e4bc": "dd7f4e5ff6e33199ffb8497ae04b3d9f",
     "acd64f4ce7f97111d0e7f56e388a098bac7f2fad": "e2c328aedc008012e6fee99a8187e433",
-    "0568f19b44ec9ad986254b034348268a795722db": "e2c328aedc008012e6fee99a8187e433"
+    "0568f19b44ec9ad986254b034348268a795722db": "e2c328aedc008012e6fee99a8187e433",
+    "e6327bf1d44090623673e47d7bc8061dd472b586": "f1b0f2e24edaac624a0953d70886ad86"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -10176,7 +10184,7 @@
     "refs/heads/fix/streamchain-chainstate-layout": "e05af3fc3b812488ec7e57395d0d6a806acad346",
     "refs/heads/fix/streamchain-local-sync-check": "876e0bef89067a63beff1a1e39ed6e33b01cb591",
     "refs/heads/fix/surplus-trim-reads-enterprise-specs": "219bdc80c5066d62c3b3f82ac87691bd318c2cda",
-    "refs/heads/fix/synced-apps-on-misconfigured-nodes": "3d555ef93d416b82280b38f209d63c257677e4bc",
+    "refs/heads/fix/synced-apps-on-misconfigured-nodes": "e6327bf1d44090623673e47d7bc8061dd472b586",
     "refs/heads/fix/synced-restart-after-fluxos-restart": "104e97c6f504ed9583b53ac44c4f6b558ac61625",
     "refs/heads/fix/synced-share-defers-instead-of-stranding": "0c620c88c44bddf84f97ed451a4acb9dc9b8f91d",
     "refs/heads/fix/syncthing-first-run-gate": "d2a79fabeb3ef8e440a25efd2e623c1b80c412d8",
@@ -10586,7 +10594,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 707,
-    "issued_at": "2026-12-30T19:45:20.672Z"
+    "seq": 708,
+    "issued_at": "2026-12-30T20:52:12.524Z"
   }
 }
