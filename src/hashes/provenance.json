@@ -8406,6 +8406,13 @@
       "branch": "fix/synced-apps-on-misconfigured-nodes",
       "tag": null,
       "derived": true
+    },
+    "ae84323d65dbd556ee97fac4c57a7df0": {
+      "published": "2026-12-30",
+      "commit": "a73c7f21f5621d8e00eca167301f795f3f7f0a55",
+      "branch": "fix/heal-network-lost-on-failed-start",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9770,7 +9777,8 @@
     "e99e13d8e75ef3058b3fd4be72a131933e80da1e": "38fe3158580eb8fdab0cdd65b3274bee",
     "50c7e2c84da3eb9b90718396dd1a165418853025": "e73994a54edaf3f49e288615f14473a4",
     "dce6db8975fcbfdcb3e4f3b0cd777a490ae5a49d": "e73994a54edaf3f49e288615f14473a4",
-    "729ccaa42b837916082dd4aacb636e47a7ac01a7": "f78c4560dd16186ac33f47224c1cfa73"
+    "729ccaa42b837916082dd4aacb636e47a7ac01a7": "f78c4560dd16186ac33f47224c1cfa73",
+    "a73c7f21f5621d8e00eca167301f795f3f7f0a55": "ae84323d65dbd556ee97fac4c57a7df0"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -10031,7 +10039,7 @@
     "refs/heads/fix/harden": "827f558f172b20203d9b3059eb374ce4a02cbd64",
     "refs/heads/fix/harness-keeper-paused-folder": "82bb8d3a988b4f505c680e3d2e36cc7df44b39ff",
     "refs/heads/fix/hash-sync-stream-stall": "96235b100eaebaeb73d69d6782136fa3703107a9",
-    "refs/heads/fix/heal-network-lost-on-failed-start": "125ec5acdbe8c385113e472c0bedaedb602f1b99",
+    "refs/heads/fix/heal-network-lost-on-failed-start": "a73c7f21f5621d8e00eca167301f795f3f7f0a55",
     "refs/heads/fix/health-reports-unmeasured-hardware": "6638447e67d4c3eca028c553d14c8e55f41b305c",
     "refs/heads/fix/host-stall-dos": "114b9f345cc2bf0a883e3724dbddd96d76bade52",
     "refs/heads/fix/host-stall-test-release-once": "e5f5caefdc5e619969d4c044ef20a30a86c168cc",
@@ -10505,7 +10513,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 697,
-    "issued_at": "2026-12-29T14:23:57.224Z"
+    "seq": 698,
+    "issued_at": "2026-12-30T00:45:52.291Z"
   }
 }
