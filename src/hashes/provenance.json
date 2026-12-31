@@ -8497,6 +8497,20 @@
       "branch": "fix/stop-sending-arcane-sender",
       "tag": null,
       "derived": true
+    },
+    "e4238269005d3a0f49c73ead66a8fe75": {
+      "published": "2026-12-31",
+      "commit": "41e62b45061daf5bac4462cd873d0331a644dea6",
+      "branch": "chore/fluxd-socket-names",
+      "tag": null,
+      "derived": true
+    },
+    "c35902e4eab6b4612a5ad9e1b2068e8d": {
+      "published": "2026-12-31",
+      "commit": "f7f18e75abc188fdd801214893a8701e1adbb72a",
+      "branch": "lab/node-sock",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9876,7 +9890,9 @@
     "e6327bf1d44090623673e47d7bc8061dd472b586": "f1b0f2e24edaac624a0953d70886ad86",
     "01e024ba284456ea07492fb1efe7f3f853eac8aa": "9a36c5e6ecc331cf6050ed7eacd5d176",
     "17cd52e82f2ed02dfe036e693a8bc007736d5c19": "f1b0f2e24edaac624a0953d70886ad86",
-    "521769915c493c53d4799275d126dc7ec97166e3": "6e1f2f3cdb30fc58bcce9a131ef4db3b"
+    "521769915c493c53d4799275d126dc7ec97166e3": "6e1f2f3cdb30fc58bcce9a131ef4db3b",
+    "41e62b45061daf5bac4462cd873d0331a644dea6": "e4238269005d3a0f49c73ead66a8fe75",
+    "f7f18e75abc188fdd801214893a8701e1adbb72a": "c35902e4eab6b4612a5ad9e1b2068e8d"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9918,7 +9934,7 @@
     "refs/heads/chore/drop-unused-uuid": "c9fdd386d81cd02376ea660ef6b92ffb18e2f3a7",
     "refs/heads/chore/eslint-10": "63215415f68429b394b1d1984150464930474d79",
     "refs/heads/chore/eslint-cleanup": "d2a17375e339e5fa2d4382317053ed6efbb78ed3",
-    "refs/heads/chore/fluxd-socket-names": "7203379d942b505668cdcda37c44f29d6258d1c9",
+    "refs/heads/chore/fluxd-socket-names": "41e62b45061daf5bac4462cd873d0331a644dea6",
     "refs/heads/chore/nat-upnp-2": "d0f4261d086a430ebf3751a71c096f17b1e385cc",
     "refs/heads/chore/nat-upnp-2.0.6": "07e63358e78a871d03b2a23211e2f14c51cfe5e3",
     "refs/heads/chore/runner-deps": "3922e8e933b72b312bff7dc08abe9f0a167712a7",
@@ -10243,7 +10259,7 @@
     "refs/heads/lab/flux-upnpd": "379fd836a775a284c5fc5ec7f65c6c7b8c76a284",
     "refs/heads/lab/labnet-profiles": "2e8df42166a417c764b2136916f8bdb5ee6d7150",
     "refs/heads/lab/labnet-profiles-822": "b19b6780e8b717f331f6fee8d5120071c4e5b9bd",
-    "refs/heads/lab/node-sock": "320908108516d5cfbfd8d642de473786a23c560d",
+    "refs/heads/lab/node-sock": "f7f18e75abc188fdd801214893a8701e1adbb72a",
     "refs/heads/lab/runner-offer": "85fbbca8fcc8289487bd8d98644dfb5033cc8f09",
     "refs/heads/lab/runtime-key-3": "489b68597b3925896d0fbaff10a64d732ee7323d",
     "refs/heads/lab/runtime-key-4": "313de75e08bb6d014cfe813a8d76884a02ebb7bc",
@@ -10612,7 +10628,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 710,
-    "issued_at": "2026-12-31T07:57:23.792Z"
+    "seq": 711,
+    "issued_at": "2026-12-31T08:52:01.624Z"
   }
 }
