@@ -9867,7 +9867,8 @@
     "acd64f4ce7f97111d0e7f56e388a098bac7f2fad": "e2c328aedc008012e6fee99a8187e433",
     "0568f19b44ec9ad986254b034348268a795722db": "e2c328aedc008012e6fee99a8187e433",
     "e6327bf1d44090623673e47d7bc8061dd472b586": "f1b0f2e24edaac624a0953d70886ad86",
-    "01e024ba284456ea07492fb1efe7f3f853eac8aa": "9a36c5e6ecc331cf6050ed7eacd5d176"
+    "01e024ba284456ea07492fb1efe7f3f853eac8aa": "9a36c5e6ecc331cf6050ed7eacd5d176",
+    "17cd52e82f2ed02dfe036e693a8bc007736d5c19": "f1b0f2e24edaac624a0953d70886ad86"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -10192,7 +10193,7 @@
     "refs/heads/fix/streamchain-chainstate-layout": "e05af3fc3b812488ec7e57395d0d6a806acad346",
     "refs/heads/fix/streamchain-local-sync-check": "876e0bef89067a63beff1a1e39ed6e33b01cb591",
     "refs/heads/fix/surplus-trim-reads-enterprise-specs": "219bdc80c5066d62c3b3f82ac87691bd318c2cda",
-    "refs/heads/fix/synced-apps-on-misconfigured-nodes": "e6327bf1d44090623673e47d7bc8061dd472b586",
+    "refs/heads/fix/synced-apps-on-misconfigured-nodes": "17cd52e82f2ed02dfe036e693a8bc007736d5c19",
     "refs/heads/fix/synced-restart-after-fluxos-restart": "104e97c6f504ed9583b53ac44c4f6b558ac61625",
     "refs/heads/fix/synced-share-defers-instead-of-stranding": "0c620c88c44bddf84f97ed451a4acb9dc9b8f91d",
     "refs/heads/fix/syncthing-first-run-gate": "d2a79fabeb3ef8e440a25efd2e623c1b80c412d8",
