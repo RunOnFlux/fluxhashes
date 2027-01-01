@@ -8609,6 +8609,13 @@
       "branch": "fix/app-volume-paths",
       "tag": null,
       "derived": true
+    },
+    "216a39519dbbdd5295c6db2b8c392bca": {
+      "published": "2027-01-01",
+      "commit": "cdee5fe5fc857cd05ad08830c084d1a13b4441fd",
+      "branch": "fix/udp-failures-accumulate",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -10007,7 +10014,8 @@
     "ce9a4eb9469d12ff306e0ce87a7d672d8f77b91b": "c332fce2ad2d15ac187d89861ba08e62",
     "ce7f1148ba51b91d5245806b81ccac9a7adc3911": "2802bb7444ad16f8237c5b2b9b9b85d9",
     "c6005c14a48feb629d5cf8f2ee58b98905e345b9": "ef80255c3198b6205ebd60ba9485ac59",
-    "b9d1e49dde130c0d3ded69f5c001d7de580130ad": "e7bc3887a02dabde0782fd28a9cf0664"
+    "b9d1e49dde130c0d3ded69f5c001d7de580130ad": "e7bc3887a02dabde0782fd28a9cf0664",
+    "cdee5fe5fc857cd05ad08830c084d1a13b4441fd": "216a39519dbbdd5295c6db2b8c392bca"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -10343,7 +10351,7 @@
     "refs/heads/fix/terminal-crash-and-election-recovery": "1bc6cf6449e3880c970297ff6c291445456a0a09",
     "refs/heads/fix/terminal-exec-crash-and-masterslave-scheduler": "94ba16093c54a222e495f239e8fe9d9324187846",
     "refs/heads/fix/test-install-mounts-writable": "a49f1a2ff94d567490d854c1d73ac4817fda0b8a",
-    "refs/heads/fix/udp-failures-accumulate": "ce9a4eb9469d12ff306e0ce87a7d672d8f77b91b",
+    "refs/heads/fix/udp-failures-accumulate": "cdee5fe5fc857cd05ad08830c084d1a13b4441fd",
     "refs/heads/fix/unpaid-message-caps": "701dc68ce7d4f5037a6ef82c07618388e2892894",
     "refs/heads/fix/upload-created-folders-inherit-owner": "9c6137c0300068e9fc1185274f1b8bd551f277a0",
     "refs/heads/fix/upnp-stale-mapping-sweep": "3e51c478a095de28e2122d0ca4a387ef98fbd3a9",
@@ -10743,7 +10751,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 720,
-    "issued_at": "2027-01-01T11:12:30.459Z"
+    "seq": 721,
+    "issued_at": "2027-01-01T11:15:00.442Z"
   }
 }
