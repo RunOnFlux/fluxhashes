@@ -8616,6 +8616,13 @@
       "branch": "fix/udp-failures-accumulate",
       "tag": null,
       "derived": true
+    },
+    "c039bdef640cb05fb2a4e5c1c5e2a268": {
+      "published": "2027-01-01",
+      "commit": "3d1127fa0c3b798782030c0b3fa2250a9196929f",
+      "branch": "fix/synced-apps-on-misconfigured-nodes",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -10016,7 +10023,8 @@
     "c6005c14a48feb629d5cf8f2ee58b98905e345b9": "ef80255c3198b6205ebd60ba9485ac59",
     "b9d1e49dde130c0d3ded69f5c001d7de580130ad": "e7bc3887a02dabde0782fd28a9cf0664",
     "cdee5fe5fc857cd05ad08830c084d1a13b4441fd": "216a39519dbbdd5295c6db2b8c392bca",
-    "2dbaac8dbbbe62af20c9cdf0f3a1a1cb377ddb8d": "e7bc3887a02dabde0782fd28a9cf0664"
+    "2dbaac8dbbbe62af20c9cdf0f3a1a1cb377ddb8d": "e7bc3887a02dabde0782fd28a9cf0664",
+    "3d1127fa0c3b798782030c0b3fa2250a9196929f": "c039bdef640cb05fb2a4e5c1c5e2a268"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -10342,7 +10350,7 @@
     "refs/heads/fix/streamchain-chainstate-layout": "e05af3fc3b812488ec7e57395d0d6a806acad346",
     "refs/heads/fix/streamchain-local-sync-check": "876e0bef89067a63beff1a1e39ed6e33b01cb591",
     "refs/heads/fix/surplus-trim-reads-enterprise-specs": "219bdc80c5066d62c3b3f82ac87691bd318c2cda",
-    "refs/heads/fix/synced-apps-on-misconfigured-nodes": "2e5c82819659d56c434ad055e9eca180f6eb255d",
+    "refs/heads/fix/synced-apps-on-misconfigured-nodes": "3d1127fa0c3b798782030c0b3fa2250a9196929f",
     "refs/heads/fix/synced-restart-after-fluxos-restart": "104e97c6f504ed9583b53ac44c4f6b558ac61625",
     "refs/heads/fix/synced-share-defers-instead-of-stranding": "0c620c88c44bddf84f97ed451a4acb9dc9b8f91d",
     "refs/heads/fix/syncthing-first-run-gate": "d2a79fabeb3ef8e440a25efd2e623c1b80c412d8",
@@ -10752,7 +10760,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 721,
-    "issued_at": "2027-01-01T11:15:00.442Z"
+    "seq": 722,
+    "issued_at": "2027-01-01T14:18:38.929Z"
   }
 }
