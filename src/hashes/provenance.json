@@ -8623,6 +8623,13 @@
       "branch": "fix/synced-apps-on-misconfigured-nodes",
       "tag": null,
       "derived": true
+    },
+    "87154aea68b6e0a68cd24cb231250ace": {
+      "published": "2027-01-01",
+      "commit": "df474b3308394965aabb81a643b62155187be7e9",
+      "branch": "fix/g-redeploy-starts-its-primary",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -10024,7 +10031,8 @@
     "b9d1e49dde130c0d3ded69f5c001d7de580130ad": "e7bc3887a02dabde0782fd28a9cf0664",
     "cdee5fe5fc857cd05ad08830c084d1a13b4441fd": "216a39519dbbdd5295c6db2b8c392bca",
     "2dbaac8dbbbe62af20c9cdf0f3a1a1cb377ddb8d": "e7bc3887a02dabde0782fd28a9cf0664",
-    "3d1127fa0c3b798782030c0b3fa2250a9196929f": "c039bdef640cb05fb2a4e5c1c5e2a268"
+    "3d1127fa0c3b798782030c0b3fa2250a9196929f": "c039bdef640cb05fb2a4e5c1c5e2a268",
+    "df474b3308394965aabb81a643b62155187be7e9": "87154aea68b6e0a68cd24cb231250ace"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -10276,7 +10284,7 @@
     "refs/heads/fix/g-install-requires-peer-sync": "d5ddf5008dbf3b1ead61a0fe9c489c9587953eb7",
     "refs/heads/fix/g-paused-start": "9ca54d806e7aa1f915b084db3e71237a80f59ff1",
     "refs/heads/fix/g-primary-role": "b9527eac1b1e1c81d33627a4980c1b049863f957",
-    "refs/heads/fix/g-redeploy-starts-its-primary": "01e024ba284456ea07492fb1efe7f3f853eac8aa",
+    "refs/heads/fix/g-redeploy-starts-its-primary": "df474b3308394965aabb81a643b62155187be7e9",
     "refs/heads/fix/g-standby-directory-revert-loop": "92e2fed6052c74e9aeef150c927aa95b3f45c92a",
     "refs/heads/fix/geolocation-cache-is-not-the-response": "e3452ba1596ff0a91b4060078dffccf30def7371",
     "refs/heads/fix/geolocation-moves": "6b66960189071a5f4df1600622dd8547edad7942",
@@ -10760,7 +10768,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 722,
-    "issued_at": "2027-01-01T14:18:38.929Z"
+    "seq": 723,
+    "issued_at": "2027-01-01T14:52:40.114Z"
   }
 }
