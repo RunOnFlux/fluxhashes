@@ -9932,7 +9932,8 @@
     "2e5c82819659d56c434ad055e9eca180f6eb255d": "12f3fc240e95f7c3fa2a7854212bc0f6",
     "c33475d95fc927a670d963c9966ffe5111444619": "f902b6ab7ec97bdacf386e2cb4563908",
     "d9fceefdf10f651c31f6188e68a1abf47877fc5f": "46436d0341f9140ba3b057850c3e2d35",
-    "3759000360a0204c2762766a63c98d4c181f0b60": "c332fce2ad2d15ac187d89861ba08e62"
+    "3759000360a0204c2762766a63c98d4c181f0b60": "c332fce2ad2d15ac187d89861ba08e62",
+    "3809a816acb3cb109c7cf11beef6ffce72afeba1": "46436d0341f9140ba3b057850c3e2d35"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -9974,7 +9975,7 @@
     "refs/heads/chore/drop-unused-uuid": "c9fdd386d81cd02376ea660ef6b92ffb18e2f3a7",
     "refs/heads/chore/eslint-10": "63215415f68429b394b1d1984150464930474d79",
     "refs/heads/chore/eslint-cleanup": "d2a17375e339e5fa2d4382317053ed6efbb78ed3",
-    "refs/heads/chore/fluxd-socket-names": "d9fceefdf10f651c31f6188e68a1abf47877fc5f",
+    "refs/heads/chore/fluxd-socket-names": "3809a816acb3cb109c7cf11beef6ffce72afeba1",
     "refs/heads/chore/nat-upnp-2": "d0f4261d086a430ebf3751a71c096f17b1e385cc",
     "refs/heads/chore/nat-upnp-2.0.6": "07e63358e78a871d03b2a23211e2f14c51cfe5e3",
     "refs/heads/chore/runner-deps": "3922e8e933b72b312bff7dc08abe9f0a167712a7",
