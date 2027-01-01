@@ -8595,6 +8595,13 @@
       "branch": "chore/fluxd-socket-names",
       "tag": null,
       "derived": true
+    },
+    "ef80255c3198b6205ebd60ba9485ac59": {
+      "published": "2027-01-01",
+      "commit": "c6005c14a48feb629d5cf8f2ee58b98905e345b9",
+      "branch": "fix/maintenance-sshd-run-directory",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9991,7 +9998,8 @@
     "431bc9b704289c89edaf04708f1200b11b1ed614": "38b396b78fae69257f2d76688261314e",
     "6b66960189071a5f4df1600622dd8547edad7942": "dfd7616b90c595dfe4603f03bbf5cb21",
     "ce9a4eb9469d12ff306e0ce87a7d672d8f77b91b": "c332fce2ad2d15ac187d89861ba08e62",
-    "ce7f1148ba51b91d5245806b81ccac9a7adc3911": "2802bb7444ad16f8237c5b2b9b9b85d9"
+    "ce7f1148ba51b91d5245806b81ccac9a7adc3911": "2802bb7444ad16f8237c5b2b9b9b85d9",
+    "c6005c14a48feb629d5cf8f2ee58b98905e345b9": "ef80255c3198b6205ebd60ba9485ac59"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -10269,7 +10277,7 @@
     "refs/heads/fix/local-mounts-and-coldstart-scaffolding": "212a296ae1c383907b0e94d3c4b21041adeb6542",
     "refs/heads/fix/lock-version-follows-package": "769ee5646dcbaf111818264de05ceeb9ad12cc96",
     "refs/heads/fix/login-phrase-random": "53b073a477d9dfbd813a8357772c2196eab6b746",
-    "refs/heads/fix/maintenance-sshd-run-directory": "75be4d44d11d5b630063d398580244d7583f976e",
+    "refs/heads/fix/maintenance-sshd-run-directory": "c6005c14a48feb629d5cf8f2ee58b98905e345b9",
     "refs/heads/fix/masterslave-fdm-port": "9d79781476927458e4fef37ae237cb157adae1fd",
     "refs/heads/fix/monitoring-routes-and-control-endpoint-caching": "ccd4f17d445f660a5c381383b4027da0db33f4ff",
     "refs/heads/fix/move-proof-from-the-event-log": "be6645fceef17a624ff10305985a32d600c005df",
@@ -10727,7 +10735,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 718,
-    "issued_at": "2027-01-01T09:12:13.006Z"
+    "seq": 719,
+    "issued_at": "2027-01-01T09:32:39.969Z"
   }
 }
