@@ -8602,6 +8602,13 @@
       "branch": "fix/maintenance-sshd-run-directory",
       "tag": null,
       "derived": true
+    },
+    "e7bc3887a02dabde0782fd28a9cf0664": {
+      "published": "2027-01-01",
+      "commit": "b9d1e49dde130c0d3ded69f5c001d7de580130ad",
+      "branch": "fix/app-volume-paths",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9999,7 +10006,8 @@
     "6b66960189071a5f4df1600622dd8547edad7942": "dfd7616b90c595dfe4603f03bbf5cb21",
     "ce9a4eb9469d12ff306e0ce87a7d672d8f77b91b": "c332fce2ad2d15ac187d89861ba08e62",
     "ce7f1148ba51b91d5245806b81ccac9a7adc3911": "2802bb7444ad16f8237c5b2b9b9b85d9",
-    "c6005c14a48feb629d5cf8f2ee58b98905e345b9": "ef80255c3198b6205ebd60ba9485ac59"
+    "c6005c14a48feb629d5cf8f2ee58b98905e345b9": "ef80255c3198b6205ebd60ba9485ac59",
+    "b9d1e49dde130c0d3ded69f5c001d7de580130ad": "e7bc3887a02dabde0782fd28a9cf0664"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -10204,7 +10212,7 @@
     "refs/heads/fix/app-update-after-expiry": "19746fd303b2589b8405d29351a93fef43d4897f",
     "refs/heads/fix/app-update-race": "db132ddce41091e3fca20897b5f9dd9d91f36c84",
     "refs/heads/fix/app-volume-direct-io-and-redeploy": "a7287cb4bd71d35f062197521304924c25afe5e4",
-    "refs/heads/fix/app-volume-paths": "e2015bf5f4648f6f8f04140c0e6a77bbaf63e101",
+    "refs/heads/fix/app-volume-paths": "b9d1e49dde130c0d3ded69f5c001d7de580130ad",
     "refs/heads/fix/app-volume-placement": "118ee7ed3cd214b45dd4a939c58eab7a38af28e7",
     "refs/heads/fix/apprunning-is-a-claim": "163aa9439ae11de1ed7616cee5d5ea0d3c2ec603",
     "refs/heads/fix/arcane-no-setcap-node": "db14cc384531e8c2a0deded34eb6d16fc78164ae",
@@ -10735,7 +10743,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 719,
-    "issued_at": "2027-01-01T09:32:39.969Z"
+    "seq": 720,
+    "issued_at": "2027-01-01T11:12:30.459Z"
   }
 }
