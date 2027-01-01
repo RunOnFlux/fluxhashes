@@ -8539,6 +8539,13 @@
       "branch": "chore/fluxd-socket-names",
       "tag": null,
       "derived": true
+    },
+    "c332fce2ad2d15ac187d89861ba08e62": {
+      "published": "2027-01-01",
+      "commit": "3759000360a0204c2762766a63c98d4c181f0b60",
+      "branch": "fix/udp-failures-accumulate",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9924,7 +9931,8 @@
     "e2015bf5f4648f6f8f04140c0e6a77bbaf63e101": "5fc50c30333591159bed40b7598b59a3",
     "2e5c82819659d56c434ad055e9eca180f6eb255d": "12f3fc240e95f7c3fa2a7854212bc0f6",
     "c33475d95fc927a670d963c9966ffe5111444619": "f902b6ab7ec97bdacf386e2cb4563908",
-    "d9fceefdf10f651c31f6188e68a1abf47877fc5f": "46436d0341f9140ba3b057850c3e2d35"
+    "d9fceefdf10f651c31f6188e68a1abf47877fc5f": "46436d0341f9140ba3b057850c3e2d35",
+    "3759000360a0204c2762766a63c98d4c181f0b60": "c332fce2ad2d15ac187d89861ba08e62"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -10260,7 +10268,7 @@
     "refs/heads/fix/terminal-crash-and-election-recovery": "1bc6cf6449e3880c970297ff6c291445456a0a09",
     "refs/heads/fix/terminal-exec-crash-and-masterslave-scheduler": "94ba16093c54a222e495f239e8fe9d9324187846",
     "refs/heads/fix/test-install-mounts-writable": "a49f1a2ff94d567490d854c1d73ac4817fda0b8a",
-    "refs/heads/fix/udp-failures-accumulate": "c33475d95fc927a670d963c9966ffe5111444619",
+    "refs/heads/fix/udp-failures-accumulate": "3759000360a0204c2762766a63c98d4c181f0b60",
     "refs/heads/fix/unpaid-message-caps": "701dc68ce7d4f5037a6ef82c07618388e2892894",
     "refs/heads/fix/upload-created-folders-inherit-owner": "9c6137c0300068e9fc1185274f1b8bd551f277a0",
     "refs/heads/fix/upnp-stale-mapping-sweep": "3e51c478a095de28e2122d0ca4a387ef98fbd3a9",
@@ -10660,7 +10668,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 715,
-    "issued_at": "2027-01-01T07:43:21.726Z"
+    "seq": 716,
+    "issued_at": "2027-01-01T07:55:57.115Z"
   }
 }
