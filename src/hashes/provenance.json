@@ -8525,6 +8525,13 @@
       "branch": "fix/synced-apps-on-misconfigured-nodes",
       "tag": null,
       "derived": true
+    },
+    "f902b6ab7ec97bdacf386e2cb4563908": {
+      "published": "2027-01-01",
+      "commit": "c33475d95fc927a670d963c9966ffe5111444619",
+      "branch": "fix/udp-failures-accumulate",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9908,7 +9915,8 @@
     "41e62b45061daf5bac4462cd873d0331a644dea6": "e4238269005d3a0f49c73ead66a8fe75",
     "f7f18e75abc188fdd801214893a8701e1adbb72a": "c35902e4eab6b4612a5ad9e1b2068e8d",
     "e2015bf5f4648f6f8f04140c0e6a77bbaf63e101": "5fc50c30333591159bed40b7598b59a3",
-    "2e5c82819659d56c434ad055e9eca180f6eb255d": "12f3fc240e95f7c3fa2a7854212bc0f6"
+    "2e5c82819659d56c434ad055e9eca180f6eb255d": "12f3fc240e95f7c3fa2a7854212bc0f6",
+    "c33475d95fc927a670d963c9966ffe5111444619": "f902b6ab7ec97bdacf386e2cb4563908"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -10244,7 +10252,7 @@
     "refs/heads/fix/terminal-crash-and-election-recovery": "1bc6cf6449e3880c970297ff6c291445456a0a09",
     "refs/heads/fix/terminal-exec-crash-and-masterslave-scheduler": "94ba16093c54a222e495f239e8fe9d9324187846",
     "refs/heads/fix/test-install-mounts-writable": "a49f1a2ff94d567490d854c1d73ac4817fda0b8a",
-    "refs/heads/fix/udp-failures-accumulate": "866687b40be4af6afc8f8cb2f2a07e1188d27c1d",
+    "refs/heads/fix/udp-failures-accumulate": "c33475d95fc927a670d963c9966ffe5111444619",
     "refs/heads/fix/unpaid-message-caps": "701dc68ce7d4f5037a6ef82c07618388e2892894",
     "refs/heads/fix/upload-created-folders-inherit-owner": "9c6137c0300068e9fc1185274f1b8bd551f277a0",
     "refs/heads/fix/upnp-stale-mapping-sweep": "3e51c478a095de28e2122d0ca4a387ef98fbd3a9",
@@ -10644,7 +10652,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 713,
-    "issued_at": "2026-12-31T09:47:17.103Z"
+    "seq": 714,
+    "issued_at": "2027-01-01T07:16:23.564Z"
   }
 }
