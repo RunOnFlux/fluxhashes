@@ -8588,6 +8588,13 @@
       "branch": "fix/geolocation-moves",
       "tag": null,
       "derived": true
+    },
+    "2802bb7444ad16f8237c5b2b9b9b85d9": {
+      "published": "2027-01-01",
+      "commit": "ce7f1148ba51b91d5245806b81ccac9a7adc3911",
+      "branch": "chore/fluxd-socket-names",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -9983,7 +9990,8 @@
     "d6a08b01fa8d60593500efd962d04c44ead78ceb": "30d786fa5029c2cc73d6b0d57b525cfa",
     "431bc9b704289c89edaf04708f1200b11b1ed614": "38b396b78fae69257f2d76688261314e",
     "6b66960189071a5f4df1600622dd8547edad7942": "dfd7616b90c595dfe4603f03bbf5cb21",
-    "ce9a4eb9469d12ff306e0ce87a7d672d8f77b91b": "c332fce2ad2d15ac187d89861ba08e62"
+    "ce9a4eb9469d12ff306e0ce87a7d672d8f77b91b": "c332fce2ad2d15ac187d89861ba08e62",
+    "ce7f1148ba51b91d5245806b81ccac9a7adc3911": "2802bb7444ad16f8237c5b2b9b9b85d9"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -10025,7 +10033,7 @@
     "refs/heads/chore/drop-unused-uuid": "c9fdd386d81cd02376ea660ef6b92ffb18e2f3a7",
     "refs/heads/chore/eslint-10": "63215415f68429b394b1d1984150464930474d79",
     "refs/heads/chore/eslint-cleanup": "d2a17375e339e5fa2d4382317053ed6efbb78ed3",
-    "refs/heads/chore/fluxd-socket-names": "43d5e5baa6ab833cb42d98803670781a8d819273",
+    "refs/heads/chore/fluxd-socket-names": "ce7f1148ba51b91d5245806b81ccac9a7adc3911",
     "refs/heads/chore/nat-upnp-2": "d0f4261d086a430ebf3751a71c096f17b1e385cc",
     "refs/heads/chore/nat-upnp-2.0.6": "07e63358e78a871d03b2a23211e2f14c51cfe5e3",
     "refs/heads/chore/runner-deps": "3922e8e933b72b312bff7dc08abe9f0a167712a7",
@@ -10719,7 +10727,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 717,
-    "issued_at": "2027-01-01T08:24:35.527Z"
+    "seq": 718,
+    "issued_at": "2027-01-01T09:12:13.006Z"
   }
 }
