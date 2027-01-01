@@ -8630,6 +8630,13 @@
       "branch": "fix/g-redeploy-starts-its-primary",
       "tag": null,
       "derived": true
+    },
+    "d6ed4393c7ddfe13782e1e95241c4f6c": {
+      "published": "2027-01-01",
+      "commit": "e6d630f366da5ac1e5ca29f76ac7f2535a93beb9",
+      "branch": "lab/node-sock",
+      "tag": null,
+      "derived": true
     }
   },
   "commits": {
@@ -10032,7 +10039,8 @@
     "cdee5fe5fc857cd05ad08830c084d1a13b4441fd": "216a39519dbbdd5295c6db2b8c392bca",
     "2dbaac8dbbbe62af20c9cdf0f3a1a1cb377ddb8d": "e7bc3887a02dabde0782fd28a9cf0664",
     "3d1127fa0c3b798782030c0b3fa2250a9196929f": "c039bdef640cb05fb2a4e5c1c5e2a268",
-    "df474b3308394965aabb81a643b62155187be7e9": "87154aea68b6e0a68cd24cb231250ace"
+    "df474b3308394965aabb81a643b62155187be7e9": "87154aea68b6e0a68cd24cb231250ace",
+    "e6d630f366da5ac1e5ca29f76ac7f2535a93beb9": "d6ed4393c7ddfe13782e1e95241c4f6c"
   },
   "refs": {
     "refs/heads/alihm-patch-1": "82ce9f52bce3d398975a2b34a8d8c14d6ad5700a",
@@ -10399,7 +10407,7 @@
     "refs/heads/lab/flux-upnpd": "379fd836a775a284c5fc5ec7f65c6c7b8c76a284",
     "refs/heads/lab/labnet-profiles": "2e8df42166a417c764b2136916f8bdb5ee6d7150",
     "refs/heads/lab/labnet-profiles-822": "b19b6780e8b717f331f6fee8d5120071c4e5b9bd",
-    "refs/heads/lab/node-sock": "f7f18e75abc188fdd801214893a8701e1adbb72a",
+    "refs/heads/lab/node-sock": "e6d630f366da5ac1e5ca29f76ac7f2535a93beb9",
     "refs/heads/lab/runner-offer": "85fbbca8fcc8289487bd8d98644dfb5033cc8f09",
     "refs/heads/lab/runtime-key-3": "489b68597b3925896d0fbaff10a64d732ee7323d",
     "refs/heads/lab/runtime-key-4": "313de75e08bb6d014cfe813a8d76884a02ebb7bc",
@@ -10768,7 +10776,7 @@
     "refs/tags/v8.9.2": "42ccf6ce34ba8a29eeae5c588768133d9a71e9ea"
   },
   "signed": {
-    "seq": 723,
-    "issued_at": "2027-01-01T14:52:40.114Z"
+    "seq": 724,
+    "issued_at": "2027-01-01T14:53:48.514Z"
   }
 }
